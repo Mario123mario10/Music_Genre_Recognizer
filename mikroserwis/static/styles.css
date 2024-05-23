@@ -1,0 +1,132 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+}
+
+header {
+  background: #333;
+  color: #fff;
+  padding-top: 30px;
+  min-height: 70px;
+  border-bottom: #77d1c1 3px solid;
+}
+
+header h1 {
+  text-align: center;
+  text-transform: uppercase;
+  margin: 0;
+  font-size: 24px;
+}
+
+section {
+  padding: 20px;
+  margin: 20px 0;
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#result-section {
+  text-align: center;
+  margin: 20px 0;
+  background: #fff;
+  border: #77d1c1 2px solid;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#model-selection {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-wrapper {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  border: #ccc 1px solid;
+  border-radius: 5px;
+  width: 45%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+form fieldset {
+  border: none;
+  padding: 0;
+}
+
+form legend {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input {
+  width: calc(100% - 20px);
+  padding: 8px;
+  margin-bottom: 10px;
+  border: #ccc 1px solid;
+  border-radius: 3px;
+}
+
+form button {
+  background: #77d1c1;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+form button:hover {
+  background: #5da89f;
+}
+
+#artist-select {
+  width: calc(100% - 20px);
+  padding: 8px;
+  margin-bottom: 10px;
+  border: #ccc 1px solid;
+  border-radius: 3px;
+}
+
+.result {
+	padding: 10px;
+	margin-top: 10px;
+}
+.result-success {
+	border: 2px solid green;
+	background-color: #e0ffe0;
+}
+.result-failure {
+	border: 2px solid red;
+	background-color: #ffe0e0;
+}
+#result-section p {
+	margin: 0;
+}
+.result-header {
+	font-weight: bold;
+}

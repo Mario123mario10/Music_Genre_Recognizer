@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Genre Prediction App</title>
+    <link rel="stylesheet" type="text/css" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Predict Artist Genre</h1>
+        </header>
+        <section>
+            <h3>Provide the artist ID or select artist from the list and choose the model.</h3>
+            <div id="result-section">
+                <p id="result-placeholder">Results will be displayed here.</p>
+            </div>
+            <div id="model-selection">
+                <label for="model-select">Select Model:</label>
+                <select id="model-select">
+                    <option value="simple">Simple</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+            </div>
+            <div class="form-wrapper">
+                <form id="artist-form">
+                    <fieldset>
+                        <legend>Artist Details</legend>
+                        <label for="artist-id">Artist ID:</label>
+                        <input type="text" id="artist-id"><br>
+                        <label for="artist-select">Select Artist:</label>
+                        <select id="artist-select">
+                            <option value="">--Select Artist--</option>
+                            {% for artist in artists %}
+                            <option value="{{ artist.id }}">{{ artist.name }}</option>
+                            {% endfor %}
+                        </select><br>
+                        <button type="submit">Predict Genre for Artist</button>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </div>
+    <script>
+        const artistForm = document.getElementById('artist-form');
+        const resultSection = document.getElementById('result-section');
+        const modelSelect = document.getElementById('model-select');
+
+        const displayResult = (message, success) => {
+            resultSection.innerHTML = `<div class="result ${success ? 'result-success' : 'result-failure'}">${message}</div>`;
+        };
+
+        artistForm.onsubmit = async (event) => {
+            event.preventDefault();
+            const artistIdInput = document.getElementById('artist-id').value;
+            const artistSelect = document.getElementById('artist-select').value;
+            const artistId = artistIdInput || artistSelect;
+            
+            if (!artistId) {
+                displayResult('Artist ID is required', false);
+                return;
+            }
+
+            const model = modelSelect.value;
+            const endpoint = `/predict/artist/${artistId}?model=${model}`;
+            try {
+                const response = await fetch(endpoint);
+                const result = await response.json();
+                if (response.status === 404) {
+                    displayResult('No tracks found for this artist', false);
+                } else if (result.error) {
+                    displayResult(result.error, false);
+                } else {
+                    const commonGenres = result.common_genres.length > 0 ? result.common_genres.join(', ') : 'None';
+                    displayResult(
+                        `<p><span class="result-header">Predicted Genres:</span> ${result.predicted_genres.join(', ')}</p>
+                         <p><span class="result-header">Actual Genres:</span> ${result.actual_genres.join(', ')}</p>
+                         <p><span class="result-header">Common Genres:</span> ${commonGenres}</p>
+                         <p><span class="result-header">Success:</span> ${result.success}</p>`, 
+                        result.success
+                    );
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                displayResult('Error: An error occurred while predicting the genre for artist.', false);
+            }
+        };
+    </script>
+</body>
+</html>
