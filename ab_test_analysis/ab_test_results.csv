@@ -1,0 +1,1846 @@
+artist_id,model,predicted_genres,actual_genres,common_genres,success
+09QKM6TeXgj3h5sDrLI0EU,simple,"['hip-hop', 'country', 'pop']",['guitar'],[],False
+718COspgdWOnwOFpJHRZHS,simple,"['electronic', 'classical', 'country']",['country'],['country'],True
+7lzordPuZEXxwt9aoVZYmG,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['rock', 'hard-rock']",['rock'],True
+5PYuBRQMHh7nWmdV076sH9,advanced,"['electronic', 'hip-hop']",['synth-pop'],[],False
+4jCIAMb0zEArF3GYEYzoDk,advanced,['rock'],"['indie', 'indie-pop', 'garage']",[],False
+7qAcXJgt1PWnxwUgxMdyuk,advanced,['country'],"['grunge', 'metal', 'alt-rock']",[],False
+1AZ30JnvQU1pbX6sbRE0Yn,advanced,"['electronic', 'hip-hop', 'country']","['metal', 'alternative', 'alt-rock']",[],False
+2Xgqw0qSxzLPXOgPg1NEUL,simple,['rock'],['disney'],[],False
+3FdLhnmXynPvZkbILPpB6d,advanced,"['electronic', 'hip-hop', 'classical', 'pop']","['dancehall', 'show-tunes', 'opera']",[],False
+0BZ3BHzfYwpd3k5TDnvAz8,simple,"['electronic', 'classical', 'country']",['techno'],[],False
+59bV1Zv97BwGJYy6O2SvUx,simple,['classical'],['spanish'],[],False
+0c7d9V8rjfT6tzojfBfRf5,simple,"['rock', 'country', 'jazz', 'pop']",['show-tunes'],[],False
+3mQBpAOMWYqAZyxtyeo4Lo,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['funk', 'soul', 'disco']",[],False
+5ZfBThYiIIhL7jHMG8gDB2,advanced,"['rock', 'classical']","['samba', 'sertanejo', 'pagode', 'funk', 'brazil']",[],False
+6550dJCDSrZ8Cv6IDAjHpf,simple,"['rock', 'pop']",['dancehall'],[],False
+6Wp8wbTITUALiaIWUbfiob,simple,"['rock', 'electronic', 'classical', 'jazz', 'country']",['punk'],[],False
+3WrFJ7ztbogyGnTHbHJFl2,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['british', 'rock', 'psych-rock']",['rock'],True
+7oEWmZ9dKlAVxTgmjUbYr4,advanced,['classical'],['j-pop'],[],False
+1etNnR2SdlelBQAICa2Q5m,simple,['country'],['funk'],[],False
+6V3F8MZrOKdT9fU686ybE9,advanced,['hip-hop'],"['british', 'soul']",[],False
+0FIgaYFg1Vp5TSLm2xwtLI,simple,['country'],"['mpb', 'folk', 'sertanejo']",[],False
+2JyWXPbkqI5ZJa3gwqVa0c,advanced,['rock'],"['british', 'soul', 'deep-house', 'groove']",[],False
+0bGGvfpbJAFYj1rX6ScbbJ,advanced,['classical'],['disney'],[],False
+4WqXqPmUuenMIr4QaFrZXN,advanced,"['hip-hop', 'country']",['j-rock'],[],False
+4zaslnpNr10iUFJGx0XqpM,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['party'],[],False
+2bPOtAmEBWgpj3qBhLiOm5,advanced,['hip-hop'],['sleep'],[],False
+3pjq2pDV9RR6VY55wBjVnp,advanced,"['classical', 'country']","['german', 'pop', 'swedish']",[],False
+2OqTX6uyzll0y3ydeccZGR,advanced,['classical'],['show-tunes'],[],False
+6ByrjUdF77JVWGoBXzJ68V,simple,['pop'],['psych-rock'],[],False
+3sddhwNhGabYSvzYKhB7qj,advanced,"['hip-hop', 'country']",['acoustic'],[],False
+2Uz58cSxlJgefDaSikxYQ7,advanced,['country'],['synth-pop'],[],False
+4TKTii6gnOnUXQHyuo9JaD,advanced,"['rock', 'pop', 'jazz']","['metal', 'alternative', 'singer-songwriter', 'songwriter']",[],False
+3sc7iUG1Wwpwx7bHeZolgx,advanced,"['rock', 'hip-hop']",['disco'],[],False
+53GzfAvawfKb966INeFp18,advanced,['electronic'],['turkish'],[],False
+6rNz4V8ocdBOLgXmLxLVcW,advanced,"['rock', 'country', 'pop']","['reggae', 'brazil']",[],False
+7HXBbxW6YwU8lvgBew2p2A,simple,['jazz'],['acoustic'],[],False
+2WBLbBFP83f1shyR7YTuaE,advanced,"['rock', 'country', 'pop']",['gospel'],[],False
+2MqhkhX4npxDZ62ObR5ELO,simple,"['classical', 'jazz']","['rock', 'metal', 'funk', 'grunge', 'alternative', 'alt-rock']",[],False
+4DQj1q0unpi9KF8jO1Wqks,simple,"['rock', 'hip-hop', 'classical', 'jazz']","['psych-rock', 'garage']",[],False
+4R4q5rN3KAEFfLvpC94T2j,simple,"['electronic', 'rock', 'classical', 'pop', 'jazz']",['latino'],[],False
+50Lr1puweM1hFsF1LpIZLM,advanced,['rock'],"['punk', 'electronic', 'minimal-techno', 'deep-house', 'disco', 'ambient']",[],False
+4H2b90USTVSstPktwUsDZE,advanced,"['electronic', 'pop', 'jazz']",['piano'],[],False
+4D9H6CaKzDTaN1EbAHypYg,advanced,['country'],['power-pop'],[],False
+6x9jRPDmA8Ihpw3A9FBowD,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['german', 'hard-rock']",[],False
+08YvZ2qzFrDSITfHLbPKMP,simple,['rock'],['trip-hop'],[],False
+5TmW0cFVEYEbypgTdSNNDn,simple,['electronic'],['funk'],[],False
+1QAJqy2dA3ihHBFIHRphZj,simple,"['rock', 'hip-hop']","['indie', 'ambient', 'indie-pop', 'pop']",[],False
+2b0aKuno01NxPWVCUVIEc8,simple,['rock'],"['sad', 'chill']",[],False
+0pFExKST1wGbE6DBSNK6ox,simple,"['electronic', 'rock']",['spanish'],[],False
+3UqRgrDIQ208yNGiWKRMNt,advanced,['hip-hop'],"['death-metal', 'grindcore']",[],False
+7s6K4YGtN6umad2vEORNM4,simple,['hip-hop'],['samba'],[],False
+6Iv9dXeKX45ff7qe0LDuFW,advanced,"['rock', 'electronic', 'classical']",['alt-rock'],[],False
+2Ky9mFKNApb9KpEcORXE3p,simple,"['hip-hop', 'classical']","['punk', 'punk-rock', 'alt-rock']",[],False
+1VV61UepOgsPiOjljK6mBY,advanced,['electronic'],['death-metal'],[],False
+1vkWdqcabQ1swciXipkLBj,advanced,['jazz'],"['indie', 'indie-pop']",[],False
+0QaSiI5TLA4N7mcsdxShDO,advanced,"['hip-hop', 'jazz']",['drum-and-bass'],[],False
+0Cp8WN4V8Tu4QJQwCN5Md4,simple,['hip-hop'],"['indie', 'chill', 'indie-pop', 'electro']",[],False
+5BcEbeQq5n2fz8HbhI9CWU,advanced,"['rock', 'hip-hop', 'classical', 'country']","['piano', 'new-age']",[],False
+4sbKCRFKQ8sAUn1pWR5iKZ,advanced,['hip-hop'],['spanish'],[],False
+4EBRPnSYtrfmwptEMOSCV8,advanced,['rock'],['world-music'],[],False
+1Ja8qReIBoi7Z6ik0AQ6zS,simple,['pop'],"['mpb', 'folk', 'gospel']",[],False
+3UbyYnvNIT5DFXU4WgiGpP,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['british', 'blues', 'metal', 'hard-rock']",[],False
+1OdyhpUABf8avaZ9r8nI1u,advanced,"['electronic', 'country', 'rock', 'pop']",['salsa'],[],False
+4YLtscXsxbVgi031ovDDdh,advanced,"['rock', 'electronic']",['country'],[],False
+5QpQ8Zu2s3aMjYf88au1Le,advanced,"['classical', 'country', 'jazz', 'pop']","['metal', 'turkish']",[],False
+4DG2pTwQBor7a6wtoEABau,advanced,['hip-hop'],['turkish'],[],False
+17U2ImH5IyYMvjkCfPhMHT,simple,['jazz'],['synth-pop'],[],False
+6fvN9GmMCVKb5LY0WsnjFP,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['blues', 'metal', 'hard-rock']",[],False
+5l8VQNuIg0turYE1VtM9zV,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['folk', 'singer-songwriter', 'songwriter']",[],False
+6c0qylj1D1gqcUUN2P8Ofp,simple,['rock'],"['electronic', 'spanish']",[],False
+0RzBTerVM0F43UQHfJHp6o,simple,['classical'],['salsa'],[],False
+1q4FQjCgWnYE9bI3Yd5CWu,advanced,"['rock', 'hip-hop']","['hard-rock', 'hardcore']",[],False
+0F3lC4Bfyf7mKrkCiXPAaO,advanced,['rock'],['party'],[],False
+3R6f1aBWwde7ZqGv7hf4dY,advanced,['country'],['disco'],[],False
+5Ayl2bJtN5mdCsxZoxs9n1,advanced,"['rock', 'classical']","['dancehall', 'j-dance', 'reggae']",[],False
+0qqGnmHBX2yVvCITRAvuRD,advanced,"['electronic', 'rock', 'pop']",['bluegrass'],[],False
+2wjmZuSHtRx96Qxb8HiP2o,advanced,"['rock', 'electronic', 'pop', 'jazz', 'country']","['spanish', 'alternative', 'alt-rock']",[],False
+6ZrEc5xxZQvThMNTPsyuOn,advanced,"['electronic', 'rock', 'hip-hop', 'pop', 'jazz', 'country']",['gospel'],[],False
+0CBCvVe2O3zOZAOVmEgDo9,simple,['classical'],['salsa'],[],False
+1LQQtqc1vQ1neUgZrjYlEU,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['j-pop'],[],False
+3ISUva36663YvbTZVduBan,advanced,['pop'],['r-n-b'],[],False
+2g0QLUYku8AuPVK2udRV7i,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['cantopop'],[],False
+13biTRIVK4wnKZ8KVvTgRa,simple,['rock'],['guitar'],[],False
+4oVMLzAqW6qhRpZWt8fNw4,advanced,"['electronic', 'pop', 'jazz']","['hip-hop', 'indian', 'folk', 'classical', 'pop-film', 'pop']",['pop'],True
+0zuIBB0gRxp4i4E2gvrcoM,advanced,['hip-hop'],"['alternative', 'alt-rock']",[],False
+47oP5alMot58ggzcFwldky,simple,['rock'],['goth'],[],False
+4W4XLF8i9cHVqwASg8Kqv6,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['punk-rock'],[],False
+3MFp4cYuYtTZe3d3xkLLbr,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['rockabilly', 'rock-n-roll']",[],False
+64LJVsjBP6bkbacv9SmepY,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['classical'],['classical'],True
+6O74knDqdv3XaWtkII7Xjp,simple,"['rock', 'hip-hop', 'classical', 'jazz']","['r-n-b', 'pop']",[],False
+2QsynagSdAqZj3U9HgDzjD,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['reggae'],[],False
+3EbMlZ7ZKmFWPTHrLzpzvs,simple,"['rock', 'hip-hop', 'pop']",['death-metal'],[],False
+4pZgpCHvAI14ug9dSfxTjp,advanced,['jazz'],['french'],[],False
+4xcYVPssil6vbG6tq3W43S,advanced,"['country', 'jazz', 'pop']","['rockabilly', 'rock-n-roll']",[],False
+32GW4h2xb3glY99mWLjwlG,simple,"['electronic', 'hip-hop', 'rock', 'pop', 'country']","['samba', 'pagode', 'mpb']",[],False
+632M26jlmnCrL8CqD5i7Kd,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'jazz', 'country']","['heavy-metal', 'metal']",[],False
+07uUmGYWQuWcDoNmX5VRGI,advanced,"['classical', 'country']",['cantopop'],[],False
+0YsLR3SQd5QTXAhGIGX7cl,simple,"['electronic', 'jazz']",['hardcore'],[],False
+4YkPXMsmFf3K2XFHPddqFU,advanced,"['hip-hop', 'classical', 'country']","['swedish', 'j-pop', 'jazz']",[],False
+487N2T9nIPEHrlTZLL3SQs,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz', 'country']","['pagode', 'sertanejo']",[],False
+1bqxdqvUtPWZri43cKHac8,advanced,['classical'],"['edm', 'j-idol', 'dubstep', 'dance', 'dub', 'house']",[],False
+3EzISrY4SedvUU2QWGaH4f,advanced,['hip-hop'],['guitar'],[],False
+0aqPTOZlKG6ltJHv7BNlsm,advanced,['jazz'],"['j-rock', 'j-pop']",[],False
+7hssUdpvtY5oiARaUDgFZ3,simple,['pop'],"['edm', 'electro', 'house', 'disco']",[],False
+1twC2fwPG5FkvYcMpVBQRz,simple,"['rock', 'classical', 'pop', 'jazz']",['disco'],[],False
+6DtpcJP3QBgHfte3eKzUCI,simple,"['hip-hop', 'pop']",['sertanejo'],[],False
+2M4KXzgedR4EKG4qgTeDKa,advanced,"['hip-hop', 'classical']",['disco'],[],False
+4bhynkwu2d1ZbjPTNBkI2t,simple,"['rock', 'hip-hop', 'electronic', 'pop']",['french'],[],False
+3LkSiHbjqOHCKCqBfEZOTv,simple,['rock'],"['dubstep', 'metal', 'metalcore', 'alternative', 'alt-rock']",[],False
+16oZKvXb6WkQlVAjwo2Wbg,simple,"['electronic', 'hip-hop', 'rock', 'country']",['folk'],[],False
+1BxqJ6pOCi8mkSjCbFYjpW,simple,"['rock', 'classical']",['british'],[],False
+2qn4hIXsvRUyFoboMi31XB,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz']",['children'],[],False
+0YqeL4iGLLNiwRXZvew1TM,simple,['classical'],['french'],[],False
+1T0wRBO0CK0vK8ouUMqEl5,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['british'],[],False
+7MZj0XxqxlCZPj6JsMQq0Z,simple,"['rock', 'hip-hop', 'classical']","['punk', 'turkish', 'punk-rock']",[],False
+1iNNWK8bYjc5EK0waLk1J1,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['bluegrass'],[],False
+55j4xUfI5AATqETp8AnrRp,advanced,"['rock', 'hip-hop', 'classical', 'jazz']","['r-n-b', 'blues', 'latino']",[],False
+3tasoNLQ6d3uNBGrC1LEOD,advanced,"['electronic', 'pop']",['garage'],[],False
+2bxxlINUlcMQQb39K7IopR,advanced,['country'],"['spanish', 'reggaeton']",[],False
+6VDdCwrBM4qQaGxoAyxyJC,advanced,"['rock', 'electronic']","['piano', 'blues', 'r-n-b']",[],False
+2nAUHbKI7TZShUwFpk6G08,simple,"['electronic', 'country', 'classical', 'pop']","['progressive-house', 'trance']",[],False
+3nhxXtHwC2TookQyqQlFK1,advanced,"['country', 'jazz']",['groove'],[],False
+10aqquITh9xMvNFTMZicY9,simple,['hip-hop'],['turkish'],[],False
+0cuW2lF0YWb9VUyHOnvnsO,advanced,['country'],"['world-music', 'ambient']",[],False
+7Hf9AwMO37bSdxHb0FBGmO,simple,"['rock', 'electronic', 'classical', 'pop', 'jazz']",['rock-n-roll'],[],False
+0CwVuGmnkIBc5uitBWkplO,advanced,"['rock', 'electronic']",['dancehall'],[],False
+0qG2Tf6fJaCuWKGz1IitKa,advanced,['hip-hop'],['french'],[],False
+2jgPkn6LuUazBoBk6vvjh5,simple,"['hip-hop', 'classical', 'country', 'jazz']","['british', 'psych-rock']",[],False
+2FFrhWZS9vJsh2UvxYPRr6,simple,"['hip-hop', 'classical', 'country']","['punk', 'tango', 'punk-rock']",[],False
+5T2I75UlGBcWd5nVyfmL13,simple,"['rock', 'hip-hop', 'classical']","['hip-hop', 'indian', 'pop', 'pop-film']",['hip-hop'],True
+1gdaEBrH99AfhsiQNbaSBp,simple,['pop'],['blues'],[],False
+2SOrfXWlb17EoCqupfGX4u,advanced,['rock'],['mandopop'],[],False
+2SQHdu1so7C2b5yBwnEUYP,simple,['classical'],"['punk', 'blues']",[],False
+1fnDlUNi67FQtHHqBl4Yfg,advanced,['jazz'],['metalcore'],[],False
+6YqdtpUutxodni6lUD4stM,simple,"['classical', 'jazz']","['punk', 'j-rock', 'j-pop', 'punk-rock']",[],False
+78nr1pVnDR7qZH6QbVMYZf,advanced,['electronic'],"['mpb', 'brazil', 'jazz']",[],False
+4Mw0vJsDXTZF7kn7EsdNoD,advanced,['electronic'],['samba'],[],False
+6c0lj01vVpHsCH7Z5CfJ9K,simple,['electronic'],"['sad', 'emo']",[],False
+446ZfKMyzU2hwfHA4CI3dy,simple,['jazz'],['kids'],[],False
+1sdyFmN4bVOcuFDpTVsxBB,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']","['guitar', 'jazz']",['jazz'],True
+73O5T44Ui5WqxtW6S5JENA,simple,['jazz'],['reggae'],[],False
+4j56EQDQu5XnL7R3E9iFJT,advanced,"['country', 'pop']","['alternative', 'alt-rock']",[],False
+2n4DcAtRMvfyRX3ljeC8Kp,advanced,['hip-hop'],['dancehall'],[],False
+4285Dv04KV2gVNx8hCG1Aw,advanced,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']",['cantopop'],[],False
+4z19QMyPVRwbd4Fs2LisBa,advanced,['country'],"['latino', 'reggaeton']",[],False
+2W8UTum7bU7ue6m0r14H97,advanced,"['classical', 'country', 'pop']",['disco'],[],False
+7eLcDZDYHXZCebtQmVFL25,simple,"['electronic', 'classical', 'pop']","['spanish', 'latin']",[],False
+2n4DcAtRMvfyRX3ljeC8Kp,simple,['jazz'],['dancehall'],[],False
+7qJmFr579WC8MMGj4PiWdu,simple,"['rock', 'hip-hop', 'jazz']",['mandopop'],[],False
+1BtFs6l5AAFQ8FV5SHiz1J,advanced,['jazz'],['ska'],[],False
+3j7teie3p6UnbA8nW51Trz,simple,['classical'],['chicago-house'],[],False
+17Vw9uuOYB7XYjPt0LNFN0,simple,['jazz'],['hardcore'],[],False
+2SYqJ3uDLLXZNyZdLKBy4M,simple,"['hip-hop', 'country']",['drum-and-bass'],[],False
+5eKLa1xyHLq8ERWmT1CRHj,advanced,['pop'],['breakbeat'],[],False
+6s99lPSFFrlxBfk14DUNyz,simple,['jazz'],['rock-n-roll'],[],False
+7EoXdWfRaaIxcEqlXjKmJ2,advanced,"['rock', 'hip-hop', 'pop']",['guitar'],[],False
+3VNITwohbvU5Wuy5PC6dsI,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['funk', 'soul', 'disco']",[],False
+2iclO3rlyF0YVNE46ctYRj,simple,"['country', 'pop']","['breakbeat', 'trip-hop']",[],False
+7c7ZeiPKWHf2E1rsf1P4VF,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz']","['swedish', 'deep-house', 'dancehall', 'goth', 'groove']",[],False
+5YxebzzreNswbtYC1td4cx,simple,['country'],"['world-music', 'gospel']",[],False
+7wFngDXS0agMESGg1qYM4u,simple,['electronic'],['trip-hop'],[],False
+5LiOoJbxVSAMkBS2fUm3X2,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['tango'],[],False
+1YzCsTRb22dQkh9lghPIrp,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['blues', 'jazz']",['jazz'],True
+2kIs76sEGiulKeqetZq6ua,simple,"['classical', 'country', 'pop']",['french'],[],False
+1z4g3DjTBBZKhvAroFlhOM,simple,"['rock', 'hip-hop', 'classical', 'pop', 'country']",['k-pop'],[],False
+50Lr1puweM1hFsF1LpIZLM,advanced,['pop'],"['punk', 'electronic', 'minimal-techno', 'deep-house', 'disco', 'ambient']",[],False
+7t2C8WwLyKUKRe0LVh8zl9,advanced,['jazz'],"['metalcore', 'metal']",[],False
+7zFlr6Y537SdALqy0Xfvth,advanced,['rock'],"['k-pop', 'pop', 'pop-film']",[],False
+6jEiUoyyJNPHzSR0Nib6HX,simple,['pop'],['progressive-house'],[],False
+1By9QBFnjZAoI83BZppHlt,simple,"['rock', 'classical']",['country'],[],False
+5XQWXnMwsvuvCPMneXUbsy,advanced,['hip-hop'],"['reggae', 'latino', 'reggaeton']",[],False
+4kDmwaDsfY9hcvz7K0otLJ,advanced,['country'],['french'],[],False
+5XTxV2ifoYkmNb13Gb6cKz,advanced,['rock'],['techno'],[],False
+2haNFSI2XvHycF4x0nhp2w,simple,"['electronic', 'country', 'jazz', 'pop']","['r-n-b', 'latino', 'heavy-metal', 'blues', 'metal']",[],False
+1HUbv0v2f9HNE6qIbB35El,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'jazz', 'country']",['spanish'],[],False
+4HsWGs7hJKcbM1aiRnUDWj,simple,['classical'],['spanish'],[],False
+6kw5sT8a7bcS9u7uVckgJq,advanced,['jazz'],['spanish'],[],False
+4l3QLs54bIREe8aDr8o3Iq,simple,['electronic'],"['punk', 'swedish']",[],False
+6k0IBR0lU42s2GYpNX7kA9,simple,"['electronic', 'hip-hop', 'rock', 'jazz', 'country']","['soul', 'r-n-b', 'opera']",[],False
+3ofeDjH3XD66EbnLIHWk8i,simple,['classical'],['electronic'],[],False
+1Ja8qReIBoi7Z6ik0AQ6zS,simple,['classical'],"['mpb', 'folk', 'gospel']",[],False
+6AyvSIi2EyLOaMJCc6J5fZ,simple,"['rock', 'classical', 'jazz']","['brazil', 'gospel']",[],False
+1Wfh3Tz3xOB4JjqTk2zT5K,simple,['jazz'],['hardcore'],[],False
+5ecXGNDkVKndKd0lvODR89,advanced,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']",['mandopop'],[],False
+5aYyPjAsLj7UzANzdupwnS,advanced,"['hip-hop', 'jazz']","['punk', 'metal']",[],False
+6LdLJ6nh1qFyveuaXwxdXQ,simple,['classical'],"['cantopop', 'french']",[],False
+5kPsbSWuadXAb2wheoVRkf,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'country']",['children'],[],False
+3kVUvbeRdcrqQ3oHk5hPdx,simple,"['pop', 'jazz']","['indie', 'alternative', 'indie-pop', 'alt-rock']",[],False
+5pFJ8lLOUnyEaNrrf7D1KK,simple,['hip-hop'],['swedish'],[],False
+11xRVFTsfUOVt4vSVX865Q,simple,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz']",['swedish'],[],False
+2RaJjtX8uFCBykjbZdqpVy,advanced,"['classical', 'jazz']",['forro'],[],False
+0r0R5nIjDY04TfxRM10Bcb,simple,"['rock', 'hip-hop', 'classical']","['german', 'deep-house']",[],False
+6tRmpYzDIjWoRHzbJO7Cpx,simple,"['hip-hop', 'pop']",['j-rock'],[],False
+6dYjED5eEVQa9RdtR0KAM4,advanced,['jazz'],['honky-tonk'],[],False
+7FY5V3XMwlNBPitEjXowHQ,simple,['pop'],"['country', 'disco']",[],False
+2SFIMUkCdZowbeisskDdhn,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['samba', 'mpb']",[],False
+4bUqnkrDrb4f7rqmDR9yDu,advanced,['classical'],"['dubstep', 'singer-songwriter', 'dub', 'songwriter', 'british']",[],False
+3TE6ZGjhmTVpLZrn9hvfBX,advanced,['jazz'],['forro'],[],False
+6rniTPs9zN26kYnkPdFl1U,advanced,['jazz'],['indie-pop'],[],False
+4XgiICuVKb8ARTXG0kuDB1,simple,"['rock', 'electronic', 'jazz']",['cantopop'],[],False
+6eNOjuJSfKkAvbiGW90AkZ,advanced,['hip-hop'],"['french', 'techno', 'minimal-techno']",[],False
+6TqQLejnHXMGr7KcegxUND,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'country']",['blues'],[],False
+6r3JyEDH6cQyEhcUfTshpt,simple,"['country', 'pop']",['spanish'],[],False
+1CqOLQmjzVWXQTiIN5Wucs,advanced,['electronic'],"['techno', 'hardcore', 'hardstyle', 'happy']",[],False
+7xinmBXv4DpvMvitZt2maL,advanced,"['electronic', 'hip-hop']",['cantopop'],[],False
+4Qpbhxe0sO2zhvUVfODdZw,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']",['pop-film'],[],False
+2IMZYfNi21MGqxopj9fWx8,simple,"['rock', 'electronic', 'country', 'jazz']","['spanish', 'latino']",[],False
+5DuzBeOgFwViFcv00Q5PFb,advanced,"['electronic', 'hip-hop']",['k-pop'],[],False
+7Ei7ZObFHFq1YOGoYcDIPS,advanced,"['classical', 'jazz']",['salsa'],[],False
+0MeLMJJcouYXCymQSHPn8g,simple,"['classical', 'country', 'jazz']",['ambient'],[],False
+76oeXwztPqAxVg9oqozK3z,simple,"['electronic', 'pop', 'jazz']",['swedish'],[],False
+5YNi3BopLa4XtYRtzML80L,advanced,"['electronic', 'classical', 'pop', 'jazz', 'country']",['r-n-b'],[],False
+73Vk4dL8kYkbRJxWJDq1wL,simple,['hip-hop'],"['punk', 'ska', 'punk-rock']",[],False
+0kEfub5RzlZOB2zGomqVSU,simple,"['electronic', 'rock', 'classical', 'jazz', 'country']",['jazz'],['jazz'],True
+066X20Nz7iquqkkCW6Jxy6,simple,"['electronic', 'classical', 'country']","['punk', 'electronic', 'punk-rock', 'alt-rock']",['electronic'],True
+1mBXJUab9jbcHhYxMuWbxO,simple,['jazz'],['goth'],[],False
+5uGILxxiSWMniB1B4FpmOS,simple,"['rock', 'country']",['rockabilly'],[],False
+6zVSYiNDYelMzhMiZQJU7W,simple,"['rock', 'electronic', 'pop', 'jazz']",['new-age'],[],False
+5Z0rUIkdvlnx6JYqcC4aU0,advanced,"['electronic', 'rock', 'hip-hop', 'classical']",['turkish'],[],False
+4DToQR3aKrHQSSRzSz8Nzt,simple,"['hip-hop', 'country', 'jazz']","['hard-rock', 'swedish', 'garage']",[],False
+6LnJKrtFnTEGdbWQ2riWCL,simple,"['electronic', 'hip-hop', 'classical', 'pop']",['turkish'],[],False
+1eQe86RbDKRIiGZk08r9YJ,advanced,['rock'],['trance'],[],False
+5rI6C5mJm6GYXbGHhpHTu9,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']","['punk', 'ska', 'punk-rock']",[],False
+4F4pp8NUW08JuXwnoxglpN,advanced,"['electronic', 'hip-hop', 'country']","['latino', 'latin']",[],False
+6kACVPfCOnqzgfEF5ryl0x,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['bluegrass', 'country']",['country'],True
+66vYcFTYX0PoYsOOURFaGf,simple,"['country', 'jazz']",['tango'],[],False
+3CJKkU0XuElRT1z8rEtIYg,simple,"['country', 'pop', 'jazz']","['dancehall', 'german', 'detroit-techno']",[],False
+6w7j5wQ5AI5OQYlcM15s2L,advanced,"['hip-hop', 'classical', 'country']","['funk', 'hard-rock', 'metal']",[],False
+5Ndy97bmXPTeg8Cer60Rtl,simple,"['electronic', 'classical', 'rock']","['gospel', 'groove']",[],False
+78OgxRnIdBCdFBmKhP2Fz2,simple,"['rock', 'hip-hop']",['goth'],[],False
+7mUBMaZW1MXGswaneb0JTT,advanced,['electronic'],['spanish'],[],False
+1GEoj0CGGUFSqnDepUa3o9,simple,['pop'],['forro'],[],False
+473XDcWSxnSaxptauf6fg4,advanced,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']",['french'],[],False
+3Ac7ymYqL8NMoyhuU6vrNJ,simple,['electronic'],['comedy'],[],False
+6iygtKnPG7TRvDaTYcLOd6,simple,['rock'],['blues'],[],False
+0VbDAlm2KUlKI5UhXRBKWp,advanced,['hip-hop'],"['techno', 'ambient', 'minimal-techno']",[],False
+0lawSNBxNgJFQYJnQzLH8c,advanced,"['electronic', 'hip-hop']",['indie-pop'],[],False
+4IdvJZeciaa37wYr2qBpjm,advanced,['classical'],['rockabilly'],[],False
+09smRvEwonFPNjNBuidYYL,simple,"['classical', 'jazz']",['classical'],['classical'],True
+1WgXqy2Dd70QQOU7Ay074N,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'country']","['german', 'mandopop', 'show-tunes', 'pop']",['pop'],True
+25KNo5GDS6ZpLkjasaecA3,simple,"['electronic', 'rock']",['trip-hop'],[],False
+0aFGod7DM6b3O5l1AmvFwK,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['k-pop'],[],False
+5CorrQPbOid8RKf5rCpxG7,advanced,['classical'],['r-n-b'],[],False
+4AapPt7H6bGH4i7chTulpI,simple,['rock'],"['piano', 'acoustic']",[],False
+4IKVDbCSBTxBeAsMKjAuTs,advanced,"['electronic', 'hip-hop']","['edm', 'indian', 'folk', 'pop-film', 'pop', 'indie-pop']",[],False
+0PamytXHzmvPLVA2pVEHNQ,advanced,"['classical', 'pop']",['spanish'],[],False
+71wTGSTWEPSLnfe7tA2wkX,simple,"['rock', 'hip-hop', 'electronic', 'pop', 'jazz']",['turkish'],[],False
+2z4eiJkDaXYCR9kv2UuSgz,simple,"['rock', 'hip-hop', 'electronic', 'jazz', 'country']",['psych-rock'],[],False
+6DKmuXxXASTF6xaJwcTfjv,simple,"['rock', 'classical']",['psych-rock'],[],False
+5sXx89ZqVFOUKTl5g2uiST,advanced,['country'],['french'],[],False
+1K2PVoys3mzMWNafujmJvi,advanced,['pop'],"['latino', 'reggaeton']",[],False
+2uwIwpXUSnFLDvw6tfiX43,advanced,['jazz'],['funk'],[],False
+1y4HuOPsPuo8bBIzk5CXsV,advanced,"['rock', 'classical', 'country']",['cantopop'],[],False
+15YnmlNukYCFvwaFnoDwwV,advanced,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']",['guitar'],[],False
+3z6Gk257P9jNcZbBXJNX5i,simple,"['classical', 'country', 'pop']",['piano'],[],False
+40LHVA5BTQp9RxHOQ9JPYj,advanced,"['electronic', 'pop']","['world-music', 'alternative', 'alt-rock']",[],False
+0Vhz3C3dfsDd7qntznS6qR,simple,"['rock', 'classical']",['sertanejo'],[],False
+3XCnp5UV5wnNw49Xuka9qH,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz']",['cantopop'],[],False
+5UqZ7BXoccyvTHyXLk1Pk3,simple,['pop'],['turkish'],[],False
+2ye2Wgw4gimLv2eAKyk1NB,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['rock', 'hard-rock', 'metal', 'reggaeton']",['rock'],True
+5rTjH3aABAmPM5B6DZebZ7,advanced,['country'],"['mpb', 'folk']",[],False
+6rYogEVj60BCIsLukpAnwr,advanced,"['classical', 'pop']","['dubstep', 'dub']",[],False
+7HwzlRPa9Ad0I8rK0FPzzK,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['j-pop', 'anime']",[],False
+6LCFuJlEO46XKJlT3ZguIa,advanced,['country'],['dancehall'],[],False
+37ioGUZGhKk7VjWIocx8kM,simple,['hip-hop'],['french'],[],False
+63MoX25vZtzCSTvRFkAsnW,advanced,['country'],['rock-n-roll'],[],False
+1phfTBIocBW3UwqcYjaEN6,simple,"['rock', 'pop']","['reggae', 'reggaeton', 'latin']",[],False
+7evlWm7RyagYqxSQN5E6UN,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['children'],[],False
+36eqG3jM0MhxTR7Cuw7BQA,advanced,"['classical', 'country']",['idm'],[],False
+14xTevnO8kfFWuP8pXiykn,simple,['jazz'],['spanish'],[],False
+5Vz74ibGHBQaUa2ALDOH0v,advanced,['country'],['salsa'],[],False
+3EiLUeyEcA6fbRPSHkG5kb,simple,['classical'],"['hip-hop', 'latino', 'latin', 'dance', 'reggaeton', 'reggae', 'pop']",[],False
+4D9H6CaKzDTaN1EbAHypYg,simple,['rock'],['power-pop'],[],False
+3dRfiJ2650SZu6GbydcHNb,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz', 'country']","['guitar', 'disney', 'tango', 'show-tunes', 'opera']",[],False
+2k60o7SVpOKmzpuTEAG3L8,simple,['classical'],['spanish'],[],False
+7gJN8W0589FisSYJS17K54,simple,"['classical', 'pop']","['funk', 'brazil', 'reggae']",[],False
+6JW8wliOEwaDZ231ZY7cf4,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['r-n-b', 'hard-rock', 'metal', 'groove', 'brazil', 'death-metal', 'alt-rock']",[],False
+3SgHzT552wy2W8pNLaLk24,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['world-music'],[],False
+0Tr6rq2Mxqp18nD7UKSNJi,advanced,['electronic'],['new-age'],[],False
+7jdFEYD2LTYjfwxOdlVjmc,simple,"['rock', 'country', 'pop', 'jazz']","['rock', 'indie', 'alternative', 'alt-rock']",['rock'],True
+08mjMUUjyTchMHCW7evc3R,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'country']",['turkish'],[],False
+4gocL2mlvwlI1G6TAYwQYx,simple,['jazz'],['forro'],[],False
+7aFWI1ooewKlAlMparvoab,advanced,['pop'],['heavy-metal'],[],False
+39rtUmVAGX9W1e2aXE9YkF,simple,"['electronic', 'classical']",['turkish'],[],False
+3Mcii5XWf6E0lrY3Uky4cA,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']","['funk', 'hardcore']",[],False
+3XjAYzwW3zGIi0OetnEIvU,simple,"['country', 'jazz']",['turkish'],[],False
+3nVSvjNTDZJY9VTJ9Rd5UR,simple,['classical'],['brazil'],[],False
+32LHRiof0sa4taYew9i3Fa,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['blues', 'jazz', 'soul']",['jazz'],True
+5NDMothbpdpq2xHqSjrrWn,advanced,"['electronic', 'country', 'pop']","['new-age', 'soul']",[],False
+3aVoqlJOYx31lH1gibGDt3,advanced,"['electronic', 'hip-hop', 'country', 'pop']",['soul'],[],False
+6ujr1NkqbZpYOhquczUUfl,simple,"['electronic', 'country']","['rock', 'folk', 'indie-pop', 'indie']",[],False
+1FE0rls8gfQT3laAeRYNgl,advanced,"['electronic', 'classical', 'pop', 'jazz']","['honky-tonk', 'country']",[],False
+4RSyJzf7ef6Iu2rnLdabNq,advanced,['electronic'],"['reggaeton', 'reggae', 'latino', 'latin']",[],False
+7arQA31aZVS8yS6zUveWzb,advanced,['pop'],"['hardcore', 'latino', 'reggaeton']",[],False
+5WMTLWYhybOr4SExHQiu1q,advanced,"['electronic', 'classical']",['hardstyle'],[],False
+5kjGRHClVacSyllOUqU1S0,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['j-rock', 'j-pop']",[],False
+2xDZ8qyyE2Ti4wL1Ob1T7V,simple,['hip-hop'],"['edm', 'progressive-house', 'house', 'electro']",[],False
+0MZ55DwuMQ1B2TXq9lcrE4,simple,"['rock', 'hip-hop', 'jazz']",['german'],[],False
+5ZKMPRDHc7qElVJFh3uRqB,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['rockabilly', 'rock-n-roll']",[],False
+2hO4YtXUFJiUYS2uYFvHNK,advanced,"['rock', 'classical', 'jazz']",['blues'],[],False
+0XwVARXT135rw8lyw1EeWP,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['rock', 'latin']",['rock'],True
+1xd5p7u9w8mQc2nU8GwBib,simple,['pop'],"['sad', 'emo']",[],False
+1sDVuztNhGcetCLChkleDA,advanced,"['rock', 'hip-hop', 'pop']",['sertanejo'],[],False
+6O2zJ0tId7g07yzHtX0yap,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'jazz']",['hardcore'],[],False
+6czJNzpZdslGy4Vx72b4QE,simple,['electronic'],['party'],[],False
+7k9sAMsQuVuOGj5WhFKb7y,advanced,"['country', 'pop']",['new-age'],[],False
+0auu2itHTxEdAMRHvx7CyG,advanced,"['pop', 'jazz']","['funk', 'hardcore']",[],False
+3TE6ZGjhmTVpLZrn9hvfBX,advanced,"['hip-hop', 'country']",['forro'],[],False
+58ZTr51uERVdMQbfDbc5B3,advanced,['hip-hop'],['spanish'],[],False
+0wNuUG1alVKXEEiwEypprs,advanced,['pop'],['progressive-house'],[],False
+7HY8HFHBM9zrY5R9rlY3Id,advanced,['classical'],['goth'],[],False
+1mfDfLsMxYcOOZkzBxvSVW,advanced,['classical'],['country'],[],False
+3hhUgkTf3fFYGogFMbV5Wv,simple,['electronic'],['mandopop'],[],False
+7fAKtXSdNInWAIf0jVUz65,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['mpb'],[],False
+0fTav4sBLmYOAzKuJw0grL,simple,['classical'],['chill'],[],False
+5PwcOudItUhq3ciF9QwaXZ,simple,"['classical', 'country']",['german'],[],False
+30UIjoCGuL3Fa5BOc3ayNW,advanced,"['rock', 'pop']",['afrobeat'],[],False
+3vCYwrUIHugvgZEPQoZ0Yl,advanced,['jazz'],['cantopop'],[],False
+4tZwfgrHOc3mvqYlEYSvVi,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['pop', 'house', 'electro']",['pop'],True
+6eJqAWJdd8JhAN1pQGie4r,advanced,"['electronic', 'pop', 'jazz']","['alternative', 'alt-rock']",[],False
+0NsJZ5PMjqghGDuMzY7CuT,simple,['hip-hop'],"['pagode', 'sertanejo', 'forro']",[],False
+5pyF7nerLdGc4ZV3U72tdQ,simple,"['hip-hop', 'classical', 'country']",['swedish'],[],False
+5YNi3BopLa4XtYRtzML80L,advanced,"['electronic', 'hip-hop', 'country', 'pop']",['r-n-b'],[],False
+3HVdAiMNjYrQIKlOGxoGh5,advanced,"['rock', 'hip-hop', 'country', 'pop']","['industrial', 'metal', 'hard-rock', 'alternative', 'alt-rock']",[],False
+4gRmiUNKeehTv4RLAFEMLu,simple,"['electronic', 'classical']",['emo'],[],False
+0FPZ1qlAc7JU5H8ZsE7qpl,advanced,['rock'],['swedish'],[],False
+4hf3caW9H8uFwwbv5pFjcg,advanced,['electronic'],['deep-house'],[],False
+1ilhXoWIlGxz3fM4B24mNo,simple,['country'],['power-pop'],[],False
+6tZxUxheS7w3953cQFOXkd,advanced,['country'],['salsa'],[],False
+5uh8Bhewltd8j0TLZjNImc,advanced,"['electronic', 'pop']",['trip-hop'],[],False
+3vDpQbGnzRbRVirXlfQagB,simple,['rock'],"['country', 'alternative', 'singer-songwriter', 'songwriter']",[],False
+4phGZZrJZRo4ElhRtViYdl,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'jazz', 'country']","['kids', 'indie', 'acoustic', 'rock']",['rock'],True
+4rulVipLmUL2Mg67SIUmCO,advanced,['pop'],['trance'],[],False
+5a2EaR3hamoenG9rDuVn8j,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['funk'],[],False
+5sSzCxHtgL82pYDvx2QyEU,advanced,"['rock', 'hip-hop', 'country', 'pop']","['hip-hop', 'pop', 'pop-film']","['hip-hop', 'pop']",True
+1YLxQZIGsaZq9rvFu8zeRz,advanced,['country'],"['j-rock', 'j-pop', 'anime']",[],False
+5ND0mGcL9SKSjWIjPd0xIb,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'country']","['punk', 'punk-rock']",[],False
+1LZEQNv7sE11VDY3SdxQeN,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['rock', 'disco']",['rock'],True
+09mvgMBvJkxarNIDGdwPWg,advanced,['country'],['goth'],[],False
+6ogXCiVOaz2afPmMNHph7Z,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['french'],[],False
+2RSmBT9gH02j53dMSw982t,advanced,"['electronic', 'hip-hop']",['anime'],[],False
+3g0RlUGYDE7rdAJSnLkNOv,advanced,"['electronic', 'rock']",['soul'],[],False
+6CrQKZeuSKNYgrE7PeYqJ1,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['alt-rock'],[],False
+2utNxkLhreF1oIfO8kQT3q,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['british'],[],False
+4IyPs1rPOAQOnXeqUTjty4,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz']",['salsa'],[],False
+5ypxebeHEIXjMtJb17uJlI,simple,['country'],"['alternative', 'alt-rock']",[],False
+7qieEljaoUd5fJn3uL0w6X,advanced,['jazz'],['hardstyle'],[],False
+53Z2RNY4OYJ0Galu6AWzxF,advanced,['electronic'],['world-music'],[],False
+1ZqkYyZttThOyOQx22221T,advanced,"['electronic', 'classical', 'country', 'jazz']",['blues'],[],False
+2P5sC9cVZDToPxyomzF1UH,advanced,['hip-hop'],['emo'],[],False
+6WeDO4GynFmK4OxwkBzMW8,advanced,['classical'],['indie-pop'],[],False
+6YCM9JwkqdEFQSzztmh4Kb,simple,['hip-hop'],"['deep-house', 'groove']",[],False
+5pHxqQIoEFTV7nyZPHZtOE,simple,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['k-pop', 'hip-hop', 'malay']",[],False
+5WMTLWYhybOr4SExHQiu1q,advanced,"['rock', 'classical', 'country']",['hardstyle'],[],False
+7hbH1qupmU6HxVBjWJItlq,advanced,['electronic'],['acoustic'],[],False
+1BanDVpS18UOTBMdv5VgEy,advanced,['pop'],['guitar'],[],False
+4jCduxx9HzFKS0RrRAtVXD,advanced,"['rock', 'electronic', 'pop', 'jazz', 'country']",['rock-n-roll'],[],False
+4rdSHzO4enUlVxdQeHPGTp,advanced,"['hip-hop', 'pop']",['mandopop'],[],False
+6zZrFenNe3YPttxZsnQQs1,simple,['rock'],"['hip-hop', 'pop']",[],False
+22JbAaWA5Abf5esf6N4PHY,simple,['hip-hop'],['classical'],[],False
+0AkpPlFLnr0VQwZQeMGht0,simple,['rock'],"['house', 'disco']",[],False
+159cwGtgCzNpyHWY6tzihH,simple,['jazz'],"['electronic', 'deep-house', 'disco']",[],False
+3df3XLKuqTQ6iOSmi0K3Wp,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['cantopop', 'mandopop']",[],False
+5J6L7N6B4nI1M5cwa29mQG,simple,"['electronic', 'hip-hop']","['bluegrass', 'country', 'opera']",[],False
+2F3KtUVtrt2GLjcl6pB4cz,advanced,['pop'],"['k-pop', 'hip-hop', 'pop', 'pop-film']",['pop'],True
+40dDbzt73FjgMz9bUK65R5,simple,['rock'],['gospel'],[],False
+38unGip4o3KhMfqHdHWB7K,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop']",['comedy'],[],False
+3rRmDmzPcAFwcUDvG5gBqO,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'country']",['soul'],[],False
+0Zy4ncr8h1jd7Nzr9946fD,simple,"['electronic', 'hip-hop']","['industrial', 'goth']",[],False
+7zW6wPmVLv4JDJM271gbFc,simple,"['rock', 'classical', 'pop', 'jazz', 'country']",['ambient'],[],False
+2aaGbpl5Y2ykZsNFZM6ofw,advanced,"['country', 'jazz']","['ska', 'swedish']",[],False
+4RWsSjLE6TMBwdYzHj2NiO,advanced,['rock'],['folk'],[],False
+4D9H6CaKzDTaN1EbAHypYg,advanced,['hip-hop'],['power-pop'],[],False
+4A8BXQviabJAmX51XaXcLN,advanced,['country'],['tango'],[],False
+4FMGD43a8aLM0LRKXDSXne,advanced,"['electronic', 'rock', 'hip-hop', 'classical']","['classical', 'folk']",['classical'],True
+7k5jeohQCF20a8foBD9ize,simple,"['rock', 'hip-hop', 'jazz']",['heavy-metal'],[],False
+2rNgr1pkSDfxQTYhqCT45D,advanced,"['rock', 'country', 'pop', 'jazz']",['turkish'],[],False
+1R7Wis2hE4DXcTYaJsqM8J,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']",['mandopop'],[],False
+5NipqMGsY4AUeb7kGT8aVz,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['emo'],[],False
+1txC4MvuCHFRrtRiy4cwnR,simple,['hip-hop'],['j-pop'],[],False
+4l3QLs54bIREe8aDr8o3Iq,simple,['pop'],"['punk', 'swedish']",[],False
+5A0Bu9azuFEnud3q7t0V2r,advanced,"['classical', 'pop']","['dancehall', 'swedish']",[],False
+57LYzLEk2LcFghVwuWbcuS,simple,"['classical', 'jazz']",['dancehall'],[],False
+0FBRY66KVaAiddGVefikLB,simple,['country'],"['deep-house', 'groove']",[],False
+0qqGnmHBX2yVvCITRAvuRD,advanced,"['electronic', 'classical', 'pop']",['bluegrass'],[],False
+75S3W5oQTF1Wu3OCy2jvJ2,advanced,['pop'],['disco'],[],False
+1sPg5EHuQXTMElpZ4iUgXe,advanced,"['classical', 'pop', 'jazz']","['mpb', 'folk']",[],False
+03SZmfKAgYRQKUwy0EoJUa,simple,"['rock', 'electronic', 'pop']","['hip-hop', 'indian', 'k-pop', 'classical', 'pop-film', 'pop']",['pop'],True
+0ZUvK7zGdXLd78mQr3t1Tw,advanced,"['electronic', 'classical']","['indie', 'indie-pop']",[],False
+5pVRwX5ZQR7hfJ18w8ZYkl,advanced,"['country', 'classical', 'pop']",['german'],[],False
+2FDsdMev4pzIXwoJGXi9zf,advanced,"['rock', 'electronic']",['french'],[],False
+1kK9HRCnY3kiEgiEZIjHVH,advanced,"['electronic', 'hip-hop']","['j-rock', 'j-pop']",[],False
+0SCbttzoZTnLFebDYmAWCm,simple,"['classical', 'country', 'jazz']",['club'],[],False
+1tttI1iC4FsS6BM5l38oe5,advanced,"['rock', 'classical', 'country']",['rock-n-roll'],[],False
+18mGtkaRoIjbOaGT1rykKP,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz']",['party'],[],False
+1dVbVQZjRGDjQmHD8oiS8k,advanced,"['electronic', 'country']",['mandopop'],[],False
+2wPsNCwhEGb0KvChZ5DD52,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['k-pop', 'pop-film', 'malay']",[],False
+5VX8hxrcfJWwaTLiqGUHG3,advanced,['jazz'],"['alternative', 'alt-rock']",[],False
+0OjAaymO59uGiFmfpJrQpl,advanced,"['hip-hop', 'classical', 'pop', 'jazz', 'country']",['turkish'],[],False
+4aEnNH9PuU1HF3TsZTru54,advanced,['country'],['chicago-house'],[],False
+4A4X3dAnue0OcKTt9J5A9c,simple,"['electronic', 'hip-hop', 'country']",['new-age'],[],False
+6nDtQCSWqly8rUM8s0JZa5,advanced,"['hip-hop', 'jazz']","['ska', 'heavy-metal']",[],False
+2OrCYFzQYE1TmevdYARnU1,simple,['jazz'],['cantopop'],[],False
+5dMnvpYEfXvSexjwnSRH5n,simple,['classical'],"['world-music', 'country']",[],False
+1f8KqVQNiSJ95tiWLjTevq,advanced,"['rock', 'electronic', 'jazz']",['folk'],[],False
+6po2f29ob2NrxTHXbsSS9i,simple,['country'],"['punk', 'punk-rock']",[],False
+6DPYiyq5kWVQS4RGwxzPC7,advanced,"['electronic', 'classical']","['hip-hop', 'r-n-b', 'j-pop', 'soul', 'j-dance', 'funk', 'hardcore']",[],False
+2wkoKEfS6dXwThbyTnZWFU,advanced,"['rock', 'classical']","['reggae', 'spanish', 'latino', 'reggaeton']",[],False
+3dUltShd2gJQc98Kc7Syit,simple,['pop'],['trance'],[],False
+03UTtO2Zq2GKk4gQRY9zq6,simple,['classical'],['swedish'],[],False
+62nVRNDLaS8m1p31F6omGw,advanced,"['hip-hop', 'classical']",['latin'],[],False
+6AWdGez5g1jxpfl9XD4wI3,simple,['country'],['soul'],[],False
+7Lvg39k5XgXevGR767ikYI,simple,['hip-hop'],"['punk', 'punk-rock', 'hard-rock', 'hardcore']",[],False
+75jNCko3SnEMI5gwGqrbb8,simple,['rock'],"['funk', 'indie', 'soul']",[],False
+3JAjt6oAXVTMvCYHsc0tIC,simple,"['hip-hop', 'country', 'pop']",['turkish'],[],False
+69VgCcXFV59QuQWEXSTxfK,advanced,"['electronic', 'hip-hop', 'country', 'jazz']","['blues', 'acoustic']",[],False
+5q4N33QzlyTfRRNq4T1gH9,simple,"['rock', 'jazz']","['reggae', 'mpb', 'brazil', 'sertanejo']",[],False
+3iUjRVvYCsMfz7tuAQtBDI,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'country']",['synth-pop'],[],False
+2FXC3k01G6Gw61bmprjgqS,advanced,"['rock', 'electronic', 'classical', 'jazz', 'country']","['edm', 'singer-songwriter', 'electro', 'songwriter', 'country', 'house']",['country'],True
+5zwnyjAYKiyVoXPMtfdcXd,simple,['classical'],['rock-n-roll'],[],False
+3alW3LYQS8K29z8C8NSLIX,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['disco'],[],False
+5dMPhj9s9v91MpdGNpInLy,advanced,"['hip-hop', 'classical', 'pop']","['j-rock', 'turkish', 'jazz', 'psych-rock']",[],False
+2ghByd8ucnRTWceSAnAZ0G,advanced,"['electronic', 'pop']","['r-n-b', 'rock-n-roll']",[],False
+2g0QLUYku8AuPVK2udRV7i,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['cantopop'],[],False
+2FBDDo06NZR5B7qOzmMxq9,advanced,['jazz'],['goth'],[],False
+09ExrWYC2EPtY0IPZ2gk8W,simple,"['rock', 'country', 'jazz']","['punk', 'swedish']",[],False
+4V8Sr092TqfHkfAA5fXXqG,advanced,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']","['spanish', 'latin', 'dancehall', 'j-dance', 'pop', 'show-tunes']",['pop'],True
+1txC4MvuCHFRrtRiy4cwnR,simple,['rock'],['j-pop'],[],False
+7t5H3uQv0Zw6cQUnSTF5BB,simple,['country'],['k-pop'],[],False
+3yDRVuxUjUO7l4tJirgCJ3,advanced,"['rock', 'country', 'jazz']","['turkish', 'jazz']",['jazz'],True
+5hHNaYRpbcz1qo09jeVcg8,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['j-rock'],[],False
+3CJKkU0XuElRT1z8rEtIYg,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']","['dancehall', 'german', 'detroit-techno']",[],False
+2gaFnEQydJdWNkT17NLZm3,simple,"['electronic', 'hip-hop', 'classical', 'jazz']","['electronic', 'world-music']",['electronic'],True
+3BmGtnKgCSGYIUhmivXKWX,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['opera'],[],False
+6qF0CJP412Gd50Rn1sFg2o,simple,"['electronic', 'rock', 'hip-hop', 'classical']","['r-n-b', 'rock-n-roll']",[],False
+0rJEJ9T9JwC6ajdnMeqREY,simple,"['rock', 'classical']","['dancehall', 'swedish']",[],False
+4rGrN4XDYhP6dUAZMvcuHr,simple,"['classical', 'country', 'jazz']",['swedish'],[],False
+6byQKddO1b34lXC2ZEjehQ,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['punk', 'punk-rock', 'alt-rock']",[],False
+0h9smro0z3HqUbD94jotU8,simple,"['rock', 'hip-hop', 'electronic', 'pop', 'jazz']","['soul', 'disco']",[],False
+3HpdzWUn8T827FFvfJhioT,advanced,"['hip-hop', 'jazz']",['salsa'],[],False
+4akybxRTGHJZ1DXjLhJ1qu,advanced,"['rock', 'electronic']",['world-music'],[],False
+6cR40PCkvUGZaRw1ZZ9q22,simple,"['electronic', 'classical']",['guitar'],[],False
+45O9BwPMyywM755SYUK0sP,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['psych-rock'],[],False
+5xSx2FM8mQnrfgM1QsHniB,advanced,"['hip-hop', 'jazz']","['spanish', 'latino', 'latin', 'electro', 'reggaeton', 'reggae', 'alternative', 'alt-rock']",[],False
+7ya3wFqG9X35S7L7XSrE2i,advanced,"['hip-hop', 'jazz']",['mandopop'],[],False
+2BWfZGPtsjRlRp7JTDqI45,advanced,['pop'],"['trip-hop', 'synth-pop']",[],False
+0mV4UQ0gHg59AAUtg968pX,advanced,['electronic'],"['pop', 'pop-film', 'malay']",[],False
+21451j1KhjAiaYKflxBjr1,simple,"['country', 'pop']","['hip-hop', 'latino', 'reggaeton', 'latin', 'reggae']",[],False
+1Nl2RRbigQuX1TqV1tSPHa,simple,"['rock', 'country', 'jazz']",['salsa'],[],False
+6k6dimE4a6OFnD0HWmkIUW,simple,"['electronic', 'pop']","['hip-hop', 'indian', 'pop', 'pop-film']",['pop'],True
+1moxjboGR7GNWYIMWsRjgG,advanced,"['rock', 'electronic', 'classical', 'jazz']",['alternative'],[],False
+4DuhYdfd2jHMdaqYVYZp04,simple,['hip-hop'],['alt-rock'],[],False
+6AF5wB3IFmMHKsVtpkL6SS,advanced,"['classical', 'jazz']",['romance'],[],False
+4RWsSjLE6TMBwdYzHj2NiO,advanced,['country'],['folk'],[],False
+6roFdX1y5BYSbp60OTJWMd,advanced,"['classical', 'jazz']",['country'],[],False
+2KsP6tYLJlTBvSUxnwlVWa,simple,"['electronic', 'hip-hop', 'country']","['edm', 'dance']",[],False
+32vWCbZh0xZ4o9gkz4PsEU,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['honky-tonk', 'country', 'world-music']",['country'],True
+46oL0QioEQMSSvkxxifCok,advanced,"['rock', 'country']",['drum-and-bass'],[],False
+4bUqnkrDrb4f7rqmDR9yDu,advanced,['rock'],"['dubstep', 'singer-songwriter', 'dub', 'songwriter', 'british']",[],False
+11kBu957KTYoAltZHDm8gW,simple,"['classical', 'country', 'pop', 'jazz']",['world-music'],[],False
+57Pw3FSi1qi2fOY4wKOKjK,advanced,"['rock', 'country', 'pop']","['house', 'disco']",[],False
+4DToQR3aKrHQSSRzSz8Nzt,advanced,"['rock', 'hip-hop', 'classical']","['hard-rock', 'swedish', 'garage']",[],False
+5CQwTyh3FGzSa7U0CtAdyA,simple,"['rock', 'electronic', 'country', 'pop']",['mandopop'],[],False
+5QpQ8Zu2s3aMjYf88au1Le,simple,"['electronic', 'classical', 'pop', 'jazz', 'country']","['metal', 'turkish']",[],False
+5VAHm7V5mnsxvQrWw3KHmx,advanced,"['electronic', 'rock', 'country', 'jazz']",['rockabilly'],[],False
+5skZhjSLizA2G1bJQp2iNM,simple,['pop'],['punk-rock'],[],False
+20oQv3LStCKCjI9oQ0JNha,advanced,['classical'],['metalcore'],[],False
+3cbd5GWGOknxmFAe77MDbk,simple,"['rock', 'hip-hop', 'classical', 'jazz', 'country']","['punk', 'j-rock', 'j-pop', 'emo', 'punk-rock']",[],False
+4LdArZAC1QPQdyz8JNOYVW,simple,"['electronic', 'hip-hop', 'pop', 'jazz', 'country']",['salsa'],[],False
+39T6qqI0jDtSWWioX8eGJz,simple,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']","['folk', 'singer-songwriter', 'blues', 'songwriter', 'hard-rock', 'country']",['country'],True
+35U9lQaRWSQISxQAB94Meo,simple,"['electronic', 'hip-hop', 'rock', 'jazz', 'country']","['folk', 'country']",['country'],True
+5UqyE5tsMWcrOAjOtROW6B,simple,['pop'],"['k-pop', 'pop', 'pop-film']",['pop'],True
+457qPvtiBTIl6LR4dZiKZy,advanced,"['electronic', 'rock', 'classical', 'jazz', 'country']",['death-metal'],[],False
+13YmWQJFwgZrd4bf5IjMY4,advanced,"['hip-hop', 'classical']","['bluegrass', 'country']",[],False
+4ZMaiDLfxDaoG7ULXgcnDb,simple,['hip-hop'],"['german', 'goth']",[],False
+0cXE2SrE0M4Vn7F2NVzG6q,advanced,"['rock', 'hip-hop']","['german', 'party']",[],False
+0bGGvfpbJAFYj1rX6ScbbJ,advanced,['rock'],['disney'],[],False
+2yPOqQXgXAw3TVjCNReIrD,advanced,['classical'],['j-pop'],[],False
+1A5QJAC1vdhbhPE25Q0x0f,advanced,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']","['r-n-b', 'reggae', 'brazil', 'alternative', 'alt-rock']",[],False
+0padwH2BcP3olMtXhfW24N,simple,"['rock', 'electronic', 'jazz']",['sertanejo'],[],False
+0GNq4xh8uFCyihPurnunf7,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['mpb', 'brazil', 'r-n-b']",[],False
+0wvji3X9BFRc6KORiVgN8p,advanced,['pop'],['malay'],[],False
+1XlTr7C0vwBmlpnsN8OMhu,advanced,['jazz'],['guitar'],[],False
+08j69Ndyx1P7RLO3Janb5P,simple,"['hip-hop', 'classical', 'pop']",['trip-hop'],[],False
+5q8HGNo0BjLWaTAhRtbwxa,advanced,"['electronic', 'hip-hop', 'pop', 'jazz', 'country']","['grunge', 'groove']",[],False
+2GaayiIs1kcyNqRXQuzp35,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['rockabilly', 'rock-n-roll']",[],False
+3rfgbfpPSfXY40lzRK7Syt,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['funk', 'soul', 'disco']",[],False
+7uriYlc9ETgOg8VPFbdnbE,simple,"['hip-hop', 'pop']",['brazil'],[],False
+6rCSN5ZYcBpBWIY2GEiKdQ,advanced,['country'],['party'],[],False
+28y6CyJNkGNjJQKrlx4AmN,advanced,"['country', 'jazz']","['edm', 'progressive-house', 'dance', 'electro', 'house']",[],False
+1fQt5j7DTPuAOjdbTYgWav,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'country']",['spanish'],[],False
+17U2ImH5IyYMvjkCfPhMHT,simple,['rock'],['synth-pop'],[],False
+78SHxLdtysAXgywQ4vE0Oa,simple,"['hip-hop', 'country']","['grunge', 'metal', 'alternative', 'alt-rock']",[],False
+0yFvXd36g5sNKYDi0Kkvl8,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'country']","['samba', 'mpb', 'brazil', 'jazz']",[],False
+0Xf8oDAJYd2D0k3NLI19OV,simple,"['electronic', 'rock', 'classical', 'pop', 'country']","['funk', 'soul', 'disco']",[],False
+7s4pqcP55465iBSnJ7hrFM,simple,['classical'],['children'],[],False
+4aJTB79uwT4sP0Nb8QGWHc,simple,"['hip-hop', 'jazz']",['country'],[],False
+49CE2ffZ6Z3zeYSDauSKck,simple,"['hip-hop', 'country']","['edm', 'indian', 'r-n-b', 'progressive-house', 'dance', 'electro', 'pop', 'house']",[],False
+7MynOMOTsGz8NFcPUImWAp,advanced,"['electronic', 'classical', 'pop', 'jazz', 'country']",['new-age'],[],False
+0IecGJbdBeYSOVtSPRehh5,advanced,"['rock', 'pop']","['psych-rock', 'disco']",[],False
+1iuGd0kNu2eqLwP9DFGCNY,simple,['country'],['hip-hop'],[],False
+1By9QBFnjZAoI83BZppHlt,simple,"['country', 'jazz']",['country'],['country'],True
+2bEPloIrEwXQwm9myrXW2P,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['hard-rock'],[],False
+79hrYiudVcFyyxyJW0ipTy,simple,"['classical', 'country', 'jazz', 'pop']","['folk', 'indie']",[],False
+3nlpTZci9O5W8RsNoNH559,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['spanish', 'show-tunes', 'latin']",[],False
+63MQldklfxkjYDoUE4Tppz,advanced,"['electronic', 'jazz']","['french', 'indie']",[],False
+2zpFG5cvw00QmrYTUsjApa,advanced,['rock'],['disco'],[],False
+1kb9YssvADeiGvCUwJzbdT,advanced,"['rock', 'electronic', 'classical', 'jazz']",['trance'],[],False
+4bPiOPI4V99cepEftvBYak,advanced,"['rock', 'hip-hop', 'electronic', 'pop', 'jazz', 'country']",['r-n-b'],[],False
+2W8UTum7bU7ue6m0r14H97,simple,"['electronic', 'classical', 'jazz']",['disco'],[],False
+3HJIB8sYPyxrFGuwvKXSLR,simple,"['rock', 'pop']",['r-n-b'],[],False
+23fqKkggKUBHNkbKtXEls4,advanced,['electronic'],"['edm', 'electronic', 'rock', 'progressive-house', 'swedish', 'dance', 'electro', 'deep-house', 'soul', 'synth-pop', 'house']",['electronic'],True
+0eu0y7eJ5NMo07NEQEIq1V,advanced,"['rock', 'classical']",['synth-pop'],[],False
+3oKRxpszQKUjjaHz388fVA,advanced,['electronic'],"['soul', 'deep-house', 'disco']",[],False
+7ry8L53T4oJtSIogGYuioq,advanced,['hip-hop'],"['electronic', 'techno', 'minimal-techno', 'french']",[],False
+5ILMkt5lW4KAyTXMNYWaGF,advanced,"['rock', 'electronic', 'pop', 'jazz']","['dancehall', 'goth', 'swedish']",[],False
+6Nm62oNQCdPxVoiQtFSksF,advanced,"['electronic', 'hip-hop', 'country', 'jazz']",['alt-rock'],[],False
+7IgzsWd4tWIn70uh6dAq8d,simple,"['hip-hop', 'classical', 'pop', 'jazz']",['turkish'],[],False
+3SJmOjz3pGeZWrnfHuenDO,advanced,['classical'],['children'],[],False
+1cHFz6lrt7KAsBV8j2Ny1g,simple,"['electronic', 'hip-hop', 'rock', 'pop']",['blues'],[],False
+2idymNTKUdnTxforkb12Mw,advanced,['classical'],['power-pop'],[],False
+6DIS6PRrLS3wbnZsf7vYic,advanced,"['pop', 'jazz']","['rock', 'alternative', 'alt-rock']",[],False
+74pSnYkITpgS26sL4xouhZ,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']",['guitar'],[],False
+0WUphJOGHE5i95IeR87hsO,simple,['hip-hop'],['synth-pop'],[],False
+6diiyZ15AVZoSxzAyjIYJT,simple,"['classical', 'country']","['progressive-house', 'trance']",[],False
+7nzSoJISlVJsn7O0yTeMOB,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['classical', 'anime', 'new-age']",['classical'],True
+4AqIRTZF6DDmKmdorgFug6,simple,"['hip-hop', 'jazz']","['ska', 'hardcore']",[],False
+6S2tas4z6DyIklBajDqJxI,advanced,['hip-hop'],['trance'],[],False
+3Y3xIwWyq5wnNHPp5gPjOW,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['rock'],['rock'],True
+4PjY2961rc0MHE9zHYWEnH,advanced,['country'],['mandopop'],[],False
+1CD77o9fbdyQFrHnUPUEsF,simple,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['j-rock', 'psych-rock', 'blues', 'british', 'hard-rock']",[],False
+25KNo5GDS6ZpLkjasaecA3,advanced,"['classical', 'country']",['trip-hop'],[],False
+1MK0sGeyTNkbefYGj673e9,advanced,"['rock', 'country']","['black-metal', 'death-metal']",[],False
+5HAtRoEPUvGSA7ziTGB1cF,simple,"['rock', 'classical', 'jazz']","['trip-hop', 'ambient']",[],False
+3kHVioJpVxlazAAKQ64pC1,advanced,"['electronic', 'hip-hop', 'country']","['dubstep', 'malay']",[],False
+2eFv7NVs8R6Go7msuqikeg,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['opera'],[],False
+1fB70H0nL0avbtQEGi8pLE,simple,['pop'],"['reggae', 'brazil']",[],False
+3QSQFmccmX81fWCUSPTS7y,advanced,"['hip-hop', 'country', 'pop']","['edm', 'progressive-house', 'house']",[],False
+0uxCcs6uoQy6StkrWS1QjW,simple,['pop'],"['disney', 'show-tunes']",[],False
+0jnsk9HBra6NMjO2oANoPY,advanced,"['electronic', 'hip-hop']",['dance'],[],False
+4l0PmbNvFq3m5JaUuAPbcB,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['reggae'],[],False
+5Q30fhTc0Sl0Q4C5dOjhhQ,simple,"['rock', 'hip-hop', 'jazz']",['spanish'],[],False
+6FQqZYVfTNQ1pCqfkwVFEa,advanced,"['pop', 'jazz']",['indie'],[],False
+7gfRiWYacImpHbcXRpIl5F,simple,"['rock', 'country', 'pop']",['swedish'],[],False
+2xZHADRPl17tm8FPthebhR,simple,['classical'],['synth-pop'],[],False
+5vngPClqofybhPERIqQMYd,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['rock', 'country']","['rock', 'country']",True
+0hUadX7xdewBFB84OcLRgG,advanced,['electronic'],"['brazil', 'gospel']",[],False
+0TcYeHEK9sBtv7xPbKhzHz,advanced,['pop'],['punk'],[],False
+0c7d9V8rjfT6tzojfBfRf5,simple,"['rock', 'hip-hop', 'pop']",['show-tunes'],[],False
+64M6ah0SkkRsnPGtGiRAbb,simple,['jazz'],"['edm', 'indie', 'progressive-house', 'dance', 'electro', 'pop', 'indie-pop', 'german', 'house']",[],False
+4gSsv9FQDyXx0GUkZYha7v,simple,['rock'],['progressive-house'],[],False
+1ZjAT2nTrzDIXFfsQ2hWJk,simple,['electronic'],['grunge'],[],False
+1vEN3d3dJbmdHQpXD6AIkL,simple,['jazz'],"['samba', 'brazil', 'r-n-b', 'hard-rock']",[],False
+32Jb1X3wSmmoHj2epZReZA,simple,"['hip-hop', 'country', 'pop']","['guitar', 'metal']",[],False
+1nVq0hKIVReeaiB3xJgKf0,advanced,"['rock', 'country']","['punk', 'indie', 'synth-pop']",[],False
+6sJ8TvVdY3NLFxtG4TESzC,simple,['rock'],['heavy-metal'],[],False
+7rPqFVgJYARiFsLDlN6W6y,advanced,"['electronic', 'country']","['samba', 'mpb']",[],False
+5YNgVaI5vgMjBLel7QShBe,advanced,['classical'],['ambient'],[],False
+3LokxmaXXZpL7sLZASDzCS,simple,['electronic'],['jazz'],[],False
+1y4HuOPsPuo8bBIzk5CXsV,simple,"['rock', 'classical', 'jazz']",['cantopop'],[],False
+2oQJQUIpJFFnfKvHJA0xBu,simple,['country'],['new-age'],[],False
+2zgG1GPDvjaBgxeQaVXI14,advanced,['pop'],['metalcore'],[],False
+1MK0sGeyTNkbefYGj673e9,advanced,"['rock', 'jazz']","['black-metal', 'death-metal']",[],False
+49tPWZ7vQeE7VscuIHqrn6,advanced,['classical'],['club'],[],False
+5DuzBeOgFwViFcv00Q5PFb,simple,['rock'],['k-pop'],[],False
+1DXylZlWbVvlckNqwvjTEt,simple,"['electronic', 'hip-hop', 'country', 'jazz']",['industrial'],[],False
+6XwwFnewNgWp81MYMK8zLq,simple,['jazz'],"['progressive-house', 'house']",[],False
+6kq4GHwUcUojGIu0ziSNXf,simple,['hip-hop'],"['reggaeton', 'reggae', 'latino', 'latin']",[],False
+5A0SFJQSdSjFHGcndiGT1s,advanced,"['electronic', 'country', 'pop']",['world-music'],[],False
+6Nm62oNQCdPxVoiQtFSksF,simple,"['electronic', 'hip-hop', 'classical', 'pop']",['alt-rock'],[],False
+0FBRY66KVaAiddGVefikLB,advanced,['jazz'],"['deep-house', 'groove']",[],False
+6vuD08WKtmp1yc7kQx1rBm,advanced,"['hip-hop', 'jazz']",['disco'],[],False
+7s4pqcP55465iBSnJ7hrFM,advanced,['classical'],['children'],[],False
+11xRVFTsfUOVt4vSVX865Q,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['swedish'],[],False
+6bt8AKXF0E1m0IoI0o5I4N,simple,"['hip-hop', 'pop']","['party', 'disco']",[],False
+3Nk2T3DZVBvPRO5BBSrklE,simple,['country'],['chicago-house'],[],False
+0gO5Vbklho8yrBrUdHhuLH,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'jazz', 'country']","['brazil', 'gospel', 'metal']",[],False
+6h2bWHWTJL38N8dqocVaif,simple,"['classical', 'pop']","['hard-rock', 'metal']",[],False
+2urF8dgLVfDjunO0pcHUEe,advanced,"['electronic', 'jazz']",['latin'],[],False
+38zyliF0xdJKS7k1BIEuL6,simple,"['classical', 'jazz']","['salsa', 'j-pop', 'jazz']",['jazz'],True
+7v9Il42LvvTeSfmf1bwfNx,simple,"['hip-hop', 'classical', 'jazz']",['mandopop'],[],False
+1b81zU0IfjHE8krv2IZ0Hf,advanced,"['rock', 'country']","['hardcore', 'techno']",[],False
+5e4Dhzv426EvQe3aDb64jL,advanced,"['electronic', 'hip-hop', 'classical', 'jazz', 'country']","['country', 'disco']",['country'],True
+0tLjWOxzh42O8gr0nFzv45,simple,"['hip-hop', 'jazz']",['classical'],[],False
+4tvKz56Tr39bkhcQUTO0Xr,simple,"['electronic', 'hip-hop', 'classical', 'pop']",['folk'],[],False
+2o08sCWF5yyo2G4DCiT7T9,simple,['country'],"['hip-hop', 'house']",[],False
+57rIw0vk3eEuJlVblR4CrE,advanced,['hip-hop'],['blues'],[],False
+7zyObVag8rUjItn71SkIrh,advanced,['electronic'],"['j-rock', 'j-pop', 'alternative', 'alt-rock']",[],False
+7mEIug7XUlQHikrFxjTWes,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['folk', 'singer-songwriter', 'songwriter']",[],False
+2mG8HHQ9S9kcbjcrb5N1FE,advanced,"['electronic', 'hip-hop', 'pop', 'jazz', 'country']","['j-rock', 'j-pop', 'synth-pop']",[],False
+4npEfmQ6YuiwW1GpUmaq3F,advanced,"['rock', 'electronic', 'country']","['edm', 'progressive-house', 'spanish', 'dance', 'electro', 'disco', 'trance', 'pop', 'country', 'house']",['country'],True
+5gPEo032lzARtzuVqJIm9o,simple,"['electronic', 'hip-hop', 'pop', 'jazz']",['rock-n-roll'],[],False
+1oSgjdbgLYULVmEBojPRw8,advanced,['jazz'],['sertanejo'],[],False
+5vWJrDpmd5vrDpdmgxqC5u,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['cantopop'],[],False
+6rYogEVj60BCIsLukpAnwr,advanced,"['rock', 'pop']","['dubstep', 'dub']",[],False
+2wMcQIxzH2LYHJZNxo9FcN,advanced,"['hip-hop', 'country', 'pop']",['disco'],[],False
+6FXMGgJwohJLUSr5nVlf9X,advanced,"['electronic', 'hip-hop', 'pop', 'jazz', 'country']","['electronic', 'trip-hop']",['electronic'],True
+5WMTLWYhybOr4SExHQiu1q,simple,"['electronic', 'jazz']",['hardstyle'],[],False
+6Piel9jEbV4Qb18Yw1B2dI,simple,['pop'],['drum-and-bass'],[],False
+0r9Q7acXxkDPoqfRfAb9Aw,simple,"['electronic', 'classical', 'rock']",['heavy-metal'],[],False
+1gR0gsQYfi6joyO1dlp76N,simple,"['hip-hop', 'classical']",['electronic'],[],False
+6U2dgcU46Iy9pF3RQBj5hG,advanced,['rock'],"['j-rock', 'j-pop']",[],False
+2aS6jYh7ysTL1ZUsHneNgM,advanced,['jazz'],['synth-pop'],[],False
+7EJB9F3fv0x2ezht730D7F,advanced,['hip-hop'],"['turkish', 'songwriter', 'singer-songwriter']",[],False
+4DWnSG0RYPAds8EIKY26q3,simple,"['hip-hop', 'country']",['industrial'],[],False
+0WCbmGMzwvFFx0JT8k7THP,simple,"['rock', 'electronic', 'country', 'jazz']",['electronic'],['electronic'],True
+177N2fB1WvNBCQ4epjMQ3O,advanced,"['pop', 'jazz']",['guitar'],[],False
+7Ksq8BTaGcbM7OgVQi3y8f,simple,"['electronic', 'pop']",['salsa'],[],False
+34jw2BbxjoYalTp8cJFCPv,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['kids', 'hard-rock']",[],False
+7mEIug7XUlQHikrFxjTWes,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['folk', 'singer-songwriter', 'songwriter']",[],False
+1G1mX30GpUJqOr1QU2eBSs,simple,"['rock', 'classical', 'pop', 'jazz']",['synth-pop'],[],False
+6YMWV5AeYoZymMMDonMfsA,advanced,"['electronic', 'hip-hop', 'classical', 'jazz', 'country']","['samba', 'pagode']",[],False
+3yzQHdj9G34CVZ5rVUDrOM,advanced,['jazz'],['j-pop'],[],False
+2icB5yGi569VGjYogZtSvT,advanced,['jazz'],['garage'],[],False
+2RJBv9wXbW6m539q9NOfW1,simple,"['rock', 'hip-hop', 'electronic', 'pop', 'country']",['french'],[],False
+0jJNGWrpjGIHUdTTJiIYeB,advanced,"['hip-hop', 'pop']","['grunge', 'alt-rock']",[],False
+3ytvFBT8M647H3cNQdCjhF,simple,['electronic'],['salsa'],[],False
+0jJNGWrpjGIHUdTTJiIYeB,simple,"['hip-hop', 'classical', 'country']","['grunge', 'alt-rock']",[],False
+3tHD07u1ON4uHxmnT9rwqZ,simple,['rock'],"['hip-hop', 'indian', 'pop', 'pop-film']",[],False
+0Z4CzYz9ieK8q9XiVMPkW5,simple,['pop'],['disco'],[],False
+4cn4gMq0KXORHeYA45PcBi,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['samba', 'pagode', 'mpb']",[],False
+5nLYd9ST4Cnwy6NHaCxbj8,simple,"['classical', 'pop']","['rock', 'drum-and-bass']",[],False
+0qKOMcuFgagNQJWHHK7NY6,simple,['hip-hop'],['world-music'],[],False
+6OiFtK426XJWnOJ2HYlSbf,advanced,"['electronic', 'classical']",['mandopop'],[],False
+2l35CQqtYRh3d8ZIiBep4v,simple,"['rock', 'country']",['rock'],['rock'],True
+6aCbXH85qN6xo54C7atSMx,advanced,"['classical', 'pop']","['samba', 'mpb', 'brazil', 'hardcore']",[],False
+1SZMaiNHfdUuU0qZKZ6y62,simple,['electronic'],['alt-rock'],[],False
+62sPt3fswraiEPnKQpAbdE,simple,"['electronic', 'hip-hop', 'classical', 'country']",['funk'],[],False
+0VPLGnexd8K6BGbpLiPPVj,advanced,['rock'],['j-idol'],[],False
+4OPaH4YIqua9DUnI7t0fOQ,simple,"['hip-hop', 'country']",['hardstyle'],[],False
+53RsXctnNmj9oKXvcbvzI2,simple,"['hip-hop', 'pop', 'jazz']","['metalcore', 'hardcore']",[],False
+0CMVsLgjlp9Tk02TikMAQK,simple,"['electronic', 'pop']",['soul'],[],False
+6KqJmhq0XyOpT4LOyd5qxK,advanced,['jazz'],['sleep'],[],False
+7qM9nMv6HFHFUpiN034R3z,simple,['pop'],['malay'],[],False
+3RtNN1VnooWEn3KQk03DUL,simple,['pop'],"['latino', 'reggaeton', 'latin', 'reggae', 'hardcore']",[],False
+17FmMM7nHu9J8Yu7c19dTq,simple,"['hip-hop', 'classical', 'pop', 'jazz']","['j-rock', 'rockabilly']",[],False
+0CbeG1224FS58EUx4tPevZ,advanced,['pop'],"['edm', 'electronic', 'techno', 'progressive-house', 'dubstep', 'happy', 'dub', 'trance', 'hardstyle', 'hardcore', 'house']",[],False
+4BIamAD25vwYldaOWTEsXd,advanced,['jazz'],['chicago-house'],[],False
+7oEWmZ9dKlAVxTgmjUbYr4,simple,['country'],['j-pop'],[],False
+3EXfNuPuR3OFEdlyoSutcG,advanced,['jazz'],"['electronic', 'dubstep', 'dub']",[],False
+1xd5p7u9w8mQc2nU8GwBib,simple,['country'],"['sad', 'emo']",[],False
+6xSTQT32ZxLQPe37QIC308,simple,['hip-hop'],['swedish'],[],False
+070kGpqtESdDsLb3gdMIyx,advanced,"['electronic', 'pop']",['country'],[],False
+7rpKUJ0AnklJ8q9nIPVSpZ,simple,"['rock', 'country']","['j-rock', 'anime']",[],False
+2iIn8H3l2NNBNHFpYKWbfo,simple,['rock'],['garage'],[],False
+4sy5qWfwUwpGYBnCKnwfcW,advanced,['country'],"['metalcore', 'death-metal']",[],False
+36eqG3jM0MhxTR7Cuw7BQA,simple,"['classical', 'country']",['idm'],[],False
+3P6ePaE5unCm7vjccfcBAe,simple,['hip-hop'],"['swedish', 'synth-pop']",[],False
+3AOpzEfWpPRxB8FHKKcB3V,simple,['hip-hop'],['rockabilly'],[],False
+0LSPREIgGMZXCuKVel7LVD,advanced,"['electronic', 'rock', 'classical', 'pop', 'jazz']","['indian', 'k-pop', 'classical', 'pop-film', 'pop']","['classical', 'pop']",True
+56TkPi7rpmU8jTpkcK7FY3,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz', 'country']","['samba', 'pagode', 'mpb']",[],False
+4xFUf1FHVy696Q1JQZMTRj,simple,"['hip-hop', 'jazz']","['world-music', 'country']",[],False
+4AJcTAMOLkRl3vf4syay8Q,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'jazz', 'country']",['mandopop'],[],False
+6oV3BNm1Gj2GGgpYknc5TN,advanced,"['rock', 'pop']",['disco'],[],False
+1pdmhuBAqiOFaFuXRvLoyy,simple,['rock'],['ska'],[],False
+65TbyndeGrDlFd4IkZNfbN,simple,"['hip-hop', 'classical', 'pop', 'jazz', 'country']","['samba', 'mpb']",[],False
+6xzksQA78p1O6EJudUThEA,advanced,['electronic'],['guitar'],[],False
+3RNrq3jvMZxD9ZyoOZbQOD,simple,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['rock', 'metal', 'funk', 'alternative', 'alt-rock']",['rock'],True
+0qp4NhoMGGrzCtWu4CkEsE,simple,"['classical', 'country', 'pop']",['hardcore'],[],False
+6M3rUPqXzEcBsKFl0f9q8c,simple,['hip-hop'],['swedish'],[],False
+2UFKXTZgKtOTHSqMSyAcLO,advanced,['pop'],['german'],[],False
+4QvgGvpgzgyUOo8Yp8LDm9,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['j-rock', 'j-pop', 'rock', 'anime']",['rock'],True
+17Q9sCBpIyS6yM2YyaI6R4,advanced,"['country', 'jazz']",['hardcore'],[],False
+2RJBv9wXbW6m539q9NOfW1,simple,"['rock', 'classical', 'pop', 'jazz', 'country']",['french'],[],False
+6rniTPs9zN26kYnkPdFl1U,simple,['hip-hop'],['indie-pop'],[],False
+2lolQgalUvZDfp5vvVtTYV,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['jazz'],['jazz'],True
+2dIgFjalVxs4ThymZ67YCE,simple,"['classical', 'jazz']","['edm', 'house', 'k-pop']",[],False
+1IJe80moz409PtxW4llPFw,advanced,['electronic'],['chill'],[],False
+55tif8708yyDQlSjh3Trdu,advanced,"['rock', 'jazz']",['piano'],[],False
+6U7CvLXWSS3t3a9iwY52oA,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz']","['cantopop', 'mandopop']",[],False
+1HY2Jd0NmPuamShAr6KMms,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['comedy', 'german', 'jazz', 'dance']",['jazz'],True
+1vyhD5VmyZ7KMfW5gqLgo5,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['edm', 'electronic', 'hip-hop', 'latino', 'dance', 'electro', 'dancehall', 'latin', 'pagode', 'reggae', 'pop', 'reggaeton', 'funk']","['electronic', 'hip-hop', 'pop']",True
+4Va55p3P2P96lIgzntievo,simple,['jazz'],"['r-n-b', 'mpb', 'dub', 'hard-rock', 'brazil', 'afrobeat']",[],False
+6YRKY8zmJ0HAsSuGgSuuOy,advanced,['hip-hop'],['salsa'],[],False
+267VY6GX5LyU5c9M85ECZQ,simple,"['hip-hop', 'jazz']","['power-pop', 'grunge']",[],False
+2OHKEe204spO7G7NcbeO2o,simple,['jazz'],"['reggae', 'latino', 'reggaeton']",[],False
+71KI7v1YqVU8cIFzBl47dh,simple,['classical'],['j-pop'],[],False
+5fmvGUlMVgmnCn45f1he7d,advanced,"['hip-hop', 'classical', 'pop']",['power-pop'],[],False
+64DvMieEUCdrYKmEIhDt8G,advanced,['hip-hop'],['pop'],[],False
+2pjb5ffSoVTr5lRYQXlnPu,advanced,"['rock', 'electronic', 'classical', 'pop']",['reggae'],[],False
+4KBk9hwqFYtGS3DlZJiCsQ,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['french'],[],False
+5dVYfMmLcYaPlb6zlejjLp,advanced,"['rock', 'classical']",['brazil'],[],False
+06lnOkY99sXVW44Y0M4BDP,advanced,['classical'],"['funk', 'r-n-b', 'pagode']",[],False
+7KyaSSJ8uTv7Unev4z2Qc7,simple,"['rock', 'hip-hop', 'classical', 'jazz', 'country']",['cantopop'],[],False
+0N5PyKJzS3M1XNlaCL7bbE,advanced,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']","['funk', 'r-n-b', 'rock-n-roll', 'soul']",[],False
+7bmYpVgQub656uNTu6qGNQ,simple,['pop'],['k-pop'],[],False
+4bUqnkrDrb4f7rqmDR9yDu,advanced,['rock'],"['dubstep', 'singer-songwriter', 'dub', 'songwriter', 'british']",[],False
+5sXx89ZqVFOUKTl5g2uiST,advanced,"['electronic', 'hip-hop']",['french'],[],False
+1YhMWppPt9RVODKD1KCs7W,advanced,['rock'],"['salsa', 'r-n-b']",[],False
+7GHomDn4a8u8k0AlUTwBWQ,advanced,['jazz'],"['rockabilly', 'rock-n-roll']",[],False
+3nrxbDUVMUDDrBCRposrDL,simple,['jazz'],"['party', 'disco']",[],False
+2lHpa4rwVeFbEnA0X7d0Tt,advanced,"['classical', 'jazz']",['minimal-techno'],[],False
+1VbWUxZTRNY2gw3qZ1tg9W,advanced,"['electronic', 'rock', 'hip-hop', 'classical']",['opera'],[],False
+3kHVioJpVxlazAAKQ64pC1,advanced,"['electronic', 'classical']","['dubstep', 'malay']",[],False
+7dzq55YG3wjViqexDwiycQ,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'country']","['samba', 'pagode', 'mpb', 'r-n-b']",[],False
+0ekbDNE2eOq8QiaXM34wer,simple,['rock'],['acoustic'],[],False
+5nSGBmlgUdqWNExnOX8VtV,simple,"['rock', 'jazz']",['sleep'],[],False
+0aqPTOZlKG6ltJHv7BNlsm,advanced,['electronic'],"['j-rock', 'j-pop']",[],False
+3koufmP8p8wNLARHjlyAmk,advanced,"['electronic', 'classical']","['gospel', 'groove']",[],False
+6w7fc6IZlo5zwBaKT5jU1X,simple,"['electronic', 'country']",['power-pop'],[],False
+2g0QLUYku8AuPVK2udRV7i,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['cantopop'],[],False
+378dH6EszOLFShpRzAQkVM,advanced,"['rock', 'classical']",['acoustic'],[],False
+03zz3zpyV15ZGw1cgjZ7tj,simple,"['electronic', 'rock']",['spanish'],[],False
+0qqGnmHBX2yVvCITRAvuRD,simple,"['classical', 'pop', 'jazz']",['bluegrass'],[],False
+4i50i5M5whfhk1zFEfo36O,advanced,['rock'],['british'],[],False
+2mJLFoa2cRqCZHL6MZNaak,advanced,['jazz'],['r-n-b'],[],False
+4AwLiAGc1rRLrCepj5rdTI,simple,"['classical', 'country', 'jazz', 'pop']",['country'],['country'],True
+11wqbbMVEK4dBZbagPMcXl,advanced,['classical'],['mandopop'],[],False
+6JaSyvyg28SHC0Of8YE6M9,simple,['country'],"['brazil', 'gospel']",[],False
+5CE2IfdYZEQGIDsfiRm8SI,advanced,"['rock', 'country', 'classical', 'pop']","['electronic', 'trip-hop', 'alternative', 'electro']",[],False
+7Iffw1nP3NjCWkRIx3Ily9,simple,"['rock', 'hip-hop', 'country', 'pop']",['hard-rock'],[],False
+3CnCGFxXbOA8bAK54jR8js,simple,"['rock', 'pop', 'jazz']",['french'],[],False
+7yeFMUrYTY5cAZx0GKXnti,advanced,['jazz'],['french'],[],False
+6kXp61QMZFPcKMcRPqoiVj,simple,"['hip-hop', 'classical', 'country', 'jazz']",['grunge'],[],False
+4C4kpaAdp6aKSkguw40SsU,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'country']","['mpb', 'brazil', 'r-n-b', 'alt-rock']",[],False
+5Rxz1EE4Jj08mu40vlrqHv,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop']","['samba', 'mpb', 'soul', 'pagode', 'brazil']",[],False
+0FWzNDaEu9jdgcYTbcOa4F,simple,['rock'],"['punk', 'punk-rock']",[],False
+7H8EE2uf8SstFY9lUyid0T,simple,['classical'],"['party', 'disco']",[],False
+7nqFxQyTig69xBWTpo2Zt6,advanced,['hip-hop'],['cantopop'],[],False
+1WkZvxuA4zCcFF9GChK6Vr,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['samba', 'pagode']",[],False
+17lzZA2AlOHwCwFALHttmp,advanced,['pop'],['electronic'],[],False
+7q12xW42JkVKEMFNQACZ3l,simple,"['rock', 'electronic', 'pop']",['heavy-metal'],[],False
+4PDpGtF16XpqvXxsrFwQnN,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['piano'],[],False
+0TGsWvnbtExsbGUSWtXENE,simple,"['country', 'pop', 'jazz']",['new-age'],[],False
+3Bku4b0uiR8KJSXu7U8Iyy,advanced,['hip-hop'],['pop-film'],[],False
+4U7lXyKdSf1JbM1aXvsodC,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['rock', 'spanish', 'latin']",['rock'],True
+5f4QpKfy7ptCHwTqspnSJI,advanced,"['rock', 'classical']","['edm', 'hip-hop', 'indian', 'pop-film', 'pop', 'indie-pop']",[],False
+6Wr3hh341P84m3EI8qdn9O,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['punk', 'hardcore']",[],False
+7Hd38PVp634oGEb9pIDs5d,advanced,['jazz'],['disco'],[],False
+2R21vXR83lH98kGeO99Y66,simple,"['hip-hop', 'rock', 'electronic']","['latino', 'emo', 'reggaeton', 'latin', 'reggae']",[],False
+1tttI1iC4FsS6BM5l38oe5,simple,"['rock', 'classical']",['rock-n-roll'],[],False
+4jXfFzeP66Zy67HM2mvIIF,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['piano', 'jazz']",['jazz'],True
+5nki7yRhxgM509M5ADlN1p,simple,['hip-hop'],"['techno', 'progressive-house', 'deep-house', 'disco', 'groove', 'house']",[],False
+5yLMeTi9Jxg5LLssjYz5s1,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['punk'],[],False
+5UqyE5tsMWcrOAjOtROW6B,simple,['electronic'],"['k-pop', 'pop', 'pop-film']",[],False
+7zW6wPmVLv4JDJM271gbFc,advanced,"['rock', 'electronic', 'classical', 'pop', 'jazz']",['ambient'],[],False
+7tt5q9c2cUFczKNK5pEbZb,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['sertanejo'],[],False
+0Tr6rq2Mxqp18nD7UKSNJi,advanced,['rock'],['new-age'],[],False
+0iHb0mCbqZTYeb4y9Pirrd,advanced,"['hip-hop', 'classical', 'pop']","['grunge', 'hard-rock']",[],False
+58IHn7WX5UYrLG9BhjAiEA,advanced,"['rock', 'jazz']",['latino'],[],False
+4ylR3zwA0zaapAu94fktwa,simple,"['country', 'pop']",['soul'],[],False
+5spEJXLwD1sKUdC2bnOHPg,simple,"['electronic', 'hip-hop', 'pop', 'jazz']",['hardcore'],[],False
+3hIPQBm8PBt8B5aahP6cVP,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop']",['spanish'],[],False
+2Y4125mDrgQyPD7dt76Rtm,simple,['country'],['acoustic'],[],False
+75IXbZzUYShK1S4MKcnXbb,advanced,['country'],['malay'],[],False
+17Vw9uuOYB7XYjPt0LNFN0,advanced,['electronic'],['hardcore'],[],False
+3qbnxnvUqR14MJ9g8QwZJK,advanced,"['rock', 'pop', 'jazz']",['country'],[],False
+14SgKNlOCKAI0PfRD1HnWh,simple,['pop'],['heavy-metal'],[],False
+2M4eNCvV3CJUswavkhAQg2,simple,['electronic'],['german'],[],False
+5EM6xJN2QNk0cL7EEm9HR9,simple,['pop'],"['folk', 'indie']",[],False
+19zqV9DV3txjMUjHvltl2D,advanced,['classical'],['emo'],[],False
+7lUh5w2odGeIGvlkn7ZMPF,advanced,['rock'],['romance'],[],False
+4cuKvPTMHl5NwNjdukeWYb,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']","['j-rock', 'j-pop', 'psych-rock', 'turkish', 'jazz']",['jazz'],True
+4ZISAmHmQUDCpv8xydqeKG,advanced,"['classical', 'country']",['black-metal'],[],False
+5GLFbwgiU1YyAoQD8C4nvC,simple,"['electronic', 'hip-hop']","['hardcore', 'techno', 'happy']",[],False
+7wne8sUhTAJdIsnuO4GjnR,advanced,['hip-hop'],"['progressive-house', 'trance']",[],False
+5wsBGjgRsASMggXLPF7pYm,advanced,"['electronic', 'hip-hop', 'jazz']","['hardcore', 'happy']",[],False
+39rtUmVAGX9W1e2aXE9YkF,simple,"['electronic', 'hip-hop']",['turkish'],[],False
+7wFngDXS0agMESGg1qYM4u,advanced,['country'],['trip-hop'],[],False
+1QhaqxeqF9sipS2gwbEKpu,advanced,['jazz'],"['reggaeton', 'latin']",[],False
+4y6J8jwRAwO4dssiSmN91R,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['blues'],[],False
+6kk5quJm75j3nOMvXUfE26,simple,['country'],"['dubstep', 'dub']",[],False
+2UFKXTZgKtOTHSqMSyAcLO,simple,['hip-hop'],['german'],[],False
+4dqi10p8S91S2ChvcWsi1L,advanced,"['hip-hop', 'pop', 'jazz']",['spanish'],[],False
+3JDIAtVrJdQ7GFOX26LYpv,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['heavy-metal'],[],False
+3mNXGOPYzxYiGxttEvJ9hx,simple,['rock'],['breakbeat'],[],False
+2h4ndKS2vRWeFLpq8ARu0D,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['salsa'],[],False
+04HqRx07Bv9gh7rsrMTqs7,advanced,"['hip-hop', 'country', 'pop', 'classical']","['edm', 'swedish', 'electro', 'german', 'house']",[],False
+4Ws2otunReOa6BbwxxpCt6,advanced,['electronic'],"['edm', 'electronic', 'chicago-house', 'indie', 'techno', 'progressive-house', 'trance']",['electronic'],True
+4u78tFtzvcrrs8kzkXsW4r,simple,"['classical', 'pop']","['hardcore', 'techno', 'happy']",[],False
+7xT0arvCDupDU1YYy0BNv9,simple,"['electronic', 'country', 'jazz', 'pop']",['afrobeat'],[],False
+6aiCKnIN68hohzU3ZzNq48,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['show-tunes'],[],False
+2VE6Ge0qFHrqDC6KG6ECJn,advanced,"['electronic', 'classical', 'country', 'pop']","['swedish', 'j-pop', 'jazz']",[],False
+0kJO65h553i1iGsZutBuqz,advanced,"['electronic', 'hip-hop', 'rock', 'jazz']","['indian', 'pop-film']",[],False
+3oKRxpszQKUjjaHz388fVA,simple,['electronic'],"['soul', 'deep-house', 'disco']",[],False
+3O5Pcxr21PC5RMi3wU1Dkm,advanced,['classical'],['reggaeton'],[],False
+46h3caIKtqPlEfRHuSdibg,advanced,['rock'],['synth-pop'],[],False
+4C86wrjOUfXQDlt6A4oJOC,simple,"['electronic', 'rock']",['swedish'],[],False
+3dBVyJ7JuOMt4GE9607Qin,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['blues', 'psych-rock']",[],False
+4f0a5IgkYFHFts5Z9N9SDX,simple,"['electronic', 'classical', 'pop']",['trance'],[],False
+4Ws2otunReOa6BbwxxpCt6,simple,['rock'],"['edm', 'electronic', 'chicago-house', 'indie', 'techno', 'progressive-house', 'trance']",[],False
+3nVSvjNTDZJY9VTJ9Rd5UR,simple,['rock'],['brazil'],[],False
+5WMTLWYhybOr4SExHQiu1q,simple,"['rock', 'hip-hop', 'jazz']",['hardstyle'],[],False
+7voEy17zvlQojgmQYUlKDK,simple,['rock'],['j-pop'],[],False
+6kACVPfCOnqzgfEF5ryl0x,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['bluegrass', 'country']",['country'],True
+26T3LtbuGT1Fu9m0eRq5X3,simple,"['rock', 'hip-hop', 'country', 'pop']","['punk', 'rock', 'blues', 'punk-rock']",['rock'],True
+0bmxU94V20pNJ2Vie9kFYv,advanced,"['electronic', 'country', 'pop']",['german'],[],False
+7sBx432MZn1MzHeYHAA5qr,simple,['rock'],['jazz'],[],False
+36yjG0IcS2DjJdMwsAZgWK,advanced,['pop'],['brazil'],[],False
+5BcZ22XONcRoLhTbZRuME1,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['folk', 'singer-songwriter', 'psych-rock', 'blues', 'songwriter', 'british', 'hard-rock']",[],False
+1DVzzjpINLQBDKIF4FRPrD,advanced,['hip-hop'],['ska'],[],False
+6zZrFenNe3YPttxZsnQQs1,simple,['classical'],"['hip-hop', 'pop']",[],False
+0Xf8oDAJYd2D0k3NLI19OV,simple,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['funk', 'soul', 'disco']",[],False
+6LnJKrtFnTEGdbWQ2riWCL,advanced,"['rock', 'hip-hop', 'classical']",['turkish'],[],False
+7e52Ytzjj1q71DUj2cSlch,simple,"['electronic', 'classical', 'rock', 'pop']",['german'],[],False
+20oQv3LStCKCjI9oQ0JNha,advanced,['jazz'],['metalcore'],[],False
+3K2hOAx9MPhduvDf2qguro,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['cantopop', 'mandopop']",[],False
+73SBwOgH6mrS09OyFHdR62,advanced,['country'],"['spanish', 'latin']",[],False
+1q7sCl0vg0EcaFdRz0XDGg,simple,"['electronic', 'hip-hop', 'classical']",['mandopop'],[],False
+3klZnJvYGIbWritVwQD434,simple,"['electronic', 'hip-hop']","['pop', 'trance']",[],False
+5oU0tZlItLctcLOQPS3mCy,simple,['classical'],['acoustic'],[],False
+0SCbttzoZTnLFebDYmAWCm,simple,"['hip-hop', 'classical', 'pop']",['club'],[],False
+1yR65psqiazQpeM79CcGh8,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['pagode', 'sertanejo']",[],False
+5NipqMGsY4AUeb7kGT8aVz,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'jazz', 'country']",['emo'],[],False
+0HU0U9kdXEHZVxUNbuQe8S,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'country']","['funk', 'chill', 'soul']",[],False
+6RdH9Z2LTHTNtOG0WcCUgy,simple,"['hip-hop', 'classical', 'country']",['tango'],[],False
+0hItVPjwJLVZrFqOyIsxPf,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['jazz'],['jazz'],True
+2C7RDMSpyGZFyoSnvOeU4J,simple,"['electronic', 'classical', 'country', 'jazz']","['german', 'ska']",[],False
+3Ac7ymYqL8NMoyhuU6vrNJ,advanced,['hip-hop'],['comedy'],[],False
+4SaTBFtB3RPsxEGBdRB6EG,advanced,"['hip-hop', 'classical']","['ska', 'swedish']",[],False
+0uGUpFXAdhKMgiHwbueiuf,simple,['country'],['j-pop'],[],False
+3w6zswp5THsSKYLICUbDTZ,advanced,['hip-hop'],"['singer-songwriter', 'acoustic', 'deep-house', 'songwriter']",[],False
+5yHrAQeiQbwIqGHInzdYWM,simple,['country'],['french'],[],False
+51dbzvURssdP3KEsgxzTU4,advanced,['classical'],['children'],[],False
+4upiYMjsFfLRieGo8RVRzD,advanced,"['rock', 'electronic', 'classical', 'pop']","['j-rock', 'j-pop']",[],False
+17mNgaLxdoKUkbRNmiFFhE,advanced,['pop'],['emo'],[],False
+5XHBjJm3bCgQCjpnInCxfT,simple,"['hip-hop', 'pop']",['mandopop'],[],False
+5mQGacj97PLCoX9YOEGf0Q,advanced,['hip-hop'],['piano'],[],False
+5mMuiFhh7faS7qxnTLRA6u,advanced,"['country', 'pop']",['dub'],[],False
+0Dvx6p8JDyzeOPGmaCIH1L,simple,"['rock', 'classical', 'pop', 'jazz', 'country']",['german'],[],False
+5aPGAChoe34CdQqwDeRKrk,simple,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz']","['cantopop', 'opera']",[],False
+6FITmSxIMsk6TfulFiCIIz,simple,"['electronic', 'rock', 'country']",['hard-rock'],[],False
+2b0aKuno01NxPWVCUVIEc8,advanced,['pop'],"['sad', 'chill']",[],False
+6n28c9qs9hNGriNa72b26u,advanced,"['rock', 'country']",['rock'],['rock'],True
+2CU2lSPK28TDbkHRNvM5Ms,advanced,"['classical', 'pop']",['mandopop'],[],False
+3f56dbtoRz7bucWJUeofzK,advanced,['hip-hop'],"['party', 'disco']",[],False
+4SOtk3HtPYKqxnVuxNBMti,simple,['pop'],"['dubstep', 'acoustic', 'dub']",[],False
+0AD4odMWVQ2wUSlgxOB5Rl,advanced,"['rock', 'hip-hop', 'classical', 'jazz', 'country']","['british', 'j-rock', 'blues', 'hard-rock']",[],False
+2g9DwrKeZdqfveNl05NfBV,advanced,"['electronic', 'hip-hop', 'rock', 'jazz']",['disney'],[],False
+58MLl9nC29IXbE4nEtuoP2,advanced,['country'],['pop'],[],False
+4Eqd24yS5YcxI8b6Xfuwr8,simple,['classical'],['grunge'],[],False
+6KCusBln9NTESgcuI0DlUz,advanced,"['electronic', 'country']",['mandopop'],[],False
+6MvRVq0CtpQQlwnIiszV8F,simple,['pop'],['french'],[],False
+3dBVyJ7JuOMt4GE9607Qin,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['blues', 'psych-rock']",[],False
+1t20wYnTiAT0Bs7H1hv9Wt,advanced,['electronic'],"['club', 'dubstep', 'indie-pop', 'dub']",[],False
+0rzVUhvOIVNUbY6uKCpGfb,advanced,['classical'],['samba'],[],False
+2Asr5Otk5aKK272pK4ocG2,simple,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']",['spanish'],[],False
+4l43uAIHyF5VzgonMKVkg7,simple,['electronic'],['sad'],[],False
+3ggwAqZD3lyT2sbovlmfQY,simple,"['rock', 'country']","['metal', 'death-metal', 'groove']",[],False
+3VEG6gxFIMfl4Cdog26avS,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['jazz'],['jazz'],True
+2ydZrTy8U3kOMOzx20s3dg,simple,['pop'],"['reggae', 'salsa', 'latino', 'reggaeton']",[],False
+3IKV7o6WPphDB7cCWXaG3E,simple,"['electronic', 'classical', 'jazz']","['jazz', 'disco']",['jazz'],True
+0NqxUSg57tX1o1WG7VU1Vp,advanced,"['hip-hop', 'classical', 'country', 'jazz']",['honky-tonk'],[],False
+4OPaH4YIqua9DUnI7t0fOQ,advanced,['classical'],['hardstyle'],[],False
+2TXF68WgfTZlipUvLBsQre,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'country']",['mandopop'],[],False
+6kf7koRM31Dgsj2WbByZpB,simple,['pop'],['turkish'],[],False
+03SZmfKAgYRQKUwy0EoJUa,simple,"['electronic', 'pop']","['hip-hop', 'indian', 'k-pop', 'classical', 'pop-film', 'pop']",['pop'],True
+0L0h1GGHeljVSNWwnqbRfL,simple,"['rock', 'hip-hop', 'classical', 'pop']","['brazil', 'gospel']",[],False
+5YST2BJLoQVVhyXoZfbCZ0,advanced,['hip-hop'],['disco'],[],False
+55Aa2cqylxrFIXC767Z865,simple,"['rock', 'hip-hop']","['hip-hop', 'k-pop', 'emo', 'dance', 'soul', 'drum-and-bass', 'french', 'alternative']",['hip-hop'],True
+1S2S00lgLYLGHWA44qGEUs,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['j-pop', 'singer-songwriter', 'acoustic', 'songwriter']",[],False
+0SpWiyzKW4wSmiHlgZJywY,simple,"['country', 'pop']",['rockabilly'],[],False
+5lbM4g6bhxjNX7R5QHP2nD,simple,"['electronic', 'classical']","['reggae', 'folk']",[],False
+5XMnJOQbE6OuOvcV8fn3Wg,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['mandopop'],[],False
+7okSU80WTrn4LXlyXYbX3P,simple,['rock'],"['edm', 'progressive-house', 'singer-songwriter', 'songwriter', 'chill', 'sad', 'house']",[],False
+1ZKqrja0WvbSssYNFO3lzs,advanced,['rock'],['punk-rock'],[],False
+7vX3cMVyW8gtDA4y855ynF,simple,['jazz'],['acoustic'],[],False
+1zxDewzd2j1ZdSBGaYcr0y,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']",['power-pop'],[],False
+6S2tas4z6DyIklBajDqJxI,advanced,['hip-hop'],['trance'],[],False
+7eOGKFUwjDDem40BGPqnZR,simple,['jazz'],"['rockabilly', 'alt-rock']",[],False
+2qFr8w5sWUITRlzZ9kZotF,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['blues', 'folk', 'psych-rock']",[],False
+57ZjZU8vSOeP0Q2hbwh8wn,simple,"['electronic', 'country']",['reggae'],[],False
+6ajlqkidtjJkvjUSYJh0Zr,simple,"['pop', 'jazz']",['salsa'],[],False
+2RJBv9wXbW6m539q9NOfW1,advanced,"['hip-hop', 'classical', 'country', 'jazz']",['french'],[],False
+6SXLkJrpyA2cxh2B1Xq3b7,simple,['pop'],"['punk', 'punk-rock']",[],False
+2UZMlIwnkgAEDBsw1Rejkn,advanced,"['electronic', 'hip-hop', 'jazz']","['rock', 'folk', 'singer-songwriter', 'songwriter']",[],False
+69irZ4R8OsrLHjr6VmMmMg,simple,['country'],['french'],[],False
+18mGtkaRoIjbOaGT1rykKP,simple,"['rock', 'electronic', 'pop', 'jazz', 'country']",['party'],[],False
+7EZiK5F8Cpm9JABw1vMVSu,advanced,['pop'],"['r-n-b', 'rock-n-roll']",[],False
+5w75MoT8FfcGOMgjgrj1cz,advanced,['pop'],['british'],[],False
+2BwGxEffKsSjsQyKNtBgcQ,advanced,"['rock', 'classical']",['forro'],[],False
+2q7Y961PdiUNtscXldFlzt,advanced,"['rock', 'hip-hop', 'pop', 'jazz', 'country']",['children'],[],False
+1BGEAzClyyIOEQmHCx2O8J,simple,"['rock', 'hip-hop', 'classical']","['hardcore', 'metal']",[],False
+6w6z8m4WXX7Tub4Rb6Lu7R,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['blues', 'psych-rock', 'hard-rock']",[],False
+69RwhKw37lY73bMGaSts7C,simple,"['electronic', 'hip-hop', 'classical', 'pop']",['turkish'],[],False
+6Pm0evhKSUGTGYDxzpGGKf,advanced,['classical'],['swedish'],[],False
+3ahVFszO9ucf8JQLCNQeYA,simple,"['electronic', 'classical', 'country']",['new-age'],[],False
+2hazSY4Ef3aB9ATXW7F5w3,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'country']",['spanish'],[],False
+2GoeZ0qOTt6kjsWW4eA6LS,advanced,['jazz'],"['hip-hop', 'indian', 'pop', 'pop-film']",[],False
+6lfuGeSEIAZl1WlXN3lSjk,simple,"['rock', 'pop']",['guitar'],[],False
+7ya3wFqG9X35S7L7XSrE2i,advanced,"['rock', 'country', 'pop']",['mandopop'],[],False
+2RdwBSPQiwcmiDo9kixcl8,advanced,['pop'],"['hip-hop', 'techno', 'funk', 'club', 'progressive-house', 'latino', 'latin', 'electro', 'reggaeton', 'reggae', 'soul', 'german', 'house']",[],False
+7FKlLr5X7LGFMIR7UfDfDq,simple,['hip-hop'],"['brazil', 'gospel']",[],False
+5dMnvpYEfXvSexjwnSRH5n,simple,['classical'],"['world-music', 'country']",[],False
+35iymrFS4VnsKn35ebHKX9,simple,"['electronic', 'hip-hop', 'jazz']",['piano'],[],False
+4aCH6cwaYahrWfJWqfEfra,advanced,"['hip-hop', 'country', 'pop']",['dub'],[],False
+3nlpTZci9O5W8RsNoNH559,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['spanish', 'show-tunes', 'latin']",[],False
+6ltzsmQQbmdoHHbLZ4ZN25,advanced,['country'],"['folk', 'indie']",[],False
+7Jbs4wPCLaKXPxrTxZ2zaa,advanced,['country'],['disco'],[],False
+0ouUO7PZ76vjBJytaT2Na0,simple,['rock'],"['j-rock', 'anime']",[],False
+7qlh1IM1XMeQXA9ukp59au,simple,"['electronic', 'pop', 'jazz']","['hip-hop', 'latino', 'latin', 'reggaeton', 'reggae', 'salsa', 'drum-and-bass']",[],False
+2FxIS6uj3aDXwHBU1Y2mBW,advanced,['pop'],['turkish'],[],False
+1AZ30JnvQU1pbX6sbRE0Yn,simple,"['classical', 'country', 'jazz']","['metal', 'alternative', 'alt-rock']",[],False
+5G8OLQcvoCxiMQzwEcuWeN,simple,['electronic'],['j-idol'],[],False
+0uNC9XuH437fKCCMuzvSks,advanced,"['rock', 'hip-hop', 'country', 'pop']","['bluegrass', 'honky-tonk']",[],False
+6zpPKMhpOoG646kJgZ7RKf,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop']",['synth-pop'],[],False
+2PfBzriIMRsCXPDtSy9vg8,simple,"['electronic', 'rock', 'country']","['piano', 'songwriter', 'singer-songwriter']",[],False
+1ehwpBADazgPy9ypV77FMx,simple,['country'],['cantopop'],[],False
+5V7OCRPNS7vBRLRkrMVNqp,advanced,"['hip-hop', 'classical', 'country']",['j-rock'],[],False
+4UK2Lzi6fBfUi9rpDt6cik,advanced,"['hip-hop', 'classical', 'pop', 'jazz', 'country']",['j-pop'],[],False
+1hwvc8bcyy9ruXXXRLcfko,simple,['pop'],['emo'],[],False
+2zGf6lwQ9PxXdoeo5XXP2K,advanced,"['electronic', 'hip-hop']","['j-rock', 'brazil', 'r-n-b']",[],False
+7nXyULtoL8k7wP9l6kg8Ef,simple,"['electronic', 'hip-hop', 'country', 'pop']","['j-pop', 'jazz', 'soul']",[],False
+0DxeaLnv6SyYk2DOqkLO8c,advanced,"['classical', 'country']",['reggae'],[],False
+5Q8gM5SMBT2LAoZ5LzqAvH,advanced,['pop'],['power-pop'],[],False
+2lolQgalUvZDfp5vvVtTYV,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['jazz'],['jazz'],True
+3EbMlZ7ZKmFWPTHrLzpzvs,simple,"['rock', 'hip-hop', 'electronic']",['death-metal'],[],False
+0jRqFvRKCDryHOgrgFqsKG,simple,"['rock', 'electronic']",['german'],[],False
+1Ih0fEQQsy9EeAJbYEeQRa,advanced,['classical'],['opera'],[],False
+0FB6beTn4vescDdnHeCUm9,simple,['pop'],['chill'],[],False
+70nxnxEqDQIEWneRjg2Q4O,simple,"['hip-hop', 'classical', 'pop', 'jazz', 'country']",['salsa'],[],False
+0t9f7kAQ1wKeHeLC25ZYin,advanced,"['electronic', 'classical']",['brazil'],[],False
+6PZYFmF3PH6cOREAzfXiAL,advanced,"['electronic', 'rock', 'pop', 'jazz', 'country']",['children'],[],False
+2fJ2vi4PUSxyvYaeq0FTbE,simple,"['rock', 'jazz']",['disco'],[],False
+4BIamAD25vwYldaOWTEsXd,simple,['electronic'],['chicago-house'],[],False
+5sSnMyOXFRHWNFcC2LgdT2,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['country'],['country'],True
+47zz7sob9NUcODy0BTDvKx,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['british'],[],False
+5D56dZmhE9DgT01XixdHiD,advanced,"['rock', 'country', 'jazz', 'pop']",['mpb'],[],False
+2QsEbhCFyEzogaOtMYeXO4,simple,"['rock', 'hip-hop', 'electronic']",['j-rock'],[],False
+3t3hIeMUcwqWaEVpEox5QW,advanced,"['rock', 'classical']",['salsa'],[],False
+2j9KNQNo5B2mQ1isoa0eIe,simple,"['rock', 'pop']",['trance'],[],False
+2YPVtFn6SsYNntkmrdDpGF,simple,['electronic'],['death-metal'],[],False
+1oSgjdbgLYULVmEBojPRw8,simple,['country'],['sertanejo'],[],False
+5ee4yhrWOxaxvL77BoVpVR,advanced,['rock'],"['electronic', 'electro']",[],False
+7H8EE2uf8SstFY9lUyid0T,simple,['country'],"['party', 'disco']",[],False
+1BwHztAQKypBuy5WBEdJnG,advanced,['classical'],['blues'],[],False
+4SsVbpTthjScTS7U2hmr1X,simple,"['rock', 'classical', 'pop', 'jazz', 'country']","['reggaeton', 'reggae', 'latino', 'latin']",[],False
+6nDtQCSWqly8rUM8s0JZa5,simple,"['electronic', 'pop']","['ska', 'heavy-metal']",[],False
+351x2S7CduShTNvtzgkMl7,simple,['classical'],"['dancehall', 'j-dance']",[],False
+27vNK840zYq6IfDijHPsv1,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['salsa', 'show-tunes']",[],False
+78inRkIIF0n9R9I2HPoWP7,simple,['electronic'],['power-pop'],[],False
+4TKTii6gnOnUXQHyuo9JaD,advanced,"['hip-hop', 'country', 'pop']","['metal', 'alternative', 'singer-songwriter', 'songwriter']",[],False
+5Wx0laye9jwDsOQDOPmnWl,simple,['classical'],"['hardcore', 'happy']",[],False
+1vEiuT8jPb6PAbvO5ibyWA,simple,['hip-hop'],['swedish'],[],False
+2qhmNI4ZHPpeDutdg473Z3,simple,"['electronic', 'hip-hop']",['breakbeat'],[],False
+2QxrLZ9unBdBmzuPsA8m7p,simple,['rock'],['pagode'],[],False
+1vkWdqcabQ1swciXipkLBj,simple,['pop'],"['indie', 'indie-pop']",[],False
+1o6Ib1rhaC0r4YoVKayJWz,simple,"['rock', 'classical']",['samba'],[],False
+5D56dZmhE9DgT01XixdHiD,advanced,"['hip-hop', 'classical', 'pop']",['mpb'],[],False
+53nmySG01mYmqoUx3fKymx,advanced,['country'],"['ska', 'alt-rock']",[],False
+4DYFVNKZ1uixa6SQTvzQwJ,advanced,['hip-hop'],"['latino', 'reggaeton', 'latin', 'reggae', 'salsa']",[],False
+6CKN3GUiWMrESH1RKn3ecz,simple,"['hip-hop', 'jazz']",['j-idol'],[],False
+5mnS9jJdKQQcRSqFu5YPVe,advanced,"['classical', 'country']","['disney', 'show-tunes']",[],False
+4J6A7DGmVEA4CXhTnCxxEd,advanced,['hip-hop'],['hip-hop'],['hip-hop'],True
+2w9zwq3AktTeYYMuhMjju8,advanced,"['rock', 'hip-hop', 'pop', 'jazz', 'country']","['progressive-house', 'house', 'deep-house', 'electro']",[],False
+4xls23Ye9WR9yy3yYMpAMm,simple,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['rockabilly', 'rock-n-roll']",[],False
+0Dvx6p8JDyzeOPGmaCIH1L,advanced,"['rock', 'hip-hop', 'country', 'pop']",['german'],[],False
+3LokxmaXXZpL7sLZASDzCS,simple,['pop'],['jazz'],[],False
+3veGXs7XcrbV9Z9kM6xeSi,simple,['jazz'],['guitar'],[],False
+4JeG1IusHcsL2owYnsJ7wk,simple,['classical'],['rock-n-roll'],[],False
+3Z7thZHrtFvqp8OpPffPKp,advanced,['rock'],"['breakbeat', 'trip-hop']",[],False
+6qDVOAIlTaSd7HuVtkfce1,advanced,['classical'],['spanish'],[],False
+2b0aKuno01NxPWVCUVIEc8,simple,['rock'],"['sad', 'chill']",[],False
+6ZFv3wQwwWPiVDWhv0mjQK,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz', 'country']","['ska', 'dub']",[],False
+1Pe5hlKMCTULjosqZ6KanP,simple,"['rock', 'electronic', 'classical', 'jazz', 'country']","['r-n-b', 'rock-n-roll', 'soul', 'disco', 'funk']",[],False
+5Z1XZyEFY0dewG8faEIiEx,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['guitar'],[],False
+6p7iFdv6Wn9iaS7AwVLvod,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['opera'],[],False
+4dpARuHxo51G3z768sgnrY,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['british', 'soul']",[],False
+1dfeR4HaWDbWqFHLkxsg1d,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['rock'],['rock'],True
+085pc2PYOi8bGKj0PNjekA,advanced,['classical'],['rock'],[],False
+0TYvluyvV1Es8lTHiBfnAn,advanced,['electronic'],['trip-hop'],[],False
+4cShXyYZpvnVZYeE3Oukns,simple,"['rock', 'hip-hop', 'country', 'jazz']","['j-rock', 'j-pop']",[],False
+6eUKZXaKkcviH0Ku9w2n3V,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['hip-hop', 'latino', 'dance', 'latin', 'dancehall', 'reggae', 'reggaeton', 'pop', 'british', 'french', 'opera']","['hip-hop', 'pop']",True
+6JaSyvyg28SHC0Of8YE6M9,simple,['rock'],"['brazil', 'gospel']",[],False
+68kACMx6A3D2BYiO056MeQ,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['disco'],[],False
+4OA1c70ANsRopn5bWmJ0Rk,advanced,['jazz'],['techno'],[],False
+1Qp56T7n950O3EGMsSl81D,simple,"['electronic', 'hip-hop']","['rock', 'hard-rock', 'metal']",[],False
+3GzWhE2xadJiW8MqRKIVSK,advanced,['rock'],['metalcore'],[],False
+244uLu9lkdw39BJwlul3k8,simple,['jazz'],['black-metal'],[],False
+0B3N0ZINFWvizfa8bKiz4v,advanced,"['electronic', 'rock', 'pop', 'jazz']",['acoustic'],[],False
+5zq0SGWxrmzpTSXkBEQzMj,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['mpb', 'brazil', 'r-n-b']",[],False
+1Dot4uMsJMx8n1Xi7gAdV6,simple,['hip-hop'],"['french', 'ambient']",[],False
+4LaimQU44rsz2kMWQmY6Bi,advanced,['pop'],"['acoustic', 'ambient']",[],False
+6r4KqrquvtAy0fcJUU2VGB,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['j-rock', 'rockabilly']",[],False
+3DmJsSjFPH1DSpSoZtSBqn,advanced,"['hip-hop', 'jazz']",['mandopop'],[],False
+5zwnyjAYKiyVoXPMtfdcXd,simple,['country'],['rock-n-roll'],[],False
+2LvhyFvUCDJ7gFuEBOcrM8,simple,"['hip-hop', 'jazz']","['british', 'ambient']",[],False
+7rtLZcKWGV4eaZsBwSKimf,advanced,"['hip-hop', 'classical', 'pop', 'jazz', 'country']","['british', 'rockabilly', 'rock-n-roll']",[],False
+4YkPXMsmFf3K2XFHPddqFU,simple,"['rock', 'hip-hop', 'electronic', 'pop']","['swedish', 'j-pop', 'jazz']",[],False
+6AcOTCYBMvjKYy4zms0kaC,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['salsa'],[],False
+29WzbAQtDnBJF09es0uddn,advanced,['classical'],"['british', 'r-n-b', 'soul']",[],False
+55Aa2cqylxrFIXC767Z865,simple,"['rock', 'classical', 'pop', 'jazz', 'country']","['hip-hop', 'k-pop', 'emo', 'dance', 'soul', 'drum-and-bass', 'french', 'alternative']",[],False
+38S2jSY9Fr0AcZZWMrKuqC,simple,['electronic'],['j-rock'],[],False
+32LHRiof0sa4taYew9i3Fa,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['blues', 'jazz', 'soul']",['jazz'],True
+6ybd4tPF7McLj3BNhZavQi,simple,['hip-hop'],['turkish'],[],False
+2h4ndKS2vRWeFLpq8ARu0D,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['salsa'],[],False
+1he19XnDUahODrmRwKlC8w,simple,['electronic'],['mandopop'],[],False
+5dr7fkIRO4K14g7U8SCue5,simple,"['rock', 'electronic', 'country']","['rockabilly', 'rock-n-roll']",[],False
+6UE7nl9mha6s8z0wFQFIZ2,advanced,"['hip-hop', 'country', 'pop']","['trip-hop', 'swedish']",[],False
+0PdNEiQ3MsJGCEgE13Tz60,simple,['electronic'],"['songwriter', 'singer-songwriter']",[],False
+2T2smvVw7QCC5cSdyPxs17,advanced,"['electronic', 'country']","['idm', 'punk-rock']",[],False
+3Mcii5XWf6E0lrY3Uky4cA,advanced,"['rock', 'electronic', 'pop', 'jazz']","['funk', 'hardcore']",[],False
+1hrQ50kU6hMQBVLatqUqnO,simple,"['hip-hop', 'classical', 'pop', 'jazz', 'country']","['j-rock', 'psych-rock']",[],False
+1U1el3k54VvEUzo3ybLPlM,advanced,"['classical', 'country']","['rock', 'alternative', 'latin']",[],False
+5fVtUielMhdztOA34ArB6c,advanced,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['punk', 'punk-rock', 'alt-rock']",[],False
+2Qm12OdHFDHSpWhBMpO16L,advanced,"['electronic', 'hip-hop']",['spanish'],[],False
+4LdUoYaXM8HFG76eCWNEJa,advanced,['rock'],['french'],[],False
+50ifAXDdkDGG0RTON2If8K,advanced,"['rock', 'country', 'jazz']",['metal'],[],False
+24C7uNrWX2Iidb6X63vTGz,advanced,"['rock', 'classical', 'country']",['mandopop'],[],False
+5b0wQCgdlG1Dk4N67lguml,simple,['jazz'],"['power-pop', 'garage']",[],False
+1Ek3VdZ8EPmcvgRIqnHlrF,advanced,"['classical', 'pop']",['swedish'],[],False
+0awYrHoDgY7bTDlAb3wGuF,simple,['hip-hop'],['mpb'],[],False
+1WkZvxuA4zCcFF9GChK6Vr,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['samba', 'pagode']",[],False
+0C8ZW7ezQVs4URX5aX7Kqx,simple,"['rock', 'electronic', 'country', 'jazz']","['edm', 'electronic', 'techno', 'k-pop', 'dance', 'electro', 'pop', 'german', 'house']",['electronic'],True
+36gd7iCCSFiXaV08b4GHlq,advanced,"['classical', 'jazz']",['sertanejo'],[],False
+0cQuYRSzlItquYxsQKDvVc,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']",['psych-rock'],[],False
+6jTpCdn1rLOY8OPiTlG7Yt,simple,['hip-hop'],['turkish'],[],False
+75nC6MXUalYZSOd7OfNkwq,simple,['rock'],"['electronic', 'deep-house', 'disco']",[],False
+5cMgGlA1xGyeAB2ctYlRdZ,advanced,"['electronic', 'hip-hop', 'classical', 'jazz', 'country']",['hardcore'],[],False
+7Ksq8BTaGcbM7OgVQi3y8f,simple,"['electronic', 'hip-hop']",['salsa'],[],False
+4hkB2bR5ek6lJChj6aunCn,advanced,"['rock', 'hip-hop', 'electronic', 'pop', 'jazz', 'country']","['k-pop', 'folk', 'pop-film']",[],False
+0U7ti3mwGrBNlKNE4YlbfT,simple,"['pop', 'jazz']",['sad'],[],False
+2yMN0IP20GOaN6q0p0zL5k,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['turkish'],[],False
+0iem9JStyv56PV2X7avZbo,simple,['classical'],['death-metal'],[],False
+2UDplVRprMbazU74Hq8OLl,advanced,"['country', 'jazz', 'pop']",['power-pop'],[],False
+6ra4GIOgCZQZMOaUECftGN,advanced,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']","['j-rock', 'jazz', 'psych-rock']",['jazz'],True
+3t3hIeMUcwqWaEVpEox5QW,advanced,"['rock', 'pop']",['salsa'],[],False
+2sSmGd0x45FGBtjJwNBSFr,advanced,"['rock', 'hip-hop']",['hardcore'],[],False
+2AM4ilv6UzW0uMRuqKtDgN,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['rock', 'blues', 'country', 'hard-rock']","['rock', 'country']",True
+7CdGfkCRgPhElnqy3HPJ4a,simple,"['classical', 'pop']",['children'],[],False
+1R6Hx1tJ2VOUyodEpC12xM,simple,"['rock', 'hip-hop', 'pop', 'jazz']","['folk', 'country', 'singer-songwriter', 'songwriter']",[],False
+0ZftXGT9H3roCg6D7G8cAW,simple,['rock'],['sleep'],[],False
+3OpqU68JpZlzvjAJj3B2Da,advanced,['rock'],['british'],[],False
+4frHO7KPcfMjhnVdIMJ98c,advanced,['rock'],['dancehall'],[],False
+0FC1LIeQXKib0jOwZqeIwT,advanced,['jazz'],['acoustic'],[],False
+4Nrd0CtP8txoQhnnlRA6V6,simple,"['country', 'jazz']",['french'],[],False
+4GrcYV9Tyformhut7lR9HV,advanced,['rock'],['tango'],[],False
+3PV11RNUoGfX9tMN2wVljB,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['cantopop'],[],False
+6JB1rSZW92MFaokpvOWw8e,simple,"['electronic', 'pop']","['brazil', 'gospel']",[],False
+6iDaoPZVgxrTkndDCisX8F,simple,['rock'],"['blues', 'acoustic', 'show-tunes']",[],False
+0q8J3Yj810t5cpAYEJ7gxt,simple,"['rock', 'pop', 'jazz']",['disco'],[],False
+6zpub6jbY6CdrcqQsDq8P4,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['swedish'],[],False
+6qYd7xlmeeeDkPfx6mZ9PV,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['heavy-metal', 'metal']",[],False
+2gzwjs75n4HZZfgnVGxoqI,advanced,"['electronic', 'pop']",['forro'],[],False
+4YPqbAiLzBg5DIfsgQZ8QK,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop']",['disco'],[],False
+0NTSMFFapnyZfvmCwzcYPd,advanced,"['classical', 'pop']","['black-metal', 'metal', 'goth', 'british', 'death-metal']",[],False
+6fmbbxNvgHkglIakp1Wrv4,advanced,['jazz'],"['metalcore', 'industrial', 'groove']",[],False
+6NqIUh0cpaygBWUUAjBaog,advanced,"['hip-hop', 'pop']","['samba', 'pagode', 'sertanejo', 'reggae']",[],False
+5sy77gt4bfsLcSQ8GIe4ZZ,advanced,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['disney', 'show-tunes']",[],False
+6mGZXaZ4SWNh6IsJ57thCp,simple,['hip-hop'],['world-music'],[],False
+1LOFaxDBvn3YuvarTldGAe,simple,"['rock', 'hip-hop', 'classical', 'pop']","['samba', 'pagode', 'mpb']",[],False
+3vbKDsSS70ZX9D2OcvbZmS,advanced,"['country', 'jazz', 'pop']","['hip-hop', 'alternative']",[],False
+7tR38XlRHmElbNAWRiHb9W,advanced,"['rock', 'classical', 'pop', 'jazz']",['salsa'],[],False
+6IBNZlx6x6TbLUIJhXT4xV,advanced,"['rock', 'hip-hop']",['swedish'],[],False
+2vI9KFm0fwSfPrpEgOeIbq,simple,['pop'],"['piano', 'jazz']",[],False
+4RjmmSn4Or7MLCgq4k3SOl,advanced,"['rock', 'electronic', 'classical', 'jazz', 'country']",['german'],[],False
+7wTu5u7W3kc9Id5JAvSAFV,advanced,"['hip-hop', 'classical', 'pop', 'jazz', 'country']",['heavy-metal'],[],False
+218kRJZ7FJs0hWIk8Ynzhz,advanced,"['electronic', 'pop', 'jazz']","['rockabilly', 'rock-n-roll']",[],False
+363VbwpX9anvrThJ2qDwBy,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['techno', 'hardcore', 'hardstyle', 'happy']",[],False
+6uQnHzEj8hj0UZCKjBvTaG,simple,"['electronic', 'classical', 'jazz']",['british'],[],False
+1co4F2pPNH8JjTutZkmgSm,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['punk', 'ska', 'punk-rock']",[],False
+65D2U3HYsHE0RIZ80hCaF2,simple,"['electronic', 'classical']",['turkish'],[],False
+1mcTU81TzQhprhouKaTkpq,simple,"['electronic', 'hip-hop', 'country', 'pop']","['spanish', 'latino', 'latin', 'dance', 'reggaeton', 'reggae']",[],False
+1Yox196W7bzVNZI7RBaPnf,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['rock', 'metal', 'groove', 'metalcore', 'hard-rock', 'alternative', 'alt-rock']",['rock'],True
+5juOkIIy18sFw9L30syt1Z,advanced,['pop'],['synth-pop'],[],False
+6LOvxDn71T0wWhCDNcXcUj,advanced,"['electronic', 'hip-hop', 'pop']",['r-n-b'],[],False
+457qPvtiBTIl6LR4dZiKZy,advanced,"['hip-hop', 'classical', 'pop', 'jazz']",['death-metal'],[],False
+2bxxlINUlcMQQb39K7IopR,advanced,['hip-hop'],"['spanish', 'reggaeton']",[],False
+0gWNSMYCSHF4wxIs1XTSDh,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['honky-tonk'],[],False
+4rC8J4M4aOqsQSCP4yoyJI,simple,['pop'],['chicago-house'],[],False
+5ypxebeHEIXjMtJb17uJlI,advanced,['jazz'],"['alternative', 'alt-rock']",[],False
+0N0d3kjwdY2h7UVuTdJGfp,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['german', 'techno']",[],False
+1BvyGRrehtERIWjXKsgzWo,simple,['rock'],['turkish'],[],False
+3jOO5nZ2XPmc232rNjzqJy,advanced,['rock'],['synth-pop'],[],False
+4BQT8wAPy5SGtRnfstMzbA,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['acoustic'],[],False
+6CtMmrX12kYA3O4kINuWjZ,simple,"['hip-hop', 'classical', 'country']",['turkish'],[],False
+2Mhi3jfuRSdbVZPdjqsnnN,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['folk', 'country', 'singer-songwriter', 'songwriter']",['country'],True
+2jkl2xJVm71azWAgZKyf42,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['punk-rock'],[],False
+1qto4hHid1P71emI6Fd8xi,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['latino'],[],False
+5X0N2k3qMnI8kSrGJT3kfT,simple,['hip-hop'],"['power-pop', 'death-metal']",[],False
+4pCVGaLWxDe4d8bsjsnmUM,advanced,['country'],"['metalcore', 'j-rock', 'hard-rock', 'hardcore']",[],False
+7qG3b048QCHVRO5Pv1T5lw,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'jazz', 'country']","['spanish', 'latino', 'reggaeton', 'latin', 'disco', 'reggae']",[],False
+0GCJCJGSrE0iyB83DYTNqf,simple,['hip-hop'],"['indian', 'indie']",[],False
+21egYD1eInY6bGFcniCRT1,simple,['electronic'],"['goth', 'swedish', 'synth-pop']",[],False
+3xZnxcyeC0vVaJvEA9VqrA,simple,['electronic'],['pop-film'],[],False
+03FiyT61gVIy08oxFm6xZC,simple,"['electronic', 'pop']",['spanish'],[],False
+36vLOasO8BD2hzG9nab0ED,simple,['jazz'],['pop'],[],False
+6QgOGgahvXBHEEzpjbDsOj,simple,['jazz'],"['alternative', 'alt-rock']",[],False
+7JCthCuu5Wmxv2avqVFolo,simple,['hip-hop'],"['classical', 'ambient']",[],False
+0Kekt6CKSo0m5mivKcoH51,simple,['pop'],['classical'],[],False
+6S2tas4z6DyIklBajDqJxI,advanced,['jazz'],['trance'],[],False
+4UYTq2L0l4zfsUKe8BqeNs,advanced,['classical'],['j-idol'],[],False
+6wcIBaOvA9XNGgPujYZZ7L,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['mandopop'],[],False
+0QJIPDAEDILuo8AIq3pMuU,advanced,['electronic'],"['indie', 'house', 'indie-pop']",[],False
+0WPCPYm5IDNtQjuJOGNPcy,advanced,['classical'],['heavy-metal'],[],False
+2SrSdSvpminqmStGELCSNd,simple,"['rock', 'country']","['hip-hop', 'dance', 'dancehall', 'metal', 'grunge', 'alternative']",[],False
+6jTpCdn1rLOY8OPiTlG7Yt,advanced,['jazz'],['turkish'],[],False
+4kcLQfpkqAt5AdNlZZNSDd,simple,"['rock', 'country', 'jazz']",['mandopop'],[],False
+1EgVsKobLzbNgILxx9wrVG,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']","['ska', 'latino']",[],False
+4nd1IvFkUoQinjvYdUmOBI,advanced,['country'],"['songwriter', 'singer-songwriter']",[],False
+1QMgre3BHX161ZHtWMUu6S,advanced,['pop'],['drum-and-bass'],[],False
+4mVpYIVAOE8sEdYuL8HDpd,simple,"['electronic', 'hip-hop', 'jazz']",['j-dance'],[],False
+0yXr7HHsbJlVaU8kBhRcny,advanced,"['rock', 'pop', 'jazz']",['turkish'],[],False
+11kBu957KTYoAltZHDm8gW,advanced,"['rock', 'electronic', 'pop', 'jazz']",['world-music'],[],False
+1Fg19vpUJpAAPFjnKaVYVW,advanced,"['classical', 'pop']",['french'],[],False
+04UWvFdSYUV4wv6UJ0mARE,simple,"['rock', 'classical', 'country', 'jazz']",['swedish'],[],False
+0krCd0zVANPv9ryri4T0TO,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']",['french'],[],False
+5xSx2FM8mQnrfgM1QsHniB,advanced,"['classical', 'pop', 'jazz']","['spanish', 'latino', 'latin', 'electro', 'reggaeton', 'reggae', 'alternative', 'alt-rock']",[],False
+1ILwJ5zliBLMsRARQJjOMp,advanced,['country'],['trip-hop'],[],False
+4Qpbhxe0sO2zhvUVfODdZw,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']",['pop-film'],[],False
+1pgDilWYDWLoOgGjf1iHNu,advanced,['jazz'],"['reggaeton', 'reggae', 'latino', 'latin']",[],False
+0QZqdhoRQkn1VphAa5eX8h,advanced,"['rock', 'electronic']","['ska', 'j-rock']",[],False
+7yVrX2XZQ8eaRiD1ykz0H7,advanced,"['electronic', 'jazz']","['british', 'blues', 'hard-rock']",[],False
+5xkAtLTf309LAGZTbvULBn,simple,"['electronic', 'hip-hop', 'jazz']","['alternative', 'electro']",[],False
+75nC6MXUalYZSOd7OfNkwq,advanced,['hip-hop'],"['electronic', 'deep-house', 'disco']",[],False
+4ZgQDCtRqZlhLswVS6MHN4,advanced,['hip-hop'],"['rock', 'alternative', 'alt-rock']",[],False
+6wFId9Jhuf9AKVzWboOj2B,advanced,"['rock', 'electronic', 'pop', 'jazz']",['hardcore'],[],False
+0Zh5nyS0km753bfcX4QGHp,simple,['pop'],"['british', 'opera']",[],False
+364ovD0MRp9ezaNTkRoLeA,advanced,['pop'],['piano'],[],False
+4nrP6H78NuKzQr9bQxAFVk,simple,['country'],['ska'],[],False
+4bOZtegYNmYOe3gMgPtt0H,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['mpb', 'brazil', 'r-n-b']",[],False
+6Ig4qybKXgMN2FLSM7GKau,advanced,['electronic'],['industrial'],[],False
+24dYJ8P3YuFihvMcElFUWh,advanced,"['electronic', 'country', 'jazz']","['ska', 'alt-rock']",[],False
+364ovD0MRp9ezaNTkRoLeA,advanced,['rock'],['piano'],[],False
+7H8EE2uf8SstFY9lUyid0T,simple,['rock'],"['party', 'disco']",[],False
+3cMyqwpNT2D8f0WuaRzzZX,advanced,['jazz'],['bluegrass'],[],False
+4aJTB79uwT4sP0Nb8QGWHc,advanced,"['classical', 'pop']",['country'],[],False
+1tttI1iC4FsS6BM5l38oe5,advanced,"['rock', 'hip-hop', 'pop', 'jazz']",['rock-n-roll'],[],False
+2BTZIqw0ntH9MvilQ3ewNY,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz']","['garage', 'disco']",[],False
+46KmqHQ1EfYqQtO7r77AMp,advanced,"['rock', 'electronic', 'classical', 'pop', 'jazz']","['funk', 'ska']",[],False
+2met7Idcy1Ze7hnoUtpPmX,advanced,"['hip-hop', 'classical']",['mandopop'],[],False
+6FxuPrpa8phaP3Xn73emhT,simple,['country'],"['j-rock', 'bluegrass', 'blues']",[],False
+7bH17jyjkwMPMh9AS8EH0u,advanced,['classical'],"['party', 'techno', 'minimal-techno']",[],False
+790FomKkXshlbRYZFtlgla,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['edm', 'spanish', 'latino', 'dance', 'latin', 'reggaeton', 'reggae', 'trance', 'alternative', 'house', 'alt-rock']",[],False
+3B6Y5J77CI7KffJy2FlTP3,simple,['electronic'],['turkish'],[],False
+2nQKUeZeleLGNsJj6WLUXN,advanced,"['electronic', 'rock', 'hip-hop', 'classical']",['synth-pop'],[],False
+6hhA8TKRNryM8FNzqCqdDO,advanced,"['electronic', 'classical', 'country']","['trip-hop', 'techno', 'minimal-techno']",[],False
+5CFHkGrLdtDurzPPIPYze9,simple,['rock'],['ska'],[],False
+72VzFto8DYvKHocaHYNWSi,simple,"['rock', 'electronic', 'pop']",['disco'],[],False
+0CwVuGmnkIBc5uitBWkplO,advanced,"['electronic', 'hip-hop']",['dancehall'],[],False
+2dd5mrQZvg6SmahdgVKDzh,advanced,"['electronic', 'country']","['k-pop', 'hip-hop']",[],False
+3klZnJvYGIbWritVwQD434,advanced,"['country', 'pop']","['pop', 'trance']",['pop'],True
+4EnEZVjo3w1cwcQYePccay,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['hardcore'],[],False
+6RQ9kYbHisp1UUbnfwHNeU,advanced,['classical'],"['dubstep', 'chill', 'dub']",[],False
+0kEfub5RzlZOB2zGomqVSU,simple,"['electronic', 'classical', 'pop', 'jazz']",['jazz'],['jazz'],True
+688DfJnKfx4CJ9aKhariTn,simple,['classical'],['rock-n-roll'],[],False
+7nDsS0l5ZAzMedVRKPP8F1,advanced,"['electronic', 'country']","['edm', 'dance', 'deep-house', 'pop', 'groove', 'house']",[],False
+6Pwy6Wat9hp8g83y6gih5g,simple,"['pop', 'jazz']",['j-dance'],[],False
+177N2fB1WvNBCQ4epjMQ3O,advanced,"['country', 'pop']",['guitar'],[],False
+2osoVujXgV0PA8lhqDKYFw,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['alternative', 'alt-rock']",[],False
+6eU0jV2eEZ8XTM7EmlguK6,advanced,['hip-hop'],['soul'],[],False
+4L9xEztn5PKQIO5WnI5W3u,simple,"['rock', 'hip-hop', 'classical', 'jazz', 'country']",['jazz'],['jazz'],True
+7ADRm1oT7VmhRRZrZqycV6,advanced,['electronic'],['german'],[],False
+5dqx0Bz7BrxLWn2gq9xgw4,simple,['electronic'],['minimal-techno'],[],False
+2o08sCWF5yyo2G4DCiT7T9,simple,['rock'],"['hip-hop', 'house']",[],False
+6dYjED5eEVQa9RdtR0KAM4,simple,['electronic'],['honky-tonk'],[],False
+0YqeL4iGLLNiwRXZvew1TM,advanced,['rock'],['french'],[],False
+1tZ99AnqyjgrmPwLfGU5eo,simple,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']",['spanish'],[],False
+7pNnbFPWqtDSdSeNydTPbJ,advanced,['electronic'],"['party', 'disco']",[],False
+4hXT6A14n901v8DU5Of337,advanced,['jazz'],['german'],[],False
+5A0Bu9azuFEnud3q7t0V2r,advanced,"['rock', 'country']","['dancehall', 'swedish']",[],False
+79SJOUvbcH85tS57TH1f4H,advanced,"['electronic', 'pop', 'jazz']","['french', 'synth-pop']",[],False
+2uVpTbV5OnmZZXGK2lGMmD,simple,['classical'],['turkish'],[],False
+0uDxCS9qmxWJTWCSLAK8Rr,simple,['rock'],"['punk', 'punk-rock']",[],False
+1kvvEkC7PQfgfqtCi9YQau,advanced,"['rock', 'electronic', 'classical', 'jazz']",['mandopop'],[],False
+0aqPTOZlKG6ltJHv7BNlsm,advanced,['rock'],"['j-rock', 'j-pop']",[],False
+13or1Wf6ipcvSIiurZATvw,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']",['salsa'],[],False
+1ViF5mdcW7pEn7md71YjOL,simple,['classical'],"['electronic', 'trip-hop']",[],False
+3owb5B5H82e72R5GJYSnwb,simple,['jazz'],['guitar'],[],False
+7fmsT5hyByIpjzMfgrhTM2,simple,['hip-hop'],['guitar'],[],False
+1b8kpp4DUwt1hWaxTiWQhD,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['samba', 'mpb', 'afrobeat']",[],False
+3IVrpJxHeUFoYP4H6bxg57,advanced,['jazz'],['french'],[],False
+0VOR7Ie9xUSb45fzIIVJQ1,advanced,['classical'],"['guitar', 'ambient']",[],False
+6WLkcqDXHgfe80TNMH1C5z,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['turkish'],[],False
+0fSuChlRe8ZYtVFYDoG87U,simple,"['rock', 'hip-hop', 'classical', 'pop']","['french', 'ska']",[],False
+3rJ3m1tM6vUgiWLjfV8sRf,advanced,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']",['reggae'],[],False
+6zpNfYJcPavd1pqLXKiSvl,simple,"['rock', 'hip-hop', 'classical', 'country']","['pagode', 'sertanejo']",[],False
+3rWZHrfrsPBxVy692yAIxF,simple,"['hip-hop', 'jazz']","['british', 'hip-hop', 'alternative', 'pop']",['hip-hop'],True
+2RdwBSPQiwcmiDo9kixcl8,advanced,['electronic'],"['hip-hop', 'techno', 'funk', 'club', 'progressive-house', 'latino', 'latin', 'electro', 'reggaeton', 'reggae', 'soul', 'german', 'house']",[],False
+5ypxebeHEIXjMtJb17uJlI,advanced,['jazz'],"['alternative', 'alt-rock']",[],False
+5ZsFI1h6hIdQRw2ti0hz81,simple,"['classical', 'country']","['edm', 'dance', 'electro', 'pop', 'acoustic', 'house']",[],False
+6JLwyyc3LBwRXEODjugQ4D,simple,['electronic'],['french'],[],False
+4W4XLF8i9cHVqwASg8Kqv6,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['punk-rock'],[],False
+3f5VCwd57gZsqMad28jyLV,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz']","['samba', 'mpb', 'r-n-b']",[],False
+0kWWPlF3hudGPbahg5Xt9n,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['swedish'],[],False
+79bxUQsBIXO8nVLB9fYKf7,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['german', 'synth-pop']",[],False
+5tY2sa8I11tpMuhU9onQ6e,simple,['classical'],['electronic'],[],False
+3wFP2UY6scUTvqgucLALQq,advanced,['hip-hop'],['garage'],[],False
+28gf2piFx6cAKOMIwcky5a,advanced,"['rock', 'electronic', 'classical', 'jazz', 'country']",['mandopop'],[],False
+5BQveHScm6btG6jfbxwyfs,simple,['classical'],"['mpb', 'brazil', 'r-n-b']",[],False
+3F5E6wKnGN6qRjtsF2Z6vt,advanced,['rock'],"['reggaeton', 'reggae', 'latino', 'latin']",[],False
+598i9uHpVAukdj6QRUEaq6,advanced,['jazz'],"['hardstyle', 'happy']",[],False
+2Lhs0asnFQiLuntn3s8p78,advanced,"['rock', 'country']",['psych-rock'],[],False
+5UqyE5tsMWcrOAjOtROW6B,advanced,['jazz'],"['k-pop', 'pop', 'pop-film']",[],False
+4X8QFzZ1HqwPfwDfyjtwXC,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['jazz'],['jazz'],True
+6Q1U3z1hge970f3QhrPKcW,simple,"['rock', 'electronic', 'classical']","['samba', 'pagode', 'mpb']",[],False
+2l35CQqtYRh3d8ZIiBep4v,advanced,"['country', 'jazz']",['rock'],[],False
+0lAWpj5szCSwM4rUMHYmrr,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'country']","['rock', 'indie', 'indie-pop']",['rock'],True
+2IMZYfNi21MGqxopj9fWx8,simple,"['rock', 'country', 'pop', 'jazz']","['spanish', 'latino']",[],False
+6MQhMvMTFK4nAQzoOKrwY3,advanced,"['electronic', 'hip-hop', 'rock', 'pop', 'country']","['brazil', 'gospel']",[],False
+2AHGrNDMKFi8rHqQ8kJqfl,advanced,"['country', 'pop']","['british', 'trip-hop']",[],False
+5D0rQ5ifIU7I8q99k65JPt,simple,"['electronic', 'classical', 'country']",['cantopop'],[],False
+6Jrj26oAY96EEC2lqC6fua,simple,"['hip-hop', 'classical']","['power-pop', 'synth-pop']",[],False
+0F3lC4Bfyf7mKrkCiXPAaO,simple,['hip-hop'],['party'],[],False
+2CmaKO2zEGJ1NWpS1yfVGz,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop']","['metalcore', 'punk', 'metal', 'punk-rock']",[],False
+4bx914GWsNvshDzfYNSKjY,advanced,['jazz'],['alt-rock'],[],False
+6AyvSIi2EyLOaMJCc6J5fZ,advanced,"['rock', 'electronic', 'pop']","['brazil', 'gospel']",[],False
+4mN0qcMxWX8oToqfDPM5yV,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['r-n-b', 'rock-n-roll']",[],False
+25gsQNkL2qTq778NWyughs,simple,"['electronic', 'pop']",['salsa'],[],False
+3VTVxM9FFSMMrnO3nOh9Si,advanced,['country'],['hardstyle'],[],False
+10p1CDVyRIkR2ybAu7SbVH,advanced,['pop'],['drum-and-bass'],[],False
+32vWCbZh0xZ4o9gkz4PsEU,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz']","['honky-tonk', 'country', 'world-music']",[],False
+7gTbq5nTZGQIUgjEGXQpOS,simple,"['rock', 'classical', 'pop', 'jazz', 'country']",['goth'],[],False
+6csA2rxNLkQJXeEa7lyGXn,advanced,['classical'],['garage'],[],False
+2zGf6lwQ9PxXdoeo5XXP2K,simple,"['classical', 'jazz']","['j-rock', 'brazil', 'r-n-b']",[],False
+59hLmB5DrdihCYtNeFeW1U,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['folk', 'r-n-b', 'singer-songwriter', 'songwriter', 'country']",['country'],True
+3PTsVPijj4pjIol9yML0rK,simple,"['hip-hop', 'pop']",['mandopop'],[],False
+09mvgMBvJkxarNIDGdwPWg,simple,['country'],['goth'],[],False
+1R6Hx1tJ2VOUyodEpC12xM,advanced,"['electronic', 'rock', 'hip-hop', 'pop', 'jazz', 'country']","['folk', 'country', 'singer-songwriter', 'songwriter']",['country'],True
+6kACVPfCOnqzgfEF5ryl0x,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['bluegrass', 'country']",['country'],True
+4bUIYJomDsfaz7lykiGE61,simple,"['electronic', 'hip-hop', 'pop', 'jazz']",['cantopop'],[],False
+06JH3wcXkJg7eoxZVMO1UX,advanced,"['hip-hop', 'jazz']","['dancehall', 'j-dance']",[],False
+4P0dddbxPil35MNN9G2MEX,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['hard-rock', 'hardcore']",[],False
+5zaXYwewAXedKNCff45U5l,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['synth-pop', 'british', 'folk', 'soul']",[],False
+5dlCVmfRbWVGOJYHzGyk32,simple,['rock'],"['guitar', 'jazz']",[],False
+7Jbs4wPCLaKXPxrTxZ2zaa,advanced,['hip-hop'],['disco'],[],False
+6t12u8eGw0eN6AcMtUMkoG,simple,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']",['cantopop'],[],False
+30U8fYtiNpeA5KH6H87QUV,advanced,"['hip-hop', 'classical', 'pop', 'jazz', 'country']","['punk', 'ska', 'hardcore']",[],False
+3vbKDsSS70ZX9D2OcvbZmS,advanced,"['electronic', 'hip-hop', 'pop', 'jazz']","['hip-hop', 'alternative']",['hip-hop'],True
+5lkiCO9UQ8B23dZ1o0UV4m,advanced,"['rock', 'electronic', 'classical', 'jazz', 'country']",['piano'],[],False
+4AYkFtEBnNnGuoo8HaHErd,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['ska'],[],False
+2PCUhxD40qlMqsKHjTZD2e,simple,['country'],"['punk', 'dubstep', 'punk-rock', 'dub', 'acoustic']",[],False
+0cwmNvclzPd8mQnoHuIksj,simple,"['electronic', 'classical', 'pop', 'jazz']","['electronic', 'techno', 'trance']",['electronic'],True
+6jEiUoyyJNPHzSR0Nib6HX,simple,['hip-hop'],['progressive-house'],[],False
+24Wa5wIZIo1sPkzVGP0B5p,advanced,['pop'],"['power-pop', 'blues']",[],False
+1ilhXoWIlGxz3fM4B24mNo,advanced,['rock'],['power-pop'],[],False
+0tOdy7SqogILIjzGU2hSr5,simple,"['electronic', 'classical']",['swedish'],[],False
+4dCGOzY3HL7dZnQ8XU7DDD,advanced,['electronic'],"['techno', 'minimal-techno']",[],False
+6Nm62oNQCdPxVoiQtFSksF,simple,"['electronic', 'hip-hop', 'country', 'jazz']",['alt-rock'],[],False
+1kK9HRCnY3kiEgiEZIjHVH,simple,"['classical', 'pop']","['j-rock', 'j-pop']",[],False
+6slyJwua5e5GuhuP82sTHR,advanced,"['electronic', 'hip-hop', 'country', 'jazz']",['reggaeton'],[],False
+1fHw35wWkpOw05sswFSl70,advanced,"['electronic', 'rock', 'jazz']",['mandopop'],[],False
+4sWPy7Kj9RwdpAxe5onUhP,advanced,"['rock', 'country', 'jazz']",['punk-rock'],[],False
+5DkmrXKeWgDS86KKEw45o6,advanced,['electronic'],['hardcore'],[],False
+6w7fc6IZlo5zwBaKT5jU1X,advanced,"['hip-hop', 'country']",['power-pop'],[],False
+1UIlMGFBSIAFckml8NylWm,simple,"['rock', 'hip-hop', 'classical', 'country']",['sertanejo'],[],False
+0gm1lHoOXAdy5OB4AwFYRr,advanced,"['rock', 'hip-hop', 'classical', 'pop']",['opera'],[],False
+79Xztd6s33dW9S4V0f4NsQ,advanced,['country'],['sleep'],[],False
+3M5iN0BKY3bPXEvfjm7UgC,advanced,['country'],['hardstyle'],[],False
+5tY2sa8I11tpMuhU9onQ6e,advanced,['classical'],['electronic'],[],False
+1iVpMZKqpnZWfCXO2vIozm,advanced,"['rock', 'hip-hop', 'pop']",['salsa'],[],False
+23xqmJEN3oVxwzqtNIyR5m,advanced,"['rock', 'classical', 'country']","['german', 'indie', 'singer-songwriter', 'songwriter']",[],False
+6UL7BodGc5iVmQGlMwHR0g,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['reggae', 'dub']",[],False
+2iRqqPkOyIvvb7qFZN1Onz,simple,['hip-hop'],"['hardcore', 'hardstyle', 'happy']",[],False
+7GekK1oMVU35jfChgIP2PU,simple,"['electronic', 'hip-hop', 'country']",['bluegrass'],[],False
+13or1Wf6ipcvSIiurZATvw,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'jazz']",['salsa'],[],False
+7e52Ytzjj1q71DUj2cSlch,advanced,"['electronic', 'classical', 'country', 'pop']",['german'],[],False
+4kcLQfpkqAt5AdNlZZNSDd,simple,"['rock', 'hip-hop', 'country', 'jazz']",['mandopop'],[],False
+45PG2L6Fh2XvYL4ONzpdoW,simple,['hip-hop'],"['indian', 'pop']",[],False
+0Y0Kj7BOR5DM0UevuY7IvO,advanced,['electronic'],['minimal-techno'],[],False
+4k1cMkJjG3UCRptckbpAnC,simple,['hip-hop'],"['edm', 'funk', 'house', 'chill']",[],False
+3qbnxnvUqR14MJ9g8QwZJK,advanced,"['rock', 'hip-hop', 'classical', 'pop']",['country'],[],False
+5krkohEVJYw0qoB5VWwxaC,advanced,"['hip-hop', 'country', 'jazz']","['j-rock', 'j-pop', 'blues', 'hard-rock']",[],False
+5dMPhj9s9v91MpdGNpInLy,simple,"['classical', 'country', 'pop']","['j-rock', 'turkish', 'jazz', 'psych-rock']",[],False
+2IUl3m1H1EQ7QfNbNWvgru,simple,"['hip-hop', 'jazz']","['j-pop', 'soul']",[],False
+6v8FB84lnmJs434UJf2Mrm,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['songwriter', 'singer-songwriter']",[],False
+0NiaKn55OzJswiYevvlKfz,advanced,"['electronic', 'country']",['forro'],[],False
+0w1zspBrCXnMx8CcB1WR31,simple,"['hip-hop', 'classical', 'pop', 'jazz']","['k-pop', 'hip-hop', 'pop-film']",['hip-hop'],True
+4W91bbPB2CTSsHwt7eqNl7,advanced,"['electronic', 'country']","['k-pop', 'indian', 'pop', 'pop-film']",[],False
+2tRsMl4eGxwoNabM08Dm4I,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['hard-rock', 'metal']",[],False
+6Gi8ZaXGx8MK79HwzXpuVZ,advanced,['pop'],['synth-pop'],[],False
+5yLMeTi9Jxg5LLssjYz5s1,advanced,"['electronic', 'classical', 'pop', 'jazz', 'country']",['punk'],[],False
+4P0dddbxPil35MNN9G2MEX,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['hard-rock', 'hardcore']",[],False
+0kD8IT1CzF7js2XKM9lLLa,simple,['jazz'],['rock'],[],False
+6LOvxDn71T0wWhCDNcXcUj,simple,"['pop', 'jazz']",['r-n-b'],[],False
+2FKWNmZWDBZR4dE5KX4plR,advanced,"['rock', 'hip-hop', 'classical']","['hip-hop', 'pop', 'pop-film']",['hip-hop'],True
+4aLM6HJFWigL80jtG8FNYN,simple,['rock'],['ska'],[],False
+2x6OBrjZlSnyftY3Da2mmN,simple,['country'],"['punk', 'punk-rock']",[],False
+4FPjAd9hBB9iaiq8qCkNf7,advanced,"['rock', 'hip-hop', 'country', 'jazz']","['electronic', 'french', 'disco']",[],False
+64KEffDW9EtZ1y2vBYgq8T,advanced,['electronic'],"['edm', 'electronic', 'progressive-house', 'emo', 'dance', 'electro', 'pop', 'sad', 'alternative', 'house']",['electronic'],True
+6IBNZlx6x6TbLUIJhXT4xV,simple,"['electronic', 'hip-hop', 'classical']",['swedish'],[],False
+50TqpjP2iRI4hR1wCfVj3w,advanced,"['hip-hop', 'country']",['reggaeton'],[],False
+7zhSE4Ry047wUsemXtAzq9,advanced,['classical'],"['ska', 'punk-rock']",[],False
+4KmUqzBGTHWlO46RpvMBUq,simple,['pop'],['death-metal'],[],False
+4xDC3G6OUck11fSodF11jI,simple,['country'],['dancehall'],[],False
+3dRfiJ2650SZu6GbydcHNb,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['guitar', 'disney', 'tango', 'show-tunes', 'opera']",[],False
+1GJ1uwDfaA8GVVpVc2I2d2,advanced,['country'],['garage'],[],False
+2Npo4Cfm48M2uKlvxiXMic,advanced,"['country', 'jazz']",['trance'],[],False
+3SJmOjz3pGeZWrnfHuenDO,simple,['rock'],['children'],[],False
+6BkcAbUkfIBM4XudxieMq8,advanced,"['hip-hop', 'rock', 'electronic', 'country']",['house'],[],False
+1GbrJTB56Xs4XQGlmVbaCf,simple,['rock'],"['hardstyle', 'disco']",[],False
+1hi8l9DM1zXWOjV3Y2frzL,advanced,"['electronic', 'pop', 'jazz']",['grindcore'],[],False
+5JbSHdkU5r5zOi5aj4JBrP,advanced,['hip-hop'],['dancehall'],[],False
+1pbHrVayIcVpHI9z97u4bK,advanced,"['rock', 'pop', 'jazz']",['progressive-house'],[],False
+45sN1U4xtrQEyzIaOUmavp,simple,['rock'],['tango'],[],False
+2umGOYBg9Xm6rIDqGLScts,simple,['country'],['tango'],[],False
+5UqZ7BXoccyvTHyXLk1Pk3,simple,['country'],['turkish'],[],False
+4oVMLzAqW6qhRpZWt8fNw4,advanced,"['electronic', 'classical', 'country', 'pop']","['hip-hop', 'indian', 'folk', 'classical', 'pop-film', 'pop']","['classical', 'pop']",True
+450u38hSRh0Q2UyghEbjpS,advanced,"['electronic', 'jazz']",['hardstyle'],[],False
+5JXhkyafynxCvxtov7C1PV,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['sertanejo'],[],False
+108moq3rq6bm1M4Ypz0J02,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'jazz', 'country']",['latin'],[],False
+4EzkuveR9pLvDVFNx6foYD,simple,"['electronic', 'hip-hop', 'country', 'jazz']","['edm', 'indie', 'dance', 'electro', 'indie-pop', 'house']",[],False
+5gii2fYcxLoUHWd1lWe4aT,advanced,"['classical', 'pop']",['tango'],[],False
+3IhWQSrLj8EJjdvjFTpCyo,advanced,"['electronic', 'country', 'pop']",['country'],['country'],True
+7iW0o1suit8xY24m9M5L0u,simple,['jazz'],['swedish'],[],False
+699OTQXzgjhIYAHMy9RyPD,advanced,"['electronic', 'jazz']",['hip-hop'],[],False
+3PvEhkL4pgu9glR6yOlYKK,advanced,['rock'],['swedish'],[],False
+2Cusk8DpjH8r3BDvuN3ufo,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['turkish'],[],False
+70kkdajctXSbqSMJbQO424,advanced,['country'],['country'],['country'],True
+5m0J5lv69wHuzD3Fvb50tn,simple,"['electronic', 'classical', 'rock', 'jazz']",['ska'],[],False
+0cwmNvclzPd8mQnoHuIksj,advanced,"['hip-hop', 'country', 'jazz']","['electronic', 'techno', 'trance']",[],False
+6eVCRmRG2HcfL4yx77A9WK,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['j-pop'],[],False
+5AVcu51kbrXYSHyZPGSrDV,simple,['electronic'],['cantopop'],[],False
+5DpSoH5zCXNRqYai7pmcGG,simple,"['electronic', 'rock', 'jazz']","['guitar', 'hard-rock', 'metal']",[],False
+5mMuiFhh7faS7qxnTLRA6u,simple,"['electronic', 'jazz']",['dub'],[],False
+46SHBwWsqBkxI7EeeBEQG7,simple,"['country', 'jazz']","['hip-hop', 'r-n-b', 'dance']",[],False
+5dMPhj9s9v91MpdGNpInLy,simple,"['pop', 'jazz']","['j-rock', 'turkish', 'jazz', 'psych-rock']",['jazz'],True
+2SfhiNVhk8w8xCQ89P3NPU,advanced,"['rock', 'hip-hop']",['deep-house'],[],False
+4Ti0EKl2PVEms2NRMVGqNe,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['country'],['country'],True
+3Bnq7jiU506HcPjRgQ43TM,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'country']","['r-n-b', 'mpb', 'brazil', 'afrobeat']",[],False
+2wkoKEfS6dXwThbyTnZWFU,simple,['country'],"['reggae', 'spanish', 'latino', 'reggaeton']",[],False
+52krZkLn1qitIAHIeoji07,simple,['rock'],['groove'],[],False
+7rZYHhxGKbe1XepzlpDlKm,simple,"['rock', 'electronic', 'pop', 'jazz', 'country']",['swedish'],[],False
+6x9jRPDmA8Ihpw3A9FBowD,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['german', 'hard-rock']",[],False
+7LAucJAvbQa7ZIA0qP8YI2,simple,['jazz'],['swedish'],[],False
+4BxCuXFJrSWGi1KHcVqaU4,advanced,['rock'],['rock'],['rock'],True
+5Xpg6PBSUOoho2lI9qLjiu,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['k-pop', 'pop-film']",[],False
+3GP0RQRnBvpYVgdVYfcaGS,advanced,['country'],"['j-rock', 'j-pop']",[],False
+5PN2aHIvLEM98XIorsPMhE,simple,"['electronic', 'hip-hop', 'classical', 'pop']",['country'],[],False
+6GkJh85o22LfD2vgL9DP6f,advanced,['rock'],['reggae'],[],False
+1zxDewzd2j1ZdSBGaYcr0y,simple,"['electronic', 'rock', 'pop', 'jazz']",['power-pop'],[],False
+2wUjUUtkb5lvLKcGKsKqsR,simple,"['electronic', 'hip-hop', 'classical', 'jazz']","['edm', 'techno', 'spanish', 'dance', 'electro', 'german', 'house']",[],False
+1A5QJAC1vdhbhPE25Q0x0f,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz', 'country']","['r-n-b', 'reggae', 'brazil', 'alternative', 'alt-rock']",[],False
+4SzD0wClEg9NKVJZbCRFqS,simple,['hip-hop'],"['reggae', 'latino', 'reggaeton']",[],False
+30U8fYtiNpeA5KH6H87QUV,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']","['punk', 'ska', 'hardcore']",[],False
+085pc2PYOi8bGKj0PNjekA,simple,['classical'],['rock'],[],False
+3RMHexittaAZkf8zukkZB8,advanced,['jazz'],['acoustic'],[],False
+1PwOU6fFbmaGkK3wkbb8fU,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['mpb', 'r-n-b']",[],False
+5WBO8UyOuJ1l7ZBqqBimpO,simple,"['rock', 'hip-hop', 'classical', 'pop', 'country']",['j-pop'],[],False
+0FrpdcVlJQqibaz5HfBUrL,advanced,"['rock', 'hip-hop', 'electronic', 'pop', 'jazz']","['funk', 'soul', 'disco']",[],False
+3W9EL2Dp6yptDXJUCrd68X,advanced,['electronic'],['dub'],[],False
+0auu2itHTxEdAMRHvx7CyG,simple,"['classical', 'country']","['funk', 'hardcore']",[],False
+0XKOBt59crntr7HQXXO8Yz,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']",['country'],[],False
+0qC4DawW3xCirhuq5cvaKV,simple,"['country', 'pop']",['synth-pop'],[],False
+45O9BwPMyywM755SYUK0sP,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['psych-rock'],[],False
+6U5QPaU2JpWfzInyd2g9zg,simple,['pop'],"['punk', 'punk-rock']",[],False
+35y7CZMg7jbG8Q96JY7dyC,simple,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']",['power-pop'],[],False
+5gvyySuBMClBPfubvOjrIR,advanced,['country'],"['k-pop', 'pop-film']",[],False
+6ZZ2DeepA3GpoGU4KwqSlU,simple,"['rock', 'hip-hop', 'classical', 'country']","['folk', 'latin']",[],False
+7nJ3uKCT4lPwDJSRZzBlss,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'jazz', 'country']",['salsa'],[],False
+4phGZZrJZRo4ElhRtViYdl,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['kids', 'indie', 'acoustic', 'rock']",['rock'],True
+0tNjyz75Px29Yuf1sjs25G,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'country']",['mandopop'],[],False
+4rC8J4M4aOqsQSCP4yoyJI,simple,['hip-hop'],['chicago-house'],[],False
+1ZjAT2nTrzDIXFfsQ2hWJk,simple,['classical'],['grunge'],[],False
+6NRwWuLcR6Zcc8nzX4nBTv,simple,['rock'],['german'],[],False
+1QMgre3BHX161ZHtWMUu6S,advanced,['country'],['drum-and-bass'],[],False
+2n4DcAtRMvfyRX3ljeC8Kp,advanced,['pop'],['dancehall'],[],False
+3mEfTOV1940pc4FCYYwNIQ,simple,['pop'],['mandopop'],[],False
+4dLvccxeQIM5u80Ri0u9OV,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['salsa'],[],False
+7rTPCNINGzMp3Hc8Xqht5Z,simple,['country'],['french'],[],False
+5wOlRsRt9ggoBDjjmhaF7x,simple,"['hip-hop', 'classical', 'country', 'pop']",['swedish'],[],False
+1bAftSH8umNcGZ0uyV7LMg,advanced,"['electronic', 'hip-hop', 'rock', 'country']",['latino'],[],False
+0fkTQEEyEyH71i9tDhS7CO,simple,['hip-hop'],"['rock', 'alternative', 'alt-rock']",[],False
+6uTK3YD9CT3pLx2yEfVmXk,advanced,"['electronic', 'hip-hop', 'rock']",['pagode'],[],False
+0HqXpSKyNcTg8a1xg6hDQk,advanced,['rock'],"['ska', 'punk-rock']",[],False
+6OQrOpxSIfPai3cFaN4v4P,advanced,['electronic'],['disco'],[],False
+5pHxqQIoEFTV7nyZPHZtOE,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['k-pop', 'hip-hop', 'malay']",['hip-hop'],True
+4ghjRm4M2vChDfTUycx0Ce,advanced,['jazz'],"['punk', 'emo']",[],False
+0auu2itHTxEdAMRHvx7CyG,advanced,"['country', 'jazz']","['funk', 'hardcore']",[],False
+1oMNjZOVmloobqepH8HLc7,advanced,"['rock', 'pop']",['k-pop'],[],False
+6nzxy2wXs6tLgzEtqOkEi2,advanced,"['electronic', 'hip-hop', 'rock', 'pop', 'country']",['soul'],[],False
+6QvgWa4x3Ij4tvBpFMo11P,simple,"['rock', 'hip-hop', 'classical']",['blues'],[],False
+6825Gw3RdwsuE65wv6Snjv,simple,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']","['punk', 'punk-rock']",[],False
+3nvBww8DIvSIQlIrpGw0Go,simple,['hip-hop'],"['hardcore', 'happy', 'trance']",[],False
+7x8nK0m0cP2ksQf0mjWdPS,simple,"['electronic', 'classical', 'country', 'pop']",['country'],['country'],True
+11wqbbMVEK4dBZbagPMcXl,simple,['jazz'],['mandopop'],[],False
+4T83el9VQDI0zOyU9zcYNq,advanced,['rock'],['turkish'],[],False
+2XZXvrqedRMiKv6UWjAT4B,simple,['hip-hop'],"['rockabilly', 'rock-n-roll']",[],False
+2a0uxJgbvvIRI4GX8pYfcr,advanced,['electronic'],['dancehall'],[],False
+4OAddazJM576euUnFSvXSL,simple,"['electronic', 'rock']",['goth'],[],False
+6v8FB84lnmJs434UJf2Mrm,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['songwriter', 'singer-songwriter']",[],False
+3QQOx64tLX3UIjImu2ANtc,advanced,"['electronic', 'hip-hop', 'classical']",['ska'],[],False
+0CEFCo8288kQU7mJi25s6E,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'country']",['metal'],[],False
+4OovmAu23KrDlDQI2UbneL,simple,['classical'],"['british', 'soul']",[],False
+2IUl3m1H1EQ7QfNbNWvgru,simple,"['electronic', 'classical', 'jazz']","['j-pop', 'soul']",[],False
+2bjzKs28cL5EVKB0xqUGuJ,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz']",['heavy-metal'],[],False
+4S9EykWXhStSc15wEx8QFK,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['opera'],[],False
+21J3YJTyq1biE3SvSNjzuf,simple,"['electronic', 'hip-hop', 'classical']","['dancehall', 'reggae']",[],False
+7Ei7ZObFHFq1YOGoYcDIPS,simple,"['electronic', 'country']",['salsa'],[],False
+6Nm62oNQCdPxVoiQtFSksF,advanced,"['rock', 'hip-hop', 'electronic', 'pop', 'jazz', 'country']",['alt-rock'],[],False
+39S7Y72G0tdDPy2INGFicV,advanced,['classical'],['acoustic'],[],False
+2gBjLmx6zQnFGQJCAQpRgw,simple,"['hip-hop', 'country', 'pop']",['hardcore'],[],False
+5EvFsr3kj42KNv97ZEnqij,advanced,"['electronic', 'country', 'pop']","['kids', 'latino', 'dance', 'electro', 'dancehall', 'j-dance', 'latin', 'reggae', 'reggaeton']",[],False
+05Q9xndTxhXhD5trpmTtfU,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['tango'],[],False
+13VwGEitoK8J0qjNjbgeTN,simple,"['electronic', 'country', 'jazz', 'pop']","['reggae', 'latino', 'reggaeton']",[],False
+4sbXXFzEWJY2zsZjelerjX,advanced,"['electronic', 'classical']",['french'],[],False
+3eNYrVLcWfjJ9JdH9kiPJO,simple,"['hip-hop', 'country', 'jazz']",['anime'],[],False
+5PokPZn11xzZXyXSfnvIM3,simple,['electronic'],"['grunge', 'metal', 'alternative', 'alt-rock']",[],False
+1t17z3vfuc82cxSDMrvryJ,simple,"['electronic', 'pop']","['j-rock', 'j-pop', 'anime']",[],False
+1mcTU81TzQhprhouKaTkpq,simple,"['electronic', 'hip-hop', 'country', 'jazz']","['spanish', 'latino', 'latin', 'dance', 'reggaeton', 'reggae']",[],False
+33zLgL7tT1vg7eRpWYX5uI,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['songwriter', 'singer-songwriter', 'swedish']",[],False
+2xDZ8qyyE2Ti4wL1Ob1T7V,simple,['classical'],"['edm', 'progressive-house', 'house', 'electro']",[],False
+0XDfNJsQy7B3q0GfsMHSkp,simple,"['hip-hop', 'pop']",['swedish'],[],False
+6eLpNMX3ZygSrUuxAlIWIx,simple,"['rock', 'classical']",['mandopop'],[],False
+2UOVgpgiNTC6KK0vSC77aD,simple,"['rock', 'classical', 'jazz']","['goth', 'death-metal']",[],False
+1n65zfwYIj5kKEtNgxUlWb,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']","['punk', 'goth', 'punk-rock', 'alt-rock']",[],False
+0L8ExT028jH3ddEcZwqJJ5,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['rock', 'metal', 'funk', 'alternative', 'alt-rock']",['rock'],True
+3PfJE6ebCbCHeuqO4BfNeA,advanced,['classical'],"['guitar', 'classical', 'german', 'sleep', 'british', 'opera']",['classical'],True
+27Owkm4TGlMqb0BqaEt3PW,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['alternative', 'latin', 'alt-rock']",[],False
+3ahVFszO9ucf8JQLCNQeYA,advanced,"['electronic', 'country', 'jazz']",['new-age'],[],False
+4opTS86dN9uO313J9CE8xg,simple,"['electronic', 'classical', 'jazz']","['hard-rock', 'metal']",[],False
+30uiS1n3uIGXJEYFR1GVDy,simple,['electronic'],['psych-rock'],[],False
+6DDCjHWtL6jTl1B5wG8tF6,simple,['country'],['guitar'],[],False
+50OApTJurDusIo9dGTqSU4,simple,['hip-hop'],"['french', 'indie-pop']",[],False
+6G7bdG4rBz6OQgKudNjoGL,advanced,['country'],['cantopop'],[],False
+0ZUvK7zGdXLd78mQr3t1Tw,advanced,"['hip-hop', 'country']","['indie', 'indie-pop']",[],False
+3zAxGWQqKmDnAsCY57ihKR,advanced,['jazz'],['ska'],[],False
+22FsmLO3ZyvgWBy5QbfcQi,simple,"['electronic', 'country', 'jazz']","['songwriter', 'singer-songwriter']",[],False
+6rNz4V8ocdBOLgXmLxLVcW,advanced,"['rock', 'hip-hop', 'country', 'jazz']","['reggae', 'brazil']",[],False
+0rasA5Z5h1ITtHelCpfu9R,advanced,"['electronic', 'rock', 'country']","['electronic', 'techno', 'minimal-techno', 'french']",['electronic'],True
+6n28c9qs9hNGriNa72b26u,advanced,['pop'],['rock'],[],False
+2YWOP324cKGfkTo2PydgJR,advanced,"['hip-hop', 'jazz']","['sertanejo', 'forro']",[],False
+15ClyGUe5g2vllncIC4tp6,advanced,"['electronic', 'country', 'pop']","['pop', 'pop-film']",['pop'],True
+5A0Bu9azuFEnud3q7t0V2r,advanced,"['rock', 'hip-hop']","['dancehall', 'swedish']",[],False
+3FUY2gzHeIiaesXtOAdB7A,simple,"['electronic', 'classical', 'country']",['rock'],[],False
+1VJspRsoC6c0bvqhnSiFCs,advanced,"['electronic', 'hip-hop', 'country', 'jazz']","['reggae', 'dub']",[],False
+0SIXZXJCAhNU8sxK0qm7hn,simple,"['electronic', 'hip-hop', 'country', 'pop']",['mandopop'],[],False
+2rTo8KIkBTFjQS7VvaKYQ4,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz']","['progressive-house', 'trance']",[],False
+5BtHciL0e0zOP7prIHn3pP,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz']","['grunge', 'metal', 'alternative']",[],False
+2ydZrTy8U3kOMOzx20s3dg,advanced,"['hip-hop', 'pop']","['reggae', 'salsa', 'latino', 'reggaeton']",[],False
+0DCw6lHkzh9t7f8Hb4Z0Sx,advanced,"['electronic', 'jazz']",['death-metal'],[],False
+31VFEohvhOUKrtAONEBhMG,simple,['rock'],"['reggae', 'reggaeton']",[],False
+3uCu2WgyG0Iw50ylOYDSpH,advanced,"['electronic', 'hip-hop', 'classical', 'country']","['samba', 'mpb']",[],False
+2h2frsYL6pssri5AZdlMUU,simple,['electronic'],"['punk', 'punk-rock']",[],False
+2PscyQNouYlR193NQFjBka,advanced,"['rock', 'pop']",['rock-n-roll'],[],False
+3uW8VB9ixiNMAJBm7ZsBVT,simple,"['electronic', 'classical', 'jazz']",['turkish'],[],False
+5tIkXJTex4JY7cv9mmgAZx,simple,['hip-hop'],"['indie', 'blues', 'indie-pop', 'electro']",[],False
+4hvwEwrCmGj22uURGVET7Q,simple,"['rock', 'hip-hop', 'country', 'pop']",['hard-rock'],[],False
+5fEQLwq1BWWQNR8GzhOIvi,advanced,"['rock', 'classical', 'pop', 'jazz', 'country']",['mandopop'],[],False
+0MG4LXIw7n4x0wjDc6WYXk,simple,['jazz'],['ambient'],[],False
+3alW3LYQS8K29z8C8NSLIX,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'jazz', 'country']",['disco'],[],False
+23fqKkggKUBHNkbKtXEls4,advanced,['hip-hop'],"['edm', 'electronic', 'rock', 'progressive-house', 'swedish', 'dance', 'electro', 'deep-house', 'soul', 'synth-pop', 'house']",[],False
+1XlTr7C0vwBmlpnsN8OMhu,simple,['electronic'],['guitar'],[],False
+3tnTlR2MCaYNQqV3v1908x,simple,['rock'],['british'],[],False
+2rhFzFmezpnW82MNqEKVry,simple,"['classical', 'jazz']",['emo'],[],False
+3QQOx64tLX3UIjImu2ANtc,simple,"['electronic', 'pop', 'jazz']",['ska'],[],False
+50syQHChFy2qMUdBUo8N8c,simple,['electronic'],['classical'],[],False
+2Y4125mDrgQyPD7dt76Rtm,simple,['classical'],['acoustic'],[],False
+7BGR8y1VZAWK2oR4zD9COr,simple,['jazz'],['dancehall'],[],False
+3rWIoxwddZ2Y5jdb6Vs3SK,simple,['classical'],['brazil'],[],False
+5de5W8sgXIMq9dgMR0Wml0,simple,['hip-hop'],['bluegrass'],[],False
+7gRg6C2qgQ1F01k3sgyEVt,advanced,"['hip-hop', 'jazz']","['j-rock', 'j-pop', 'anime']",[],False
+1Goe2NezNnym45kco2xTk6,simple,['electronic'],['jazz'],[],False
+7mUBMaZW1MXGswaneb0JTT,simple,"['rock', 'classical']",['spanish'],[],False
+0uNC9XuH437fKCCMuzvSks,simple,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['bluegrass', 'honky-tonk']",[],False
+46oL0QioEQMSSvkxxifCok,advanced,['country'],['drum-and-bass'],[],False
+7ywx4levGzk6v90WXQToXe,advanced,['country'],['comedy'],[],False
+5TgQ66WuWkoQ2xYxaSTnVP,simple,"['rock', 'electronic', 'pop', 'jazz']",['drum-and-bass'],[],False
+5PokPZn11xzZXyXSfnvIM3,simple,['rock'],"['grunge', 'metal', 'alternative', 'alt-rock']",[],False
+5eyMzR1hYiEZtN2c9ly2kw,advanced,['classical'],['reggae'],[],False
+2Qm12OdHFDHSpWhBMpO16L,simple,"['electronic', 'jazz']",['spanish'],[],False
+0rOFGXlFK59NmUCHga8oZM,simple,['classical'],['mandopop'],[],False
+2OjoIDVPQKT9B7loZbPEfp,advanced,['classical'],"['samba', 'pagode', 'sertanejo']",[],False
+3WfJ1OtrWI7RViX9DMyEGy,advanced,['electronic'],['punk-rock'],[],False
+6ajlqkidtjJkvjUSYJh0Zr,advanced,"['rock', 'classical']",['salsa'],[],False
+4C5NwUOtsmPrPSD5A7hYbU,advanced,"['rock', 'electronic', 'country']",['forro'],[],False
+1ZqkYyZttThOyOQx22221T,simple,"['hip-hop', 'classical', 'pop', 'jazz']",['blues'],[],False
+1VBflYyxBhnDc9uVib98rw,simple,['jazz'],"['edm', 'punk', 'swedish', 'electro', 'synth-pop']",[],False
+7s6K4YGtN6umad2vEORNM4,advanced,['jazz'],['samba'],[],False
+4HVKmt7N1MkZtPmsZPeTZg,simple,"['classical', 'pop']",['gospel'],[],False
+2E0SVBO1NkyVTl7PDmGGw4,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz']","['punk', 'metal', 'punk-rock']",[],False
+09ao6AC5gW8AxRBUVkqWIB,simple,"['rock', 'pop', 'jazz']",['deep-house'],[],False
+6fSNDuge2fLINdnCCbpZx6,advanced,['jazz'],['progressive-house'],[],False
+6kz53iCdBSqhQCZ21CoLcc,simple,"['electronic', 'hip-hop', 'pop', 'jazz', 'country']","['synth-pop', 'disco']",[],False
+2Di8r9df6xjyj6CVOqbGVz,advanced,"['rock', 'electronic']",['chicago-house'],[],False
+63MQldklfxkjYDoUE4Tppz,simple,"['electronic', 'classical', 'pop', 'jazz']","['french', 'indie']",[],False
+7dFVb0vaWExAz6ymS5vQbA,simple,"['country', 'pop']",['cantopop'],[],False
+5lHRUCqkQZCIWeX7xG4sYT,simple,['classical'],['comedy'],[],False
+4AapPt7H6bGH4i7chTulpI,advanced,"['electronic', 'hip-hop']","['piano', 'acoustic']",[],False
+4inwzuD2iBZK8Ck3ft7Wlk,simple,"['rock', 'pop', 'jazz']",['j-rock'],[],False
+3dXaa6jwM7B52GZpaJEIr5,simple,['electronic'],"['grunge', 'metal']",[],False
+16Juw2gfa9IxEL3Vu69cH7,simple,['hip-hop'],"['latino', 'reggaeton']",[],False
+6LdLJ6nh1qFyveuaXwxdXQ,simple,['rock'],"['cantopop', 'french']",[],False
+4pPZ7nNH108ax8A1sjxfpX,advanced,['pop'],['j-rock'],[],False
+0dCSPVQ30JS4cRaCTtbEmp,simple,['rock'],['swedish'],[],False
+3GBq0lnwXpfnLmMndLDZ6U,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'country']","['ska', 'swedish']",[],False
+53iGNetIf91uZx4Jb54cgb,simple,['country'],"['brazil', 'r-n-b']",[],False
+5K2gAsDWIVqU9rlCyxp4jM,simple,['country'],"['brazil', 'gospel']",[],False
+295SPRt7YTtIPdYoMkkF7K,simple,"['country', 'pop']","['progressive-house', 'swedish']",[],False
+2ydZrTy8U3kOMOzx20s3dg,advanced,['classical'],"['reggae', 'salsa', 'latino', 'reggaeton']",[],False
+2AM4ilv6UzW0uMRuqKtDgN,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['rock', 'blues', 'country', 'hard-rock']","['rock', 'country']",True
+5v61OSg53KaQxGMpErkBNp,simple,"['electronic', 'pop']","['punk', 'punk-rock']",[],False
+4MoAOfV4ROWofLG3a3hhBN,simple,"['rock', 'electronic']","['rock', 'country']",['rock'],True
+47ucOGPLBaYYcUcTNI1Szg,simple,"['hip-hop', 'jazz']",['samba'],[],False
+7GVB7uYTgkeYtLJxYMYYDp,advanced,['country'],['hardstyle'],[],False
+7mWCSSOYqm4E9mB7V4ot6S,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['spanish'],[],False
+5xKesKsXI1jv2TorLOnbbm,advanced,['jazz'],['funk'],[],False
+16AVsBqzmIZTNHd0eX8VbK,simple,['pop'],['industrial'],[],False
+0WmzT6tMLhdST5BfYagbha,advanced,"['classical', 'country']",['synth-pop'],[],False
+19cJQqo2341qpdXoinzxwF,simple,"['rock', 'hip-hop', 'electronic']",['cantopop'],[],False
+2K4pcxTMiwnKoVvdAr5pwD,advanced,['electronic'],"['indian', 'folk', 'indie-pop', 'indie']",[],False
+3sHkYrW1ZXf3juwNvnxQO6,advanced,['hip-hop'],['chicago-house'],[],False
+1OxJzMLmR9l5zPLap9OxuO,advanced,"['classical', 'country']",['disco'],[],False
+5W5bDNCqJ1jbCgTxDD0Cb3,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['honky-tonk', 'country', 'singer-songwriter', 'songwriter']",['country'],True
+3koufmP8p8wNLARHjlyAmk,advanced,"['country', 'jazz']","['gospel', 'groove']",[],False
+0NiaKn55OzJswiYevvlKfz,advanced,"['hip-hop', 'country']",['forro'],[],False
+6R21HSNyo7HVac8pyqY3T2,simple,['country'],['swedish'],[],False
+2TL8gYTNgD6nXkyuUdDrMg,advanced,['classical'],"['edm', 'techno', 'electro', 'blues', 'german', 'house']",[],False
+2qFr8w5sWUITRlzZ9kZotF,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['blues', 'folk', 'psych-rock']",[],False
+4G2UDRhQLUDq0f93giGYwA,simple,['jazz'],"['dancehall', 'swedish']",[],False
+6eJqAWJdd8JhAN1pQGie4r,simple,"['pop', 'jazz']","['alternative', 'alt-rock']",[],False
+62DmErcU7dqZbJaDqwsqzR,advanced,['country'],"['electronic', 'dancehall', 'j-dance', 'reggae', 'drum-and-bass', 'garage']",[],False
+21P7XY4ebrRnhvVa8UxGBQ,advanced,['rock'],['hard-rock'],[],False
+0hWRVPGWjaXcEvg8l65Tx0,simple,['rock'],['brazil'],[],False
+6AyvSIi2EyLOaMJCc6J5fZ,simple,"['rock', 'electronic', 'classical']","['brazil', 'gospel']",[],False
+5lEkQtWa3UKlI1hj7sktcd,simple,"['rock', 'country', 'jazz']",['emo'],[],False
+2ghByd8ucnRTWceSAnAZ0G,advanced,"['classical', 'country']","['r-n-b', 'rock-n-roll']",[],False
+7BvLgunXTcIAkE1uWNbbwQ,advanced,"['classical', 'pop']",['chill'],[],False
+7nqSDaZKccpnUqjzedyZF4,simple,['country'],"['ska', 'hardcore']",[],False
+1giin6byO7ehdqZBBmbI1N,advanced,"['electronic', 'classical', 'pop']","['brazil', 'gospel']",[],False
+4VmEWwd8y9MCLwexFMdpwt,simple,['electronic'],['hardcore'],[],False
+0WkxC6x6tZhtSj8BT9ZWaU,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'jazz', 'country']",['j-rock'],[],False
+5fmvGUlMVgmnCn45f1he7d,simple,"['classical', 'country']",['power-pop'],[],False
+0tzSBCPJZmHTdOA3ZV2mN3,simple,['pop'],['k-pop'],[],False
+5DGJC3n9DS0Y9eY5ul9y0O,advanced,['classical'],['ambient'],[],False
+6IRouO5mvvfcyxtPDKMYFN,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz', 'country']","['rock', 'hard-rock']",['rock'],True
+2kd1zg9ZyGG6WjZO2dAsFd,advanced,"['rock', 'hip-hop', 'country', 'jazz']",['trance'],[],False
+3sHkYrW1ZXf3juwNvnxQO6,simple,['classical'],['chicago-house'],[],False
+7qG3b048QCHVRO5Pv1T5lw,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['spanish', 'latino', 'reggaeton', 'latin', 'disco', 'reggae']",[],False
+5BcEbeQq5n2fz8HbhI9CWU,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop']","['piano', 'new-age']",[],False
+5i0ph60TnwTlIGrOZAmcZa,simple,"['rock', 'country', 'pop', 'jazz']",['death-metal'],[],False
+0wNuUG1alVKXEEiwEypprs,advanced,['electronic'],['progressive-house'],[],False
+4LYX3rRdXV2l99wR5YPFoK,advanced,['rock'],['breakbeat'],[],False
+3El2sJgqTWkg1kkyHHAEu4,simple,['jazz'],['techno'],[],False
+7tU1VKOuxiNZwBZC6RHidA,simple,"['rock', 'classical', 'country']","['hip-hop', 'latino', 'reggaeton', 'latin', 'reggae']",[],False
+0I6bdBR4Q7uoc3HI1OgI8C,simple,"['electronic', 'country', 'pop']",['french'],[],False
+0lVlNsuGaOr9vMHCZIAKMt,advanced,"['rock', 'electronic', 'country']","['industrial', 'metal', 'groove', 'metalcore', 'hard-rock', 'alt-rock']",[],False
+1vKtKEWbJ3NcT14A49sBbb,simple,"['electronic', 'rock']",['rockabilly'],[],False
+5os0Ltvz8Q8BvXOPOd1frx,advanced,"['rock', 'classical']",['reggae'],[],False
+5aAlzehdUM14I4ppq24Xob,simple,['classical'],['salsa'],[],False
+5hIClg6noTaCzMu2s5wp4f,simple,"['hip-hop', 'classical', 'pop', 'jazz', 'country']","['rockabilly', 'rock-n-roll']",[],False
+4i4ALRtQQmFxn3BCIB6iC0,advanced,"['rock', 'hip-hop', 'classical', 'country']",['turkish'],[],False
+46gyXjRIvN1NL1eCB8GBxo,advanced,"['country', 'pop']","['punk', 'rock', 'punk-rock']",[],False
+4G2UDRhQLUDq0f93giGYwA,simple,['country'],"['dancehall', 'swedish']",[],False
+0q8LQM9bH2uGZ9QvA3NeZO,simple,['country'],['groove'],[],False
+61C3cEhdoJ9YiQSQSwYB4K,simple,"['country', 'pop']",['spanish'],[],False
+3vcMKbHLV3BQnsi5H9Snei,simple,"['hip-hop', 'country', 'pop']","['j-pop', 'turkish', 'jazz']",[],False
+2FXC3k01G6Gw61bmprjgqS,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['edm', 'singer-songwriter', 'electro', 'songwriter', 'country', 'house']",['country'],True
+79hrYiudVcFyyxyJW0ipTy,advanced,"['electronic', 'hip-hop', 'classical', 'pop']","['folk', 'indie']",[],False
+1b8kpp4DUwt1hWaxTiWQhD,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['samba', 'mpb', 'afrobeat']",[],False
+1dLWg6m8RRhizsdqJbhyj3,advanced,"['rock', 'classical']",['hard-rock'],[],False
+4NgfOZCL9Ml67xzM0xzIvC,simple,"['rock', 'electronic', 'classical', 'jazz', 'country']","['blues', 'psych-rock']",[],False
+7qjJw7ZM2ekDSahLXPjIlN,simple,"['electronic', 'pop']","['hip-hop', 'indian', 'indie', 'k-pop', 'pop-film', 'pop']",['pop'],True
+2I6nP70ltmOHi6xjJUXHMe,advanced,"['rock', 'classical', 'jazz']",['comedy'],[],False
+20k4RFKXyboeDSz9bjumx0,advanced,['hip-hop'],['acoustic'],[],False
+0LikRZIcLgKr4L7a37xpmx,advanced,['rock'],['hip-hop'],[],False
+2h4ndKS2vRWeFLpq8ARu0D,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['salsa'],[],False
+0kJO65h553i1iGsZutBuqz,advanced,"['rock', 'country', 'pop', 'jazz']","['indian', 'pop-film']",[],False
+5CChYiuVrfAXbhcGtgDjU9,simple,"['hip-hop', 'jazz']",['rock-n-roll'],[],False
+20p5D2KrE8CGuOjHtxsyTp,simple,"['rock', 'hip-hop', 'pop', 'jazz', 'country']",['synth-pop'],[],False
+3nasa4yabzvUeb6DzejDYU,advanced,"['rock', 'hip-hop', 'country', 'jazz']","['punk', 'brazil', 'punk-rock', 'hard-rock']",[],False
+1DAJPl1Q9bNwPGUqL08nzG,advanced,['pop'],['trip-hop'],[],False
+43ZHCT0cAZBISjO8DG9PnE,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['rock', 'rockabilly', 'rock-n-roll']",['rock'],True
+40dDbzt73FjgMz9bUK65R5,simple,['jazz'],['gospel'],[],False
+5EM6xJN2QNk0cL7EEm9HR9,advanced,['pop'],"['folk', 'indie']",[],False
+7jXoGtR69J2iYCefc58MZX,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['cantopop'],[],False
+69VgCcXFV59QuQWEXSTxfK,advanced,"['rock', 'hip-hop', 'classical', 'country']","['blues', 'acoustic']",[],False
+6VUdDU44uo3KwSHc9lAEFE,simple,['pop'],['soul'],[],False
+6GI52t8N5F02MxU0g5U69P,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['blues'],[],False
+14SgKNlOCKAI0PfRD1HnWh,advanced,['electronic'],['heavy-metal'],[],False
+4BLAYO57LtkaZ6odOdWmGc,advanced,['country'],"['r-n-b', 'rock-n-roll']",[],False
+4salDzkGmfycRqNUbyBphh,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']",['hard-rock'],[],False
+08Ut1tYxtmgIInVyQqohkM,advanced,"['country', 'jazz']","['electronic', 'techno', 'minimal-techno']",[],False
+45PG2L6Fh2XvYL4ONzpdoW,simple,['classical'],"['indian', 'pop']",[],False
+4PjY2961rc0MHE9zHYWEnH,advanced,['pop'],['mandopop'],[],False
+0C0XlULifJtAgn6ZNCW2eu,simple,"['rock', 'hip-hop', 'jazz']","['rock', 'alternative', 'dance', 'alt-rock']",['rock'],True
+6t7U7sYlVCtlMWzbecJcHd,simple,['hip-hop'],['french'],[],False
+27mD3Omv4wLk7SlQ4m0CJZ,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['punk-rock'],[],False
+4GcBbZ5wVhNABLzm4MpJqG,advanced,['pop'],['power-pop'],[],False
+2vnB6tuQMaQpORiRdvXF9H,advanced,"['electronic', 'pop']","['rock', 'indie', 'indie-pop']",[],False
+49bzE5vRBRIota4qeHtQM8,simple,"['hip-hop', 'country', 'pop']","['rock', 'metal', 'alternative', 'alt-rock']",[],False
+1SCWcYnoEh1978ycTDhZoW,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['children'],[],False
+4VmEWwd8y9MCLwexFMdpwt,simple,['rock'],['hardcore'],[],False
+6aCbXH85qN6xo54C7atSMx,simple,"['country', 'jazz']","['samba', 'mpb', 'brazil', 'hardcore']",[],False
+4VrqQQy6X0hlMtqY5gp6Wx,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['heavy-metal', 'metal']",[],False
+4xZbU7XXrgG0U2e3MIEXmS,simple,['jazz'],['new-age'],[],False
+2RQXRUsr4IW1f3mKyKsy4B,simple,['rock'],"['indie', 'singer-songwriter', 'electro', 'songwriter', 'indie-pop']",[],False
+0qKOMcuFgagNQJWHHK7NY6,advanced,"['rock', 'classical', 'jazz']",['world-music'],[],False
+39iHRO9MH9To3gjW7wqaW1,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['guitar'],[],False
+6DFJfhZxwWe1yKQvRDJmdl,simple,['rock'],"['breakbeat', 'club']",[],False
+4kYSro6naA4h99UJvo89HB,advanced,"['classical', 'country', 'jazz', 'pop']","['edm', 'electronic', 'hip-hop', 'indie', 'k-pop', 'dance', 'electro', 'pop', 'indie-pop']",['pop'],True
+6i1GVNJCyyssRwXmnaeEFH,simple,['pop'],"['progressive-house', 'house', 'deep-house']",[],False
+7gfkYbxpguEc9bm6m8TpAr,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['samba', 'sertanejo', 'mpb']",[],False
+4lCaf25RGJ4ZPz2fsGUVcq,simple,"['rock', 'pop']",['bluegrass'],[],False
+3Sm99iHB2fHn7e9a4me9Go,simple,"['electronic', 'classical', 'jazz', 'rock']",['cantopop'],[],False
+0SbGI4sb8dAKFZnK7RFyhz,advanced,"['country', 'pop', 'jazz']","['death-metal', 'groove']",[],False
+6iDaoPZVgxrTkndDCisX8F,simple,['electronic'],"['blues', 'acoustic', 'show-tunes']",[],False
+6LOvxDn71T0wWhCDNcXcUj,advanced,"['electronic', 'jazz']",['r-n-b'],[],False
+3MZLwGdvKgqfoklM9zPygE,advanced,['classical'],"['disney', 'show-tunes']",[],False
+01eNVgZ9dzR28mpouhde9h,advanced,['hip-hop'],['party'],[],False
+27hFv7JqcDVyqgaCvLHpy7,advanced,"['hip-hop', 'classical', 'pop', 'jazz']",['j-rock'],[],False
+27gtK7m9vYwCyJ04zz0kIb,simple,"['rock', 'hip-hop', 'country']","['progressive-house', 'garage']",[],False
+2q9wk5fkeU2C9CgCKdh4AN,advanced,['pop'],"['funk', 'brazil']",[],False
+40dDbzt73FjgMz9bUK65R5,advanced,['pop'],['gospel'],[],False
+2bZXmEbQuj9XcGwgyIGuit,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['turkish'],[],False
+0eLU3EgFDZOFgd2Dwalfwo,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['guitar', 'opera']",[],False
+17Q9sCBpIyS6yM2YyaI6R4,advanced,"['electronic', 'country']",['hardcore'],[],False
+5XMnJOQbE6OuOvcV8fn3Wg,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'jazz', 'country']",['mandopop'],[],False
+5YGY8feqx7naU7z4HrwZM6,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['dubstep', 'dance', 'dub']",[],False
+1ZPgwb5xgD5YYEnv0kEJb2,simple,['pop'],"['samba', 'pagode']",[],False
+4VrqQQy6X0hlMtqY5gp6Wx,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['heavy-metal', 'metal']",[],False
+4UEb5ZsSyDWMAiBuOeKA6W,simple,"['rock', 'classical']",['bluegrass'],[],False
+6LqNN22kT3074XbTVUrhzX,advanced,"['hip-hop', 'classical', 'jazz']",['techno'],[],False
+6eNOjuJSfKkAvbiGW90AkZ,advanced,['electronic'],"['french', 'techno', 'minimal-techno']",[],False
+30U8fYtiNpeA5KH6H87QUV,advanced,"['rock', 'hip-hop', 'classical', 'jazz']","['punk', 'ska', 'hardcore']",[],False
+2MJgOrVlH5hk0kZHrwGlic,advanced,"['classical', 'country', 'jazz', 'pop']",['mandopop'],[],False
+4L0JycQCCwKksT3G5SVApu,advanced,['electronic'],"['k-pop', 'indian', 'folk', 'pop-film']",[],False
+6byQKddO1b34lXC2ZEjehQ,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['punk', 'punk-rock', 'alt-rock']",[],False
+0QE9iXPzgSaBq34OqIZ4n2,simple,['electronic'],['spanish'],[],False
+0cQbJU1aAzvbEmTuljWLlF,advanced,"['rock', 'hip-hop', 'pop', 'jazz', 'country']","['alternative', 'alt-rock']",[],False
+6DuHQk8gJbyVlhajer8IuF,advanced,['electronic'],['mandopop'],[],False
+26Kq9bSJsElA93PflKEB1A,advanced,['jazz'],['french'],[],False
+5cMgGlA1xGyeAB2ctYlRdZ,advanced,"['rock', 'electronic', 'classical', 'jazz', 'country']",['hardcore'],[],False
+5Z1XZyEFY0dewG8faEIiEx,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['guitar'],[],False
+1g51NlHKUXlgfvGP22m0uD,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'country']",['j-pop'],[],False
+4fdudhIT1GNNvtvM309dyM,simple,['jazz'],['reggaeton'],[],False
+0ouUO7PZ76vjBJytaT2Na0,simple,['electronic'],"['j-rock', 'anime']",[],False
+39S7Y72G0tdDPy2INGFicV,simple,['pop'],['acoustic'],[],False
+1lZvg4fNAqHoj6I9N8naBM,advanced,"['electronic', 'hip-hop', 'country']","['grunge', 'metal', 'alt-rock']",[],False
+29XOeO6KIWxGthejQqn793,simple,['electronic'],['j-dance'],[],False
+03d2mJXSMtuPI0nIvLnhoS,simple,['pop'],"['edm', 'folk', 'electro', 'german', 'house']",[],False
+63MQldklfxkjYDoUE4Tppz,advanced,"['electronic', 'classical', 'pop', 'jazz']","['french', 'indie']",[],False
+10LslMPb7P5j9L2QXGZBmM,simple,"['rock', 'hip-hop']",['mandopop'],[],False
+4qwGe91Bz9K2T8jXTZ815W,advanced,"['hip-hop', 'country', 'jazz', 'pop']",['j-dance'],[],False
+6imyM8T1Xbe8v2iZe41dR7,advanced,"['hip-hop', 'country']",['synth-pop'],[],False
+6HcVFayEV6B5xgp59WXKbF,advanced,['jazz'],['trance'],[],False
+0wCKNMsqYasJBFVagjay49,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz']",['deep-house'],[],False
+61iLE8UCtC0CquRuILASQm,advanced,"['pop', 'jazz']","['new-age', 'opera']",[],False
+3Obq2ZetikLxqjtx97doZ9,simple,['rock'],['disney'],[],False
+7HGFXtBhRq3g1Ma3nH4Rgv,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['afrobeat'],[],False
+2KftmGt9sk1yLjsAoloC3M,advanced,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['opera'],[],False
+7rPqFVgJYARiFsLDlN6W6y,advanced,"['rock', 'jazz']","['samba', 'mpb']",[],False
+3jGlU8UMMo44I2xeLQ6FD3,advanced,"['hip-hop', 'classical']","['reggae', 'reggaeton']",[],False
+7E3BRXV9ZbCt5lQTCXMTia,advanced,['country'],"['idm', 'piano', 'ambient', 'new-age']",[],False
+53e5Lp1qdqsYgfGL9YuW5p,advanced,['hip-hop'],['anime'],[],False
+2ghByd8ucnRTWceSAnAZ0G,advanced,"['electronic', 'jazz']","['r-n-b', 'rock-n-roll']",[],False
+6UlNIFEuWlBqb4TvlVCekq,advanced,"['rock', 'electronic']","['punk', 'folk', 'punk-rock']",[],False
+3tJELJoPZ4VTKmL0vppqLj,advanced,"['rock', 'country', 'jazz', 'pop']",['turkish'],[],False
+7w1eTNePApzDk8XtgykCPS,simple,['hip-hop'],['electronic'],[],False
+0PYPjvZaOa7bsCq26JOX8d,simple,['pop'],"['j-rock', 'j-pop', 'anime']",[],False
+1hWI1MD4Pe3cgDsgk4eLfR,simple,"['rock', 'hip-hop', 'electronic', 'pop', 'jazz', 'country']","['turkish', 'psych-rock']",[],False
+5hfOHpGMsi8O3DA0ROLGqF,advanced,"['electronic', 'hip-hop', 'classical', 'jazz']","['british', 'blues']",[],False
+6tW9jWf8lpuzDzAdVMvNMV,advanced,['pop'],['acoustic'],[],False
+4u5zG4BWKSYIA58HgqZWDg,advanced,"['hip-hop', 'classical', 'pop', 'jazz']",['salsa'],[],False
+05X5qdeeGgBQe115bTNlWu,simple,['pop'],['idm'],[],False
+4EzkuveR9pLvDVFNx6foYD,simple,"['rock', 'hip-hop', 'classical']","['edm', 'indie', 'dance', 'electro', 'indie-pop', 'house']",[],False
+10Khz9BDdDT2mzm3330Cvu,advanced,['pop'],['hardcore'],[],False
+0pp9uLTFjELvvoh1Od4yHu,advanced,"['electronic', 'rock', 'jazz']",['salsa'],[],False
+2wJ4vsxWd7df7dRU4KcoDe,simple,['classical'],"['piano', 'j-rock', 'songwriter', 'singer-songwriter']",[],False
+4iSCnPLAtjX7BK8RGOp0Kf,advanced,['classical'],"['samba', 'pagode']",[],False
+2loYllWFfoWpoxC5YrJKc4,advanced,"['electronic', 'pop', 'jazz']","['rockabilly', 'blues', 'r-n-b', 'rock-n-roll']",[],False
+00tVTdpEhQQw1bqdu8RCx2,simple,"['rock', 'classical', 'pop', 'jazz', 'country']","['blues', 'metal', 'hard-rock']",[],False
+24dYJ8P3YuFihvMcElFUWh,simple,"['rock', 'electronic', 'pop', 'jazz']","['ska', 'alt-rock']",[],False
+3sc7iUG1Wwpwx7bHeZolgx,advanced,"['electronic', 'classical', 'rock']",['disco'],[],False
+28AyklUmMECPwdfo8NEsV0,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['folk', 'country', 'singer-songwriter', 'songwriter']",['country'],True
+3AIPhNgeF9S1Kyg9Yy3UQW,simple,"['classical', 'pop']",['spanish'],[],False
+6lfuGeSEIAZl1WlXN3lSjk,advanced,"['hip-hop', 'jazz']",['guitar'],[],False
+5iBphIrmXEjfrqiuz5y6pY,simple,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['electronic', 'progressive-house']",['electronic'],True
+1yNOfXGQNGjAynk77wv85x,advanced,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['blues'],[],False
+5H1nN1SzW0qNeUEZvuXjAj,advanced,"['country', 'pop']","['reggaeton', 'reggae', 'latino', 'latin']",[],False
+1G1mX30GpUJqOr1QU2eBSs,simple,"['hip-hop', 'classical', 'country']",['synth-pop'],[],False
+5schNIzWdI9gJ1QRK8SBnc,advanced,"['electronic', 'classical', 'pop', 'jazz', 'country']","['british', 'folk', 'singer-songwriter', 'songwriter']",[],False
+5YST2BJLoQVVhyXoZfbCZ0,simple,['jazz'],['disco'],[],False
+4sbXXFzEWJY2zsZjelerjX,simple,"['electronic', 'classical']",['french'],[],False
+2NUz5P42WqkxilbI8ocN76,advanced,"['hip-hop', 'pop', 'jazz']","['dancehall', 'j-dance', 'emo', 'reggae']",[],False
+1fnDlUNi67FQtHHqBl4Yfg,advanced,['country'],['metalcore'],[],False
+0mV4UQ0gHg59AAUtg968pX,advanced,['country'],"['pop', 'pop-film', 'malay']",[],False
+3wjaprBWmoSJn4KP9tgkxt,simple,"['electronic', 'hip-hop', 'classical', 'pop']","['k-pop', 'indian']",[],False
+1Ffb6ejR6Fe5IamqA5oRUF,advanced,"['rock', 'electronic', 'pop', 'jazz', 'country']","['metalcore', 'rock', 'metal']",['rock'],True
+2jpQ0ywffgVHhZFQNWaWYW,advanced,['jazz'],"['edm', 'progressive-house', 'house', 'electro']",[],False
+33EUXrFKGjpUSGacqEHhU4,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['breakbeat', 'punk', 'punk-rock']",[],False
+5bnH2idOWAXzMEbw9gIP5D,advanced,['country'],['rock-n-roll'],[],False
+6JQ21JTWuZpfT06VAQObFy,advanced,['rock'],['mandopop'],[],False
+1mfDfLsMxYcOOZkzBxvSVW,simple,"['hip-hop', 'pop', 'jazz']",['country'],[],False
+25bvyjHJAszeSV3q0TmEhY,advanced,['rock'],['k-pop'],[],False
+2tIP7SsRs7vjIcLrU85W8J,simple,"['rock', 'country', 'jazz']","['r-n-b', 'hip-hop', 'pop']",[],False
+5TGTpu4g8siFOIctZuQO7y,simple,"['electronic', 'classical']",['disco'],[],False
+05oH07COxkXKIMt6mIPRee,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['dancehall', 'soul']",[],False
+4aDG4r8Fb7lNdMtETDIB4t,simple,['hip-hop'],['acoustic'],[],False
+22UoNzSexUEdL4mnuA8eD4,simple,['rock'],"['alternative', 'alt-rock']",[],False
+7EoXdWfRaaIxcEqlXjKmJ2,simple,"['rock', 'hip-hop', 'pop']",['guitar'],[],False
+5A0Bu9azuFEnud3q7t0V2r,advanced,"['hip-hop', 'classical']","['dancehall', 'swedish']",[],False
+4pQN0GB0fNEEOfQCaWotsY,advanced,"['electronic', 'rock', 'classical', 'pop', 'jazz']",['hard-rock'],[],False
+540vIaP2JwjQb9dm3aArA4,simple,['classical'],"['edm', 'electronic', 'techno', 'progressive-house', 'dance', 'electro', 'dancehall', 'soul', 'pop', 'house']",[],False
+6xt9i6cvoL0DbNTcwPPzNG,advanced,['electronic'],['opera'],[],False
+3JAjt6oAXVTMvCYHsc0tIC,advanced,"['electronic', 'country']",['turkish'],[],False
+7qlh1IM1XMeQXA9ukp59au,simple,"['rock', 'classical', 'pop', 'jazz']","['hip-hop', 'latino', 'latin', 'reggaeton', 'reggae', 'salsa', 'drum-and-bass']",[],False
+6wqrzT8zzte94xz5sc2yrC,simple,['electronic'],['party'],[],False
+0zFBdI3ErhNDcIPAKiGoL0,advanced,"['electronic', 'hip-hop']","['mandopop', 'malay']",[],False
+3WwGRA2o4Ux1RRMYaYDh7N,simple,"['electronic', 'classical', 'pop', 'jazz', 'country']","['j-pop', 'songwriter', 'singer-songwriter', 'j-idol']",[],False
+4ohX8O3IjjDnsc4y2OBe1t,simple,"['hip-hop', 'classical', 'pop', 'jazz']","['punk', 'punk-rock']",[],False
+1Mq5Rgvn4D37tQdwuFL689,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'jazz', 'country']",['salsa'],[],False
+7iLc4hrjOjQPfg1E3cCHg1,advanced,"['country', 'jazz']",['progressive-house'],[],False
+2utNxkLhreF1oIfO8kQT3q,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']",['british'],[],False
+7FHGSpmUoIkL2hG6T0qvrJ,advanced,['pop'],"['punk', 'punk-rock']",[],False
+2haNFSI2XvHycF4x0nhp2w,simple,"['country', 'classical', 'pop', 'jazz']","['r-n-b', 'latino', 'heavy-metal', 'blues', 'metal']",[],False
+5IDs1CK15HegSAhGEbSYXo,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['disco'],[],False
+60bfQT8dq9ykKW6KfIXnE5,simple,"['electronic', 'hip-hop', 'pop']","['punk', 'punk-rock', 'hard-rock', 'hardcore']",[],False
+2G57Fx8Vt1B98jvjzs3k5H,advanced,['electronic'],['folk'],[],False
+2jkl2xJVm71azWAgZKyf42,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['punk-rock'],[],False
+2QLSJqqGIstNbO6nYRR16o,simple,"['rock', 'country']","['funk', 'mpb', 'brazil']",[],False
+7ubX7CBZbkPM3O1m2WBBd8,simple,"['rock', 'classical', 'pop']",['comedy'],[],False
+3YHFRVdfHlJ98iAc50PIYk,advanced,"['electronic', 'classical']",['spanish'],[],False
+4W4XLF8i9cHVqwASg8Kqv6,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['punk-rock'],[],False
+4f5V3PQ66nIrBCqugJtaGn,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'country']","['metal', 'death-metal']",[],False
+7IK2JpZglDYTrso4ILEKE0,simple,"['electronic', 'hip-hop', 'rock', 'pop', 'country']","['j-pop', 'swedish']",[],False
+1CqOLQmjzVWXQTiIN5Wucs,simple,['classical'],"['techno', 'hardcore', 'hardstyle', 'happy']",[],False
+0N1TIXCk9Q9JbEPXQDclEL,advanced,"['rock', 'hip-hop', 'classical', 'jazz', 'country']",['spanish'],[],False
+0rpMdBzQXf7aYRnu5fDBJy,advanced,"['hip-hop', 'classical', 'pop', 'jazz', 'country']",['acoustic'],[],False
+1yWjNh9SRE7C59A3LDIwVW,advanced,"['rock', 'hip-hop', 'jazz']",['trance'],[],False
+64d1rUxfizSAOE9UbMnUZd,simple,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['turkish'],[],False
+5sWHDYs0csV6RS48xBl0tH,simple,"['electronic', 'classical', 'pop']","['rock', 'indie', 'indie-pop']",[],False
+57LYzLEk2LcFghVwuWbcuS,simple,"['rock', 'hip-hop']",['dancehall'],[],False
+6AnjHMqEAps8VJdHU8RykH,advanced,"['pop', 'jazz']",['rockabilly'],[],False
+7wne8sUhTAJdIsnuO4GjnR,advanced,['hip-hop'],"['progressive-house', 'trance']",[],False
+142rlGd3piCJQf1OWRkywk,advanced,['hip-hop'],['guitar'],[],False
+7dufQkQ6khsRVM640zlKnz,advanced,['country'],['turkish'],[],False
+4FrFdi2hHpulQOxDihRIQD,advanced,"['rock', 'electronic', 'classical', 'country']",['acoustic'],[],False
+3Hm9DJ7Xa8YgiCAa7MoSiP,simple,['country'],"['new-age', 'opera']",[],False
+5rkVyNGXEgeUqKkB5ccK83,advanced,"['classical', 'country']","['dancehall', 'hardcore']",[],False
+32vWCbZh0xZ4o9gkz4PsEU,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['honky-tonk', 'country', 'world-music']",['country'],True
+5pFJ8lLOUnyEaNrrf7D1KK,simple,['electronic'],['swedish'],[],False
+31b22racwkJHvH8zgXOX5r,advanced,['rock'],['forro'],[],False
+75nC6MXUalYZSOd7OfNkwq,simple,['classical'],"['electronic', 'deep-house', 'disco']",[],False
+3cMyqwpNT2D8f0WuaRzzZX,simple,['hip-hop'],['bluegrass'],[],False
+0JxChc2w5fwTGbXKfc4cRd,simple,"['electronic', 'classical', 'country']",['new-age'],[],False
+1btod3aNfVEYNrEzIQgx90,simple,"['hip-hop', 'classical', 'pop']","['folk', 'turkish']",[],False
+4jxFb0CASzyps1aMpZOxyi,advanced,['jazz'],['hardstyle'],[],False
+46KmqHQ1EfYqQtO7r77AMp,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['funk', 'ska']",[],False
+5Skz4Bhcnf0SFCxObB2q0o,simple,['pop'],['power-pop'],[],False
+2ye2Wgw4gimLv2eAKyk1NB,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['rock', 'hard-rock', 'metal', 'reggaeton']",['rock'],True
+4rgw8A5vcYinpZLDKHrEdV,simple,"['electronic', 'country']",['hip-hop'],[],False
+41Q0HrwWBtuUkJc7C1Rp6K,simple,"['electronic', 'classical', 'jazz', 'rock']",['metal'],[],False
+4li9sXjlbIAeIJ9kW5cyOV,advanced,['jazz'],['breakbeat'],[],False
+4TwHRCIu3Xg9fjS3l7owkp,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'country']",['disco'],[],False
+51rnuq4BXifDd8MPELZwHK,simple,"['electronic', 'hip-hop', 'classical']",['swedish'],[],False
+3vlUveVfzPXzhiPGjHHxOH,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'country']","['samba', 'mpb']",[],False
+4akj4uteQQrrGxhX9Rjuyf,simple,['rock'],['hardcore'],[],False
+0le01dl1WllSHhjEXRl4in,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'jazz', 'country']",['soul'],[],False
+4t0c0aHoabuLfz1b4nT1If,simple,['rock'],['world-music'],[],False
+6AVLthptCPhfrxlHadOBJD,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz']","['trip-hop', 'drum-and-bass']",[],False
+4N8BwYTEC6XqykGvXXlmfv,advanced,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['guitar', 'j-rock', 'disco', 'soul', 'jazz', 'funk']",['jazz'],True
+4O71i7ke5iIBX6RNSFoZbS,advanced,['pop'],['minimal-techno'],[],False
+2viYME3n7SlMsIOEqWmEHv,advanced,"['electronic', 'hip-hop']",['rockabilly'],[],False
+4xiBg5AwhlWtuxAJO9rO6f,simple,"['hip-hop', 'pop']",['psych-rock'],[],False
+6EokhXVfuwkt5542gzakJ9,simple,"['rock', 'hip-hop', 'pop', 'jazz']","['folk', 'country']",[],False
+37MCoi4pcUf9EKsPXeuCqU,advanced,"['electronic', 'rock', 'pop', 'jazz', 'country']","['alternative', 'alt-rock']",[],False
+3XzMaBTbJva7quyxFSubuP,simple,['jazz'],['rock-n-roll'],[],False
+0qzzGu8qpbXYpzgV52wOFT,advanced,['jazz'],"['electronic', 'ambient', 'chill']",[],False
+1Q2ifiLn6HWlRAlycDOsvk,advanced,['hip-hop'],['new-age'],[],False
+74eX4C98E4FCrAMl39qRsJ,simple,"['electronic', 'hip-hop', 'pop', 'jazz']","['grunge', 'metal']",[],False
+6RdH9Z2LTHTNtOG0WcCUgy,advanced,"['hip-hop', 'jazz']",['tango'],[],False
+6wqrzT8zzte94xz5sc2yrC,simple,['electronic'],['party'],[],False
+4HP9KltldfmkH2M2pQozzN,advanced,"['rock', 'hip-hop', 'country', 'pop']",['mpb'],[],False
+1vCWHaC5f2uS3yhpwWbIA6,advanced,"['rock', 'hip-hop', 'classical', 'jazz', 'country']","['edm', 'progressive-house', 'dance', 'trance', 'pop', 'house']",[],False
+3pO5VjZ4wOHCMBXOvbMISG,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['samba', 'classical', 'mpb', 'latin', 'jazz', 'brazil']","['classical', 'jazz']",True
+2r09Inibex3C4ZNTUVSG3m,simple,"['electronic', 'classical', 'pop', 'jazz', 'country']",['soul'],[],False
+6eNOjuJSfKkAvbiGW90AkZ,simple,['hip-hop'],"['french', 'techno', 'minimal-techno']",[],False
+69k6uTSZMPLpSnhmLCiKxQ,advanced,"['classical', 'country']",['industrial'],[],False
+4snjhpqpUVLLCKkntEDye0,advanced,"['rock', 'electronic', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['cantopop'],[],False
+1KkuALrf8T61dUSezl80Y4,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'country']",['mandopop'],[],False
+0Owr9iQqSfXrzvaED51Ymz,advanced,['pop'],['cantopop'],[],False
+3v4feUQnU3VEUqFrjmtekL,simple,"['electronic', 'rock', 'country']",['psych-rock'],[],False
+6tIE2F7mAqJdXOjbboUR6n,simple,"['electronic', 'hip-hop', 'rock', 'pop', 'jazz', 'country']",['mandopop'],[],False
+4XKp9GFAQfsh2NflSRnHQi,advanced,['electronic'],['mandopop'],[],False
+5U2wxAflSm2aCkV61rqhX2,advanced,['classical'],['trance'],[],False
+4x1nvY2FN8jxqAFA0DA02H,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['rock'],['rock'],True
+5NDMothbpdpq2xHqSjrrWn,advanced,"['rock', 'classical', 'jazz']","['new-age', 'soul']",[],False
+3nrxbDUVMUDDrBCRposrDL,advanced,['jazz'],"['party', 'disco']",[],False
+56Ac1JJiopOrWDuRIb330x,advanced,"['electronic', 'country']",['cantopop'],[],False
+3ZQEU2arcWXSv3oz8hwWBK,simple,"['rock', 'pop']","['industrial', 'metal']",[],False
+7Fo8TAyGJr4VmhE68QamMf,simple,"['rock', 'electronic', 'pop', 'jazz', 'country']",['synth-pop'],[],False
+2F8GvYuY0lfZNYu45dY6gJ,simple,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']","['punk', 'german', 'punk-rock']",[],False
+0H39MdGGX6dbnnQPt6NQkZ,simple,['jazz'],"['progressive-house', 'house']",[],False
+3YCKuqpv9nCsIhJ2v8SMix,simple,['jazz'],['world-music'],[],False
+2JX4h8xm0hNxCB0aNBWzyi,advanced,"['electronic', 'hip-hop', 'jazz']",['dancehall'],[],False
+3uwAm6vQy7kWPS2bciKWx9,simple,"['electronic', 'classical', 'pop']","['indie', 'indie-pop']",[],False
+4KmUqzBGTHWlO46RpvMBUq,simple,['jazz'],['death-metal'],[],False
+4UuoJfJ9UybJft7a8E6UHX,advanced,['classical'],['grunge'],[],False
+6TKOZZDd5uV5KnyC5G4MUt,advanced,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']","['funk', 'soul']",[],False
+0LbLWjaweRbO4FDKYlbfNt,advanced,['pop'],['rock'],[],False
+2uOlKKhuUUWlTITCYYUuIK,advanced,['electronic'],"['samba', 'sertanejo', 'mpb', 'pagode', 'forro']",[],False
+5r1tUTxVSgvBHnoDuDODPH,simple,['hip-hop'],['k-pop'],[],False
+3bBWKHfpepPOychRNFzg4q,simple,"['rock', 'classical', 'country']",['guitar'],[],False
+5aDKJuLDczfmHfRSOmHCJk,advanced,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']","['french', 'synth-pop']",[],False
+3ExGDjEKejMhyciAgxPe0B,simple,['classical'],['british'],[],False
+2ZjWbNQAjL74Pf4aqikIz2,advanced,"['rock', 'electronic', 'classical', 'pop']",['j-pop'],[],False
+0PdNEiQ3MsJGCEgE13Tz60,simple,['jazz'],"['songwriter', 'singer-songwriter']",[],False
+1WPcVNert9hn7mHsPKDn7j,advanced,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']",['opera'],[],False
+7oraQbXIkvzBmNLzjRVvCH,simple,"['rock', 'electronic', 'classical', 'country']",['sertanejo'],[],False
+2cAooeeHKk2UvzUgIxpS0y,advanced,"['electronic', 'rock', 'classical', 'pop', 'jazz', 'country']","['samba', 'pagode', 'mpb']",[],False
+0THUMJMWUd5L8os9K6O4FE,simple,['classical'],['power-pop'],[],False
+4BFJdlcCGjmEEnDaUNdB4a,simple,['electronic'],['salsa'],[],False
+1ShZZUjkbXCjhwrb18BA8I,advanced,"['hip-hop', 'jazz']",['electro'],[],False
+3d8f0YBZivistZ4Ohauncb,advanced,['classical'],['german'],[],False
+0L0h1GGHeljVSNWwnqbRfL,advanced,"['electronic', 'hip-hop', 'classical', 'pop', 'jazz']","['brazil', 'gospel']",[],False
+7kCL98rPFsNKjAHDmWrMac,advanced,"['rock', 'pop', 'jazz']",['synth-pop'],[],False
+7gXb99Sf9nNmpNYeAgIQFG,advanced,['pop'],"['indie', 'pop', 'indie-pop']",['pop'],True
+2RaJjtX8uFCBykjbZdqpVy,advanced,"['rock', 'classical']",['forro'],[],False
+01p7Homi0d4XxZ06f2NYYD,advanced,"['rock', 'electronic', 'classical', 'pop', 'country']",['salsa'],[],False
+3nasa4yabzvUeb6DzejDYU,advanced,"['hip-hop', 'pop']","['punk', 'brazil', 'punk-rock', 'hard-rock']",[],False
+0Oab0T0VwxapaYLWgHFWhH,simple,['electronic'],['rockabilly'],[],False
+4hieTkZSZ7OWaN8hTB8tC1,simple,['jazz'],['country'],[],False
+0JDkhL4rjiPNEp92jAgJnS,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['rockabilly', 'r-n-b', 'rock-n-roll']",[],False
+2Z0lRIqr997lIUiPtrpKCr,advanced,"['rock', 'classical', 'country', 'jazz']","['funk', 'pagode', 'sertanejo', 'forro']",[],False
+1A6HQzOvtGaCYihOuIKjE6,simple,['rock'],['hardstyle'],[],False
+23zg3TcAtWQy7J6upgbUnj,advanced,"['electronic', 'hip-hop', 'classical', 'country']","['edm', 'progressive-house', 'latin', 'pop', 'malay']",[],False
+7FJXPSSrHgr0YDfeiQ63uk,simple,['hip-hop'],"['brazil', 'gospel', 'groove']",[],False
+4a9uYinJyK6Kt66n4VdtJY,simple,"['rock', 'country', 'classical', 'pop']",['mpb'],[],False
+6JGLndnzrQrIFkd8NFha3C,advanced,['classical'],"['techno', 'minimal-techno']",[],False
+2qJHWT6Ov9ZZvuQx1h7mNn,simple,['country'],"['k-pop', 'malay']",[],False
+1wqkMc837HWUwdC8sOZ7lZ,advanced,"['hip-hop', 'classical', 'pop', 'jazz', 'country']","['samba', 'pagode', 'mpb', 'reggae']",[],False
+4C86wrjOUfXQDlt6A4oJOC,simple,"['electronic', 'jazz']",['swedish'],[],False
+1SGvAkR4nsQoXdhHHFFuM4,advanced,"['electronic', 'hip-hop', 'pop', 'jazz']",['black-metal'],[],False
+1BvyGRrehtERIWjXKsgzWo,advanced,"['electronic', 'jazz']",['turkish'],[],False
+2xiIXseIJcq3nG7C8fHeBj,simple,"['electronic', 'hip-hop', 'rock', 'classical', 'pop', 'jazz', 'country']","['grunge', 'metal', 'alt-rock']",[],False
+0SpWiyzKW4wSmiHlgZJywY,simple,"['rock', 'country']",['rockabilly'],[],False
+1ShZZUjkbXCjhwrb18BA8I,simple,"['hip-hop', 'pop']",['electro'],[],False
+6KCusBln9NTESgcuI0DlUz,simple,"['rock', 'hip-hop', 'country']",['mandopop'],[],False
+4EnEZVjo3w1cwcQYePccay,simple,"['rock', 'hip-hop', 'classical', 'pop', 'jazz', 'country']",['hardcore'],[],False
+0VOR7Ie9xUSb45fzIIVJQ1,simple,['rock'],"['guitar', 'ambient']",[],False
+7rpKUJ0AnklJ8q9nIPVSpZ,simple,"['electronic', 'hip-hop', 'classical']","['j-rock', 'anime']",[],False
+4YLtscXsxbVgi031ovDDdh,simple,['pop'],['country'],[],False
+6ui6SwChan7c1KYBQCqGKV,simple,['country'],['death-metal'],[],False
+3MFp4cYuYtTZe3d3xkLLbr,simple,"['rock', 'electronic', 'classical', 'pop', 'jazz', 'country']","['rockabilly', 'rock-n-roll']",[],False
+2u0CzUCFU8OEoIFORUq6wJ,advanced,['pop'],['j-rock'],[],False
+3lmI2SqWBGUla1vXSbseUF,simple,['electronic'],['disco'],[],False
+6d7LEKCmi5168sop16K9oI,advanced,"['country', 'jazz']",['spanish'],[],False
+3VTVxM9FFSMMrnO3nOh9Si,simple,['hip-hop'],['hardstyle'],[],False
+3duTXsC49HoPt4f4EySDKf,advanced,['electronic'],"['classical', 'ambient']",[],False
+7ryhULNX7RLDr2sAwJa2wO,advanced,['pop'],['heavy-metal'],[],False
+5yoimVE1rbc3kAx4uwr7eq,simple,"['electronic', 'rock', 'hip-hop', 'classical', 'pop', 'jazz']","['ska', 'folk']",[],False
+2pTCZ9C1fXdaVlv6d5EIXM,simple,['hip-hop'],['chill'],[],False
+6x33CmZWo2Ve4hxYl2Craq,simple,"['hip-hop', 'classical', 'pop']","['british', 'blues', 'hard-rock']",[],False
+5rGnc6zmQSjWGJ8KEAvGFq,advanced,['electronic'],"['psych-rock', 'garage']",[],False
+5w75MoT8FfcGOMgjgrj1cz,advanced,['jazz'],['british'],[],False
+6RA9iJdNW5Lt7xTJhUBAno,advanced,"['electronic', 'pop', 'jazz']",['disco'],[],False
+2SYqJ3uDLLXZNyZdLKBy4M,simple,"['rock', 'classical', 'jazz']",['drum-and-bass'],[],False
+2rEVnwCPBeGkWMv425KoG1,simple,['country'],['german'],[],False
+4Uc8Dsxct0oMqx0P6i60ea,simple,['country'],"['pop', 'electro']",[],False
+7p1fL0cAuCPDMG6oBswFhM,simple,['hip-hop'],['anime'],[],False
+4dyYjqmYDjegbB3F2mbvcT,advanced,"['rock', 'hip-hop', 'electronic', 'classical', 'pop', 'jazz', 'country']",['sertanejo'],[],False
+5Oh154HHjMr6RSYIuO3hMi,advanced,"['rock', 'pop']",['french'],[],False
+2UBt0GWBuPVXlPisRvWzlD,advanced,['classical'],['drum-and-bass'],[],False
+5ahSHu8Ulm48wkQalpmjb5,simple,"['hip-hop', 'classical']",['rock-n-roll'],[],False

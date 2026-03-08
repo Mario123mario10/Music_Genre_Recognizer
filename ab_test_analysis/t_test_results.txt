@@ -1,0 +1,3 @@
+T-statistic: -0.25994766038478284
+P-value: 0.7949331906273382
+Interpretacja: Różnica między modelami nie jest statystycznie istotna na poziomie istotności 0.1

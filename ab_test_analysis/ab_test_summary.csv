@@ -1,0 +1,3 @@
+Model,Mean Success Rate,Total Successes,Total Attempts,Unique Artists
+advanced,0.06298342541436464,57,905,828
+simple,0.06595744680851064,62,940,861

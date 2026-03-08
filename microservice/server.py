@@ -8,8 +8,8 @@ app = Flask(__name__)
 
 class DataManager:
     def __init__(self):
-        self.df_artists = self.load_data('test_artists_valid_ids.csv')
-        self.df_tracks = self.load_data('final_filtered_tracks.csv')
+        self.df_artists = self.load_data('data/test_artists_valid_ids.csv')
+        self.df_tracks = self.load_data('data/final_filtered_tracks.csv')
         
     def load_data(self, filename):
         return pd.read_csv(filename)
@@ -83,6 +83,8 @@ def predict_genre_for_artist(artist_id):
     })
 
 if __name__ == '__main__':
-    model_manager.load_model('random_model.joblib')
-    model_manager.load_model('random_model.joblib', advanced_model=True)
-    app.run(debug=True)
+    # model_manager.load_model('models/random_model.joblib')
+    # model_manager.load_model('models/random_model.joblib', advanced_model=True)
+    model_manager.load_model('models/basic_model.joblib')
+    model_manager.load_model('models/best_random_forest_model.joblib', advanced_model=True)
+    app.run(debug=False)
